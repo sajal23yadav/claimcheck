@@ -1,0 +1,62 @@
+### ClaimCheck reproduce log: make demo
+### host: 2 cores, 8 GB RAM, no GPU
+### date: 2026-12-27T18:28:53Z
+### python 3.13.18, torch 2.16.0+cu132, scikit-learn 1.9.1, numpy 2.5.3
+
+python -m claimcheck --home work fixtures --n 200
+wrote 200 synthetic fixture articles -> work/raw
+python -m claimcheck --home work build
+  parsed 200/200 articles, 1000 passages
+corpus: 200 articles, 1,000 passages (0 unusable) -> work/passages.parquet
+indexing BM25 ...
+indexing dense ...
+indexes written to work
+python -m claimcheck --home work claims --n 60
+180 claims -> work/claims.parquet
+label
+SUPPORTED              60
+REFUTED                60
+NOT_ENOUGH_EVIDENCE    60
+python -m claimcheck --home work train
+using work/claims.parquet (126 train claims)
+training on 86 train-split claims over 1,000 passages (test-split claims are never seen)
+reranker:
+  epoch  40  loss 0.0111  pairwise acc 0.994
+  epoch  80  loss 0.0094  pairwise acc 0.994
+  epoch 120  loss 0.0084  pairwise acc 0.997
+entailment classifier:
+  epoch  50  loss 0.0011  train acc 1.000
+  epoch 100  loss 0.0006  train acc 1.000
+  epoch 150  loss 0.0006  train acc 1.000
+  epoch 200  loss 0.0001  train acc 1.000
+  epoch 250  loss 0.0001  train acc 1.000
+{
+  "reranker_pairs": 344,
+  "reranker_pairwise_accuracy": 0.9941860437393188,
+  "nli_examples": 516,
+  "nli_train_accuracy": 1.0
+}
+python -m claimcheck --home work eval --backends rules,torch
+evaluating on 54 held-out claims (articles unseen by the reranker and the classifier)
+corpus: 200 articles / 1,000 passages
+claims: SUPPORTED=20, REFUTED=14, NOT_ENOUGH_EVIDENCE=20
+
+retrieval
+  passage recall@10 1.000   article recall@10 1.000   MRR 0.853   nDCG@10 0.891
+  latency p50 8.7 ms   p95 9.2 ms
+
+backend       acc  macroF1  ground   p50ms   p95ms
+rules       0.426    0.302   1.000     9.5    10.0
+torch       0.704    0.681   1.000    10.0    10.4
+
+per-class [rules]
+  SUPPORTED              P 0.400  R 1.000  F1 0.571  n=20
+  REFUTED                P 0.750  R 0.214  F1 0.333  n=14
+  NOT_ENOUGH_EVIDENCE    P 0.000  R 0.000  F1 0.000  n=20
+
+per-class [torch]
+  SUPPORTED              P 0.655  R 0.950  F1 0.775  n=20
+  REFUTED                P 0.667  R 0.857  F1 0.750  n=14
+  NOT_ENOUGH_EVIDENCE    P 1.000  R 0.350  F1 0.518  n=20
+
+full report: work/reports/eval.json

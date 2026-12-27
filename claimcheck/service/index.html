@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimCheck</title>
+<style>
+  :root { --ink: #1c1d2b; --mute: #62647a; --line: #d9dae5; --bg: #f3f3f8; --accent: #3a3fb0;
+          --yes: #b9efc3; --no: #ffc4bd; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 800px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .sub { color: var(--mute); margin: 0 0 28px; }
+  form { display: flex; gap: 10px; flex-wrap: wrap; }
+  input { flex: 1 1 340px; font: inherit; padding: 13px 15px; border: 1.5px solid var(--line); border-radius: 9px; background: #fff; }
+  select, button { font: inherit; padding: 12px 16px; border-radius: 9px; border: 1.5px solid var(--line); background: #fff; }
+  button { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .6; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #verdict { font-size: 2.3rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.1; margin: 44px 0 6px; }
+  .meta, .note { color: var(--mute); margin: 0; }
+  ol { list-style: none; margin: 28px 0 0; padding: 0; display: grid; gap: 14px; }
+  li { background: #fff; border-radius: 11px; padding: 18px 20px; }
+  blockquote { margin: 0 0 10px; font: 1.12rem/1.65 Georgia, "Times New Roman", serif; }
+  mark { padding: 2px 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; color: inherit; }
+  .support mark { background: var(--yes); } .refute mark { background: var(--no); } .neutral mark { background: #e8e8ef; }
+  a { color: var(--accent); }
+</style>
+<main>
+  <h1>ClaimCheck</h1>
+  <p class="sub">Checks a scientific claim against papers, and shows the exact sentences behind the answer.</p>
+  <form id="form">
+    <input id="claim" required minlength="3" maxlength="2000" aria-label="Claim"
+           placeholder="zinc supplementation increases fasting blood glucose">
+    <select id="backend" aria-label="Judge">
+      <option value="torch">Neural net</option><option value="rules">Rules</option><option value="llm">LLM</option>
+    </select>
+    <button>Check</button>
+  </form>
+  <section id="out" aria-live="polite"></section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const NAMES = { SUPPORTED: "Supported", REFUTED: "Refuted", NOT_ENOUGH_EVIDENCE: "Not enough evidence" };
+const STANCE = { support: "Supports the claim", refute: "Contradicts the claim", neutral: "Related" };
+
+// Everything from a paper or a model is set as text, never parsed as HTML.
+function el(tag, props = {}, ...kids) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...kids);
+  return node;
+}
+$("form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const button = event.target.querySelector("button");
+  button.disabled = true;
+  try {
+    const res = await fetch("/verify", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ claim: $("claim").value, backend: $("backend").value }),
+    });
+    const d = await res.json();
+    if (!res.ok) throw new Error(typeof d.detail === "string" ? d.detail : "The claim could not be checked.");
+    const cards = d.evidence.map((e) => el("li", { className: e.stance },
+      el("blockquote", {}, el("mark", { textContent: e.quote })),
+      el("p", { className: "meta" }, `${STANCE[e.stance] ?? e.stance}. ${e.section}, `,
+        el("a", { href: /^https:/.test(e.url) ? e.url : "#", target: "_blank", rel: "noopener", textContent: e.pmcid }))));
+    $("out").replaceChildren(
+      el("p", { id: "verdict", textContent: NAMES[d.label] ?? d.label }),
+      el("p", { className: "meta", textContent: `Confidence ${d.confidence.toFixed(2)}, answered in ${d.latency_ms.toFixed(0)} ms` }),
+      ...(d.notes ? [el("p", { className: "note", textContent: d.notes })] : []),
+      cards.length ? el("ol", {}, ...cards) : el("p", { className: "note", textContent: "No sentence in the library settles this claim." }));
+  } catch (e) {
+    $("out").replaceChildren(el("p", { className: "note", textContent: e.message }));
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+</html>
