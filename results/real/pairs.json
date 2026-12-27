@@ -1,0 +1,46 @@
+{
+  "HealthVer test": {
+    "pairs": 1823,
+    "accuracy": 0.2331,
+    "macro_f1": 0.126,
+    "f1": {
+      "support": 0.0,
+      "refute": 0.3781,
+      "neutral": 0.0
+    },
+    "always_neutral_accuracy": 0.3988
+  },
+  "HealthVer test, all text unseen": {
+    "pairs": 14,
+    "accuracy": 0.1429,
+    "macro_f1": 0.0833,
+    "f1": {
+      "support": 0.0,
+      "refute": 0.25,
+      "neutral": 0.0
+    },
+    "always_neutral_accuracy": 0.7857
+  },
+  "SciFact dev": {
+    "pairs": 588,
+    "accuracy": 0.2075,
+    "macro_f1": 0.1146,
+    "f1": {
+      "support": 0.0,
+      "refute": 0.3437,
+      "neutral": 0.0
+    },
+    "always_neutral_accuracy": 0.4252
+  },
+  "SciFact dev, all text unseen": {
+    "pairs": 336,
+    "accuracy": 0.1577,
+    "macro_f1": 0.0908,
+    "f1": {
+      "support": 0.0,
+      "refute": 0.2725,
+      "neutral": 0.0
+    },
+    "always_neutral_accuracy": 0.5208
+  }
+}

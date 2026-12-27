@@ -2,32 +2,42 @@
   "summary": {
     "split": "dev",
     "date": "2026-12-27",
-    "claims": 187,
-    "answered": 132,
-    "answer_rate": 0.7059,
-    "correct_when_answered": 0.7803,
-    "correct_overall": 0.5508,
+    "claims": 188,
+    "answered": 0,
+    "answer_rate": 0.0,
+    "correct_when_answered": 0.0,
+    "correct_overall": 0.0,
     "no_papers": 3,
     "quotes_verified": 1.0,
-    "latency_p50_s": 3.82,
-    "correct_when_answered_supported": 0.8876,
-    "correct_when_answered_refuted": 0.5581
+    "latency_p50_s": 2.3,
+    "correct_when_answered_supported": 0.0,
+    "correct_when_answered_refuted": 0.0
   },
   "rows": [
     {
       "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 79882,
       "grounded": true,
-      "seconds": 4.58,
+      "seconds": 2.82,
       "evidence": [
         {
-          "pmcid": "PMC10942501",
-          "stance": "support",
-          "score": 0.943
+          "pmcid": "PMC13333882",
+          "stance": "refute",
+          "score": 0.556
+        },
+        {
+          "pmcid": "PMC4411285",
+          "stance": "refute",
+          "score": 0.55
+        },
+        {
+          "pmcid": "PMC4411285",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
@@ -39,265 +49,185 @@
       "papers": 12,
       "found": 3510,
       "grounded": true,
-      "seconds": 3.13,
+      "seconds": 1.75,
       "evidence": []
     },
     {
       "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5483944,
       "grounded": true,
-      "seconds": 5.27,
+      "seconds": 4.56,
       "evidence": [
         {
           "pmcid": "PMC2267813",
-          "stance": "support",
-          "score": 0.954
+          "stance": "refute",
+          "score": 0.551
         }
       ]
     },
     {
       "claim": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 126,
       "grounded": true,
-      "seconds": 2.57,
+      "seconds": 2.56,
       "evidence": [
         {
-          "pmcid": "PMC3157369",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
           "pmcid": "PMC3988046",
-          "stance": "support",
-          "score": 0.848
+          "stance": "refute",
+          "score": 0.566
         },
         {
           "pmcid": "PMC305349",
-          "stance": "support",
-          "score": 0.802
+          "stance": "refute",
+          "score": 0.562
         },
         {
-          "pmcid": "PMC3722129",
-          "stance": "support",
-          "score": 0.738
+          "pmcid": "PMC3157369",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 347,
       "grounded": true,
-      "seconds": 3.51,
+      "seconds": 2.62,
       "evidence": [
         {
-          "pmcid": "PMC7668262",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC7827160",
+          "stance": "refute",
+          "score": 0.57
+        },
+        {
+          "pmcid": "PMC11658451",
+          "stance": "refute",
+          "score": 0.57
         },
         {
           "pmcid": "PMC9645528",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8482068",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7827160",
-          "stance": "support",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC4482082",
-          "stance": "support",
-          "score": 0.969
+          "stance": "refute",
+          "score": 0.569
         }
       ]
     },
     {
       "claim": "AIRE is expressed in some skin tumors.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 6276,
       "grounded": true,
-      "seconds": 2.85,
+      "seconds": 2.69,
       "evidence": [
         {
-          "pmcid": "PMC4520766",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6996854",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5308622",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
           "pmcid": "PMC12776557",
-          "stance": "support",
-          "score": 0.922
+          "stance": "refute",
+          "score": 0.559
         },
         {
           "pmcid": "PMC11601838",
-          "stance": "support",
-          "score": 0.808
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC4520766",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3434,
       "grounded": true,
-      "seconds": 3.5,
+      "seconds": 3.54,
       "evidence": [
         {
-          "pmcid": "PMC6041567",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC5403634",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5584688",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2816658",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2692456",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.563
         },
         {
           "pmcid": "PMC4686173",
-          "stance": "support",
-          "score": 0.983
+          "stance": "refute",
+          "score": 0.56
         },
         {
-          "pmcid": "PMC6205661",
-          "stance": "support",
-          "score": 0.961
-        },
-        {
-          "pmcid": "PMC5074575",
-          "stance": "support",
-          "score": 0.913
+          "pmcid": "PMC2816658",
+          "stance": "refute",
+          "score": 0.559
         }
       ]
     },
     {
       "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1264,
       "grounded": true,
-      "seconds": 3.82,
+      "seconds": 2.74,
       "evidence": [
         {
-          "pmcid": "PMC12533427",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC2816658",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5403634",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC4070403",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3675199",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7357771",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.566
         },
         {
           "pmcid": "PMC4747411",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC5438695",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC2816658",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
     {
       "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1274,
       "grounded": true,
-      "seconds": 5.42,
+      "seconds": 2.61,
       "evidence": [
-        {
-          "pmcid": "PMC6863977",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7364262",
-          "stance": "refute",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC11084091",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.563
         },
         {
-          "pmcid": "PMC10169601",
+          "pmcid": "PMC13710858",
           "stance": "refute",
-          "score": 0.962
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC12652067",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
@@ -309,7 +239,7 @@
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 4.36,
+      "seconds": 2.0,
       "evidence": []
     },
     {
@@ -320,48 +250,33 @@
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 5.07,
+      "seconds": 1.63,
       "evidence": []
     },
     {
       "claim": "Activation of PPM1D suppresses p53 function.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1507,
       "grounded": true,
-      "seconds": 3.16,
+      "seconds": 2.59,
       "evidence": [
         {
           "pmcid": "PMC9715646",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC8582939",
-          "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC5342503",
-          "stance": "refute",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC2602757",
-          "stance": "refute",
-          "score": 0.973
+          "score": 0.559
         },
         {
           "pmcid": "PMC4073211",
-          "stance": "support",
-          "score": 0.98
+          "stance": "refute",
+          "score": 0.555
         },
         {
           "pmcid": "PMC7040886",
-          "stance": "support",
-          "score": 0.705
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
@@ -373,340 +288,320 @@
       "papers": 6,
       "found": 6,
       "grounded": true,
-      "seconds": 2.77,
+      "seconds": 1.47,
       "evidence": []
     },
     {
       "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 32188,
       "grounded": true,
-      "seconds": 1.94,
+      "seconds": 2.1,
       "evidence": [
         {
-          "pmcid": "PMC7097578",
+          "pmcid": "PMC6639469",
           "stance": "refute",
-          "score": 0.963
+          "score": 0.56
+        },
+        {
+          "pmcid": "PMC6639469",
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
+          "pmcid": "PMC6639469",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "Anthrax spores can be disposed of easily after they are dispersed.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 104,
       "grounded": true,
-      "seconds": 4.11,
+      "seconds": 1.86,
       "evidence": [
         {
           "pmcid": "PMC10142851",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7152118",
-          "stance": "support",
-          "score": 0.984
+          "stance": "refute",
+          "score": 0.548
         },
         {
           "pmcid": "PMC13230750",
-          "stance": "support",
-          "score": 0.71
+          "stance": "refute",
+          "score": 0.542
+        },
+        {
+          "pmcid": "PMC7152118",
+          "stance": "refute",
+          "score": 0.541
         }
       ]
     },
     {
       "claim": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 11828,
       "grounded": true,
-      "seconds": 3.6,
+      "seconds": 2.29,
       "evidence": [
         {
           "pmcid": "PMC3950275",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC4863611",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC8298451",
-          "stance": "support",
-          "score": 0.99
+          "stance": "refute",
+          "score": 0.563
         },
         {
           "pmcid": "PMC4502226",
-          "stance": "support",
-          "score": 0.986
+          "stance": "refute",
+          "score": 0.56
         },
         {
           "pmcid": "PMC12806537",
-          "stance": "support",
-          "score": 0.794
-        },
-        {
-          "pmcid": "PMC3468616",
-          "stance": "support",
-          "score": 0.682
-        },
-        {
-          "pmcid": "PMC6764671",
           "stance": "refute",
-          "score": 0.973
-        },
-        {
-          "pmcid": "PMC4790290",
-          "stance": "refute",
-          "score": 0.601
+          "score": 0.56
         }
       ]
     },
     {
       "claim": "Antiretroviral therapy reduces rates of tuberculosis across a broad range of CD4 strata.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1667,
       "grounded": true,
-      "seconds": 2.89,
+      "seconds": 1.59,
       "evidence": [
         {
-          "pmcid": "PMC2887494",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC3775764",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.565
         },
         {
           "pmcid": "PMC8294654",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.564
+        },
+        {
+          "pmcid": "PMC2887494",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Articles published in open access format are less likely to be cited than traditional journals.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 37892,
       "grounded": true,
-      "seconds": 2.99,
+      "seconds": 2.55,
       "evidence": [
         {
-          "pmcid": "PMC13734443",
+          "pmcid": "PMC3398850",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7812024",
-          "stance": "refute",
-          "score": 0.985
+          "score": 0.56
         },
         {
           "pmcid": "PMC3278101",
           "stance": "refute",
-          "score": 0.985
+          "score": 0.557
         },
         {
           "pmcid": "PMC2714574",
-          "stance": "support",
-          "score": 0.896
-        },
-        {
-          "pmcid": "PMC6596940",
-          "stance": "support",
-          "score": 0.608
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 37892,
       "grounded": true,
-      "seconds": 2.33,
+      "seconds": 2.32,
       "evidence": [
         {
-          "pmcid": "PMC13734443",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3278101",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7812024",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC2714574",
-          "stance": "support",
-          "score": 0.978
+          "pmcid": "PMC3398850",
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC6596940",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.554
+        },
+        {
+          "pmcid": "PMC3278101",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "Assembly of invadopodia is triggered by focal generation of phosphatidylinositol-3,4-biphosphate and the activation of the nonreceptor tyrosine kinase Src.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1039260,
       "grounded": true,
-      "seconds": 8.55,
+      "seconds": 6.43,
       "evidence": [
         {
-          "pmcid": "PMC9425182",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC4242838",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.56
         },
         {
           "pmcid": "PMC10006204",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC9425182",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "Asymptomatic visual impairment screening in elderly populations does not lead to improved vision.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 9905,
       "grounded": true,
-      "seconds": 3.5,
+      "seconds": 1.9,
       "evidence": [
         {
           "pmcid": "PMC12648902",
           "stance": "refute",
-          "score": 0.934
+          "score": 0.562
         }
       ]
     },
     {
       "claim": "Auditory entrainment is strengthened when people see congruent visual and auditory information.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 258,
       "grounded": true,
-      "seconds": 4.42,
+      "seconds": 1.84,
       "evidence": [
         {
-          "pmcid": "PMC13002701",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC8329114",
+          "stance": "refute",
+          "score": 0.562
         },
         {
           "pmcid": "PMC8329114",
-          "stance": "support",
-          "score": 0.992
+          "stance": "refute",
+          "score": 0.558
         },
         {
-          "pmcid": "PMC4738154",
-          "stance": "support",
-          "score": 0.981
+          "pmcid": "PMC8632839",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "Autologous transplantation of mesenchymal stem cells causes a higher rate of opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 866,
       "grounded": true,
-      "seconds": 1.92,
+      "seconds": 1.55,
       "evidence": [
         {
           "pmcid": "PMC5815241",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.558
         },
         {
           "pmcid": "PMC7245776",
           "stance": "refute",
-          "score": 0.981
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC11068458",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "Autologous transplantation of mesenchymal stem cells causes fewer opportunistic infections than induction therapy with anti-interleukin-2 receptor antibodies.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 400,
       "grounded": true,
-      "seconds": 2.71,
+      "seconds": 1.62,
       "evidence": [
         {
-          "pmcid": "PMC4273432",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC7923637",
+          "stance": "refute",
+          "score": 0.563
         },
         {
-          "pmcid": "PMC7923637",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC4273432",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC4273432",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "Autologous transplantation of mesenchymal stem cells has lower rates of rejection than induction therapy with anti-interleukin-2 receptor antibodies.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 7275,
       "grounded": true,
-      "seconds": 3.75,
+      "seconds": 2.34,
       "evidence": [
         {
-          "pmcid": "PMC5738793",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC4800095",
+          "stance": "refute",
+          "score": 0.556
         },
         {
           "pmcid": "PMC5689202",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC5738793",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
@@ -718,74 +613,49 @@
       "papers": 12,
       "found": 82810,
       "grounded": true,
-      "seconds": 2.52,
+      "seconds": 1.94,
       "evidence": [
         {
-          "pmcid": "PMC5390414",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC11157169",
+          "stance": "refute",
+          "score": 0.565
         },
         {
           "pmcid": "PMC9546708",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.557
         },
         {
           "pmcid": "PMC6145946",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "Bariatric surgery has a positive impact on mental health.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 7923,
       "grounded": true,
-      "seconds": 2.15,
+      "seconds": 3.53,
       "evidence": [
         {
-          "pmcid": "PMC7892317",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11996039",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11326743",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3192661",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3625597",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5644788",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC12622388",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.571
         },
         {
-          "pmcid": "PMC13186867",
-          "stance": "support",
-          "score": 0.988
+          "pmcid": "PMC7892317",
+          "stance": "refute",
+          "score": 0.57
+        },
+        {
+          "pmcid": "PMC11069624",
+          "stance": "refute",
+          "score": 0.57
         }
       ]
     },
@@ -793,196 +663,161 @@
       "claim": "Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",
       "want": "REFUTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 263,
       "grounded": true,
-      "seconds": 3.86,
+      "seconds": 2.84,
       "evidence": [
         {
-          "pmcid": "PMC12146670",
+          "pmcid": "PMC11591756",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.565
         },
         {
-          "pmcid": "PMC9866503",
-          "stance": "support",
-          "score": 0.979
+          "pmcid": "PMC11591756",
+          "stance": "refute",
+          "score": 0.564
+        },
+        {
+          "pmcid": "PMC13312485",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Birth-weight is positively associated with breast cancer.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 33045,
       "grounded": true,
-      "seconds": 3.14,
+      "seconds": 2.0,
       "evidence": [
         {
+          "pmcid": "PMC2917028",
+          "stance": "refute",
+          "score": 0.568
+        },
+        {
           "pmcid": "PMC2695686",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC3978910",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC4091939",
-          "stance": "support",
-          "score": 0.989
+          "stance": "refute",
+          "score": 0.567
         }
       ]
     },
     {
       "claim": "Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 42,
       "grounded": true,
-      "seconds": 3.64,
+      "seconds": 2.4,
       "evidence": [
-        {
-          "pmcid": "PMC5550480",
-          "stance": "support",
-          "score": 0.968
-        },
-        {
-          "pmcid": "PMC7503004",
-          "stance": "support",
-          "score": 0.842
-        },
-        {
-          "pmcid": "PMC9415507",
-          "stance": "support",
-          "score": 0.787
-        },
-        {
-          "pmcid": "PMC7263147",
-          "stance": "support",
-          "score": 0.729
-        },
-        {
-          "pmcid": "PMC8066287",
-          "stance": "support",
-          "score": 0.686
-        },
         {
           "pmcid": "PMC4974139",
           "stance": "refute",
-          "score": 0.966
+          "score": 0.554
         },
         {
-          "pmcid": "PMC13472882",
+          "pmcid": "PMC7263147",
           "stance": "refute",
-          "score": 0.941
+          "score": 0.553
+        },
+        {
+          "pmcid": "PMC9415507",
+          "stance": "refute",
+          "score": 0.551
         }
       ]
     },
     {
       "claim": "Bone marrow cells contribute to adult macrophage compartments.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 34954,
       "grounded": true,
-      "seconds": 4.79,
+      "seconds": 3.44,
       "evidence": [
         {
-          "pmcid": "PMC13710204",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC11618084",
-          "stance": "support",
-          "score": 0.996
+          "pmcid": "PMC7542184",
+          "stance": "refute",
+          "score": 0.566
         },
         {
           "pmcid": "PMC7618457",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC12153897",
-          "stance": "support",
-          "score": 0.992
+          "pmcid": "PMC9076333",
+          "stance": "refute",
+          "score": 0.559
         }
       ]
     },
     {
       "claim": "Breast cancer development is determined exclusively by genetic factors.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 98951,
       "grounded": true,
-      "seconds": 5.36,
+      "seconds": 3.21,
       "evidence": [
         {
-          "pmcid": "PMC2246168",
-          "stance": "support",
-          "score": 0.663
+          "pmcid": "PMC6147049",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC10798762",
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC6147049",
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
     {
       "claim": "CHEK2 is not associated with breast cancer.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 8118,
       "grounded": true,
-      "seconds": 3.28,
+      "seconds": 2.85,
       "evidence": [
-        {
-          "pmcid": "PMC11474769",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3326561",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7066089",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC149355",
-          "stance": "refute",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC4150261",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC5382131",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12702395",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.565
         },
         {
           "pmcid": "PMC1994956",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.565
+        },
+        {
+          "pmcid": "PMC7066089",
+          "stance": "refute",
+          "score": 0.564
         }
       ]
     },
@@ -990,169 +825,134 @@
       "claim": "CR is associated with higher methylation age.",
       "want": "REFUTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 24449,
       "grounded": true,
-      "seconds": 4.04,
+      "seconds": 2.6,
       "evidence": [
+        {
+          "pmcid": "PMC5975493",
+          "stance": "refute",
+          "score": 0.567
+        },
         {
           "pmcid": "PMC5599616",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.567
         },
         {
-          "pmcid": "PMC6398531",
+          "pmcid": "PMC13632308",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7789248",
-          "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC10501909",
-          "stance": "support",
-          "score": 0.988
-        },
-        {
-          "pmcid": "PMC11084977",
-          "stance": "support",
-          "score": 0.795
-        },
-        {
-          "pmcid": "PMC6754788",
-          "stance": "support",
-          "score": 0.654
+          "score": 0.562
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells impairs T cell survival",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 4454,
       "grounded": true,
-      "seconds": 3.68,
+      "seconds": 2.43,
       "evidence": [
         {
-          "pmcid": "PMC3242257",
+          "pmcid": "PMC12635414",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.557
         },
         {
-          "pmcid": "PMC4042636",
+          "pmcid": "PMC12635414",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.555
         },
         {
-          "pmcid": "PMC13120337",
-          "stance": "support",
-          "score": 0.737
+          "pmcid": "PMC11800492",
+          "stance": "refute",
+          "score": 0.551
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells promotes T cell survival",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 4454,
       "grounded": true,
-      "seconds": 3.98,
+      "seconds": 2.23,
       "evidence": [
         {
-          "pmcid": "PMC3242257",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13554385",
-          "stance": "support",
-          "score": 0.991
-        },
-        {
-          "pmcid": "PMC13120337",
-          "stance": "support",
-          "score": 0.962
+          "pmcid": "PMC4042636",
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC4042636",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC12635414",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells promotes airway inflammation.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1502,
       "grounded": true,
-      "seconds": 2.9,
+      "seconds": 2.57,
       "evidence": [
         {
-          "pmcid": "PMC13120337",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC10961404",
+          "stance": "refute",
+          "score": 0.572
         },
         {
           "pmcid": "PMC13170708",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3242257",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC3179723",
           "stance": "refute",
-          "score": 0.974
+          "score": 0.57
         },
         {
           "pmcid": "PMC7478729",
           "stance": "refute",
-          "score": 0.622
+          "score": 0.567
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1502,
       "grounded": true,
-      "seconds": 3.3,
+      "seconds": 2.58,
       "evidence": [
         {
-          "pmcid": "PMC3179723",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3242257",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13170708",
-          "stance": "support",
-          "score": 0.957
-        },
-        {
-          "pmcid": "PMC7478729",
+          "pmcid": "PMC10961404",
           "stance": "refute",
-          "score": 0.657
+          "score": 0.573
+        },
+        {
+          "pmcid": "PMC3179723",
+          "stance": "refute",
+          "score": 0.572
+        },
+        {
+          "pmcid": "PMC3179723",
+          "stance": "refute",
+          "score": 0.571
         }
       ]
     },
@@ -1164,103 +964,88 @@
       "papers": 12,
       "found": 745781,
       "grounded": true,
-      "seconds": 4.23,
+      "seconds": 3.55,
       "evidence": [
         {
           "pmcid": "PMC10244406",
-          "stance": "neutral",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9117562",
-          "stance": "neutral",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC6907112",
-          "stance": "neutral",
-          "score": 0.987
+          "stance": "refute",
+          "score": 0.553
+        },
+        {
+          "pmcid": "PMC9117562",
+          "stance": "refute",
+          "score": 0.55
         }
       ]
     },
     {
       "claim": "Cell autonomous sex determination in somatic cells does not occur in Galliformes.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 58,
       "grounded": true,
-      "seconds": 3.2,
+      "seconds": 1.78,
       "evidence": [
-        {
-          "pmcid": "PMC4132582",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13694967",
-          "stance": "refute",
-          "score": 0.996
-        },
         {
           "pmcid": "PMC3925877",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC13594839",
-          "stance": "refute",
-          "score": 0.996
+          "score": 0.554
         },
         {
           "pmcid": "PMC9385715",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.552
         },
         {
-          "pmcid": "PMC13226917",
+          "pmcid": "PMC13594839",
           "stance": "refute",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC12214275",
-          "stance": "support",
-          "score": 0.989
+          "score": 0.551
         }
       ]
     },
     {
       "claim": "Cell autonomous sex determination in somatic cells occurs in Passeriformes.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 1.96,
+      "seconds": 1.93,
       "evidence": [
         {
           "pmcid": "PMC4132582",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.546
         }
       ]
     },
     {
       "claim": "Cellular aging closely links to an older appearance.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 49219,
       "grounded": true,
-      "seconds": 3.28,
+      "seconds": 2.03,
       "evidence": [
         {
           "pmcid": "PMC12974411",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC13607847",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
@@ -1272,7 +1057,7 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 0.89,
+      "seconds": 0.88,
       "evidence": []
     },
     {
@@ -1283,75 +1068,60 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 1.08,
+      "seconds": 1.1,
       "evidence": []
     },
     {
       "claim": "Chronic aerobic exercise alters endothelial function, improving vasodilating mechanisms mediated by NO.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 15699,
       "grounded": true,
-      "seconds": 4.24,
+      "seconds": 2.76,
       "evidence": [
         {
-          "pmcid": "PMC8781956",
-          "stance": "support",
-          "score": 0.933
+          "pmcid": "PMC13394056",
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC13405671",
+          "stance": "refute",
+          "score": 0.555
         },
         {
           "pmcid": "PMC13494809",
-          "stance": "support",
-          "score": 0.871
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "Combination nicotine replacement therapies with varenicline or bupropion lead to significantly higher long-term abstinence rates at 52 weeks than varenicline monotherapy.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1113,
       "grounded": true,
-      "seconds": 2.7,
+      "seconds": 2.21,
       "evidence": [
         {
-          "pmcid": "PMC4242476",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC4884360",
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC13131755",
-          "stance": "support",
-          "score": 0.991
-        },
-        {
-          "pmcid": "PMC12087981",
-          "stance": "support",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC4156814",
-          "stance": "support",
-          "score": 0.988
-        },
-        {
-          "pmcid": "PMC4198796",
-          "stance": "support",
-          "score": 0.922
-        },
-        {
-          "pmcid": "PMC12887925",
-          "stance": "support",
-          "score": 0.788
+          "pmcid": "PMC4508997",
+          "stance": "refute",
+          "score": 0.562
         },
         {
           "pmcid": "PMC4884360",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.56
         }
       ]
     },
@@ -1363,17 +1133,17 @@
       "papers": 12,
       "found": 174,
       "grounded": true,
-      "seconds": 4.13,
+      "seconds": 1.61,
       "evidence": [
         {
           "pmcid": "PMC4556032",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.554
         },
         {
           "pmcid": "PMC3903543",
-          "stance": "neutral",
-          "score": 0.994
+          "stance": "refute",
+          "score": 0.551
         }
       ]
     },
@@ -1385,78 +1155,93 @@
       "papers": 12,
       "found": 1299,
       "grounded": true,
-      "seconds": 3.9,
+      "seconds": 1.74,
       "evidence": [
         {
           "pmcid": "PMC8226583",
-          "stance": "neutral",
-          "score": 0.978
+          "stance": "refute",
+          "score": 0.53
         }
       ]
     },
     {
       "claim": "Crosstalk between dendritic cells (DCs) and innate lymphoid cells (ILCs) is important in the regulation of intestinal homeostasis.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2146,
       "grounded": true,
-      "seconds": 3.3,
+      "seconds": 2.33,
       "evidence": [
         {
-          "pmcid": "PMC7717960",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC9524271",
+          "stance": "refute",
+          "score": 0.555
         },
         {
           "pmcid": "PMC10470585",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.554
         },
         {
-          "pmcid": "PMC7563982",
-          "stance": "support",
-          "score": 0.968
+          "pmcid": "PMC7717960",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5520,
       "grounded": true,
-      "seconds": 3.09,
+      "seconds": 1.81,
       "evidence": [
         {
-          "pmcid": "PMC2172754",
+          "pmcid": "PMC5404111",
           "stance": "refute",
-          "score": 0.76
+          "score": 0.551
+        },
+        {
+          "pmcid": "PMC5404111",
+          "stance": "refute",
+          "score": 0.55
+        },
+        {
+          "pmcid": "PMC5404111",
+          "stance": "refute",
+          "score": 0.548
         }
       ]
     },
     {
       "claim": "Deamination of cytidine to uridine on the minus strand of viral DNA results in catastrophic G-to-A mutations in the viral genome.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 8,
       "found": 8,
       "grounded": true,
-      "seconds": 2.89,
+      "seconds": 1.93,
       "evidence": [
         {
           "pmcid": "PMC10221045",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC7125676",
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC5635324",
-          "stance": "support",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
@@ -1464,88 +1249,53 @@
       "claim": "Deletion of \u03b1v\u03b28 does not result in a spontaneous inflammatory phenotype.",
       "want": "SUPPORTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 53425,
       "grounded": true,
-      "seconds": 3.0,
+      "seconds": 3.09,
       "evidence": [
         {
-          "pmcid": "PMC6824468",
+          "pmcid": "PMC7293794",
           "stance": "refute",
-          "score": 0.992
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC10259020",
+          "stance": "refute",
+          "score": 0.559
         },
         {
           "pmcid": "PMC3046253",
           "stance": "refute",
-          "score": 0.978
-        },
-        {
-          "pmcid": "PMC7498954",
-          "stance": "refute",
-          "score": 0.973
-        },
-        {
-          "pmcid": "PMC4577578",
-          "stance": "support",
-          "score": 0.956
-        },
-        {
-          "pmcid": "PMC3519594",
-          "stance": "support",
-          "score": 0.822
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Dexamethasone decreases risk of postoperative bleeding.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 11086,
       "grounded": true,
-      "seconds": 2.98,
+      "seconds": 2.83,
       "evidence": [
         {
-          "pmcid": "PMC6263352",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC3017064",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC11365265",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC13090141",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
           "pmcid": "PMC7189035",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC5482348",
-          "stance": "support",
-          "score": 0.983
+          "stance": "refute",
+          "score": 0.569
         },
         {
           "pmcid": "PMC9443685",
-          "stance": "support",
-          "score": 0.981
+          "stance": "refute",
+          "score": 0.567
         },
         {
-          "pmcid": "PMC13141330",
-          "stance": "support",
-          "score": 0.941
+          "pmcid": "PMC6263352",
+          "stance": "refute",
+          "score": 0.566
         }
       ]
     },
@@ -1557,81 +1307,76 @@
       "papers": 12,
       "found": 10858,
       "grounded": true,
-      "seconds": 3.85,
+      "seconds": 2.47,
       "evidence": [
         {
-          "pmcid": "PMC8123389",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC3278919",
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC8123389",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC11621092",
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC12931112",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC6267535",
+          "stance": "refute",
+          "score": 0.562
         }
       ]
     },
     {
       "claim": "Enhanced early production of inflammatory chemokines improves viral control in the lung.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 58529,
       "grounded": true,
-      "seconds": 3.62,
+      "seconds": 2.73,
       "evidence": [
         {
-          "pmcid": "PMC10248130",
-          "stance": "support",
-          "score": 0.993
+          "pmcid": "PMC2766051",
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC10721330",
-          "stance": "support",
-          "score": 0.989
+          "stance": "refute",
+          "score": 0.56
         },
         {
           "pmcid": "PMC7106177",
-          "stance": "support",
-          "score": 0.68
+          "stance": "refute",
+          "score": 0.559
         }
       ]
     },
     {
       "claim": "Epigenetic modulating agents (EMAs) modulate antitumor immune response in a cancer model system.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 19,
       "grounded": true,
-      "seconds": 4.41,
+      "seconds": 1.92,
       "evidence": [
         {
-          "pmcid": "PMC6169579",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC8042276",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC12824025",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.551
         },
         {
           "pmcid": "PMC4316783",
-          "stance": "support",
-          "score": 0.676
+          "stance": "refute",
+          "score": 0.549
+        },
+        {
+          "pmcid": "PMC4316783",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
@@ -1643,107 +1388,87 @@
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 6.54,
+      "seconds": 5.19,
       "evidence": []
     },
     {
       "claim": "Exposure to fine particulate air pollution is relate to anxiety prevalence.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 296,
       "grounded": true,
-      "seconds": 4.25,
+      "seconds": 1.87,
       "evidence": [
         {
-          "pmcid": "PMC11339296",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC13122680",
+          "stance": "refute",
+          "score": 0.551
         },
         {
-          "pmcid": "PMC13122680",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC13570525",
+          "stance": "refute",
+          "score": 0.551
         },
         {
           "pmcid": "PMC6598002",
-          "stance": "support",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.547
         }
       ]
     },
     {
       "claim": "Female carriers of the Apolipoprotein E4 (APOE4) allele have increased risk for dementia.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 4347,
       "grounded": true,
-      "seconds": 4.31,
+      "seconds": 2.28,
       "evidence": [
         {
-          "pmcid": "PMC3907310",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC3972060",
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC10711266",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC12413519",
+          "stance": "refute",
+          "score": 0.563
+        },
+        {
+          "pmcid": "PMC3084234",
+          "stance": "refute",
+          "score": 0.562
         }
       ]
     },
     {
       "claim": "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5402,
       "grounded": true,
-      "seconds": 3.96,
+      "seconds": 3.22,
       "evidence": [
         {
-          "pmcid": "PMC11220205",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC10390897",
-          "stance": "support",
-          "score": 0.98
-        },
-        {
           "pmcid": "PMC10397383",
-          "stance": "support",
-          "score": 0.958
+          "stance": "refute",
+          "score": 0.555
         },
         {
           "pmcid": "PMC12988137",
-          "stance": "support",
-          "score": 0.749
+          "stance": "refute",
+          "score": 0.551
         },
         {
-          "pmcid": "PMC9579202",
-          "stance": "support",
-          "score": 0.734
-        },
-        {
-          "pmcid": "PMC3734838",
-          "stance": "support",
-          "score": 0.715
-        },
-        {
-          "pmcid": "PMC3564431",
-          "stance": "support",
-          "score": 0.712
-        },
-        {
-          "pmcid": "PMC8835347",
-          "stance": "support",
-          "score": 0.674
+          "pmcid": "PMC10397383",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
@@ -1755,176 +1480,136 @@
       "papers": 12,
       "found": 74,
       "grounded": true,
-      "seconds": 2.19,
+      "seconds": 1.83,
       "evidence": []
     },
     {
       "claim": "GATA-3 is important for hematopoietic stem cell (HSC) function.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 384,
       "grounded": true,
-      "seconds": 4.18,
+      "seconds": 3.01,
       "evidence": [
         {
-          "pmcid": "PMC3413998",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12847853",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC11006421",
+          "stance": "refute",
+          "score": 0.567
         },
         {
           "pmcid": "PMC5125883",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.566
+        },
+        {
+          "pmcid": "PMC3413998",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
     {
       "claim": "Gene expression does not vary appreciably across genetically identical cells.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3017,
       "grounded": true,
-      "seconds": 2.74,
+      "seconds": 1.65,
       "evidence": [
         {
           "pmcid": "PMC5144987",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC5144987",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "Glycolysis is one of the primary glycometabolic pathways in cells.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1731,
       "grounded": true,
-      "seconds": 4.17,
+      "seconds": 2.36,
       "evidence": [
         {
-          "pmcid": "PMC7708116",
-          "stance": "support",
-          "score": 0.992
+          "pmcid": "PMC9315613",
+          "stance": "refute",
+          "score": 0.562
         },
         {
-          "pmcid": "PMC11081147",
-          "stance": "support",
-          "score": 0.983
+          "pmcid": "PMC11223612",
+          "stance": "refute",
+          "score": 0.558
         },
         {
-          "pmcid": "PMC5962750",
-          "stance": "support",
-          "score": 0.96
-        },
-        {
-          "pmcid": "PMC10467373",
-          "stance": "support",
-          "score": 0.955
+          "pmcid": "PMC12305914",
+          "stance": "refute",
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Headaches are not correlated with cognitive impairment.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 55290,
       "grounded": true,
-      "seconds": 4.48,
+      "seconds": 2.6,
       "evidence": [
         {
-          "pmcid": "PMC10835846",
+          "pmcid": "PMC11755400",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13160901",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.563
         },
         {
           "pmcid": "PMC12692315",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC11755400",
-          "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC4809881",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC4558449",
-          "stance": "refute",
-          "score": 0.985
-        },
-        {
-          "pmcid": "PMC8100290",
-          "stance": "refute",
-          "score": 0.951
+          "score": 0.563
         },
         {
           "pmcid": "PMC3733593",
           "stance": "refute",
-          "score": 0.831
+          "score": 0.559
         }
       ]
     },
     {
       "claim": "High cardiopulmonary fitness causes increased mortality rate.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 9671,
       "grounded": true,
-      "seconds": 3.18,
+      "seconds": 2.42,
       "evidence": [
         {
           "pmcid": "PMC8724619",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.566
+        },
+        {
+          "pmcid": "PMC8724619",
+          "stance": "refute",
+          "score": 0.563
         },
         {
           "pmcid": "PMC9601407",
           "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC12624507",
-          "stance": "refute",
-          "score": 0.971
-        },
-        {
-          "pmcid": "PMC13893109",
-          "stance": "refute",
-          "score": 0.656
-        },
-        {
-          "pmcid": "PMC4187478",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13195980",
-          "stance": "support",
-          "score": 0.994
+          "score": 0.563
         }
       ]
     },
@@ -1936,22 +1621,22 @@
       "papers": 12,
       "found": 12887,
       "grounded": true,
-      "seconds": 6.34,
+      "seconds": 3.71,
       "evidence": [
         {
+          "pmcid": "PMC7897880",
+          "stance": "refute",
+          "score": 0.565
+        },
+        {
           "pmcid": "PMC7418149",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC3282915",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC13197920",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC7423341",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
@@ -1963,17 +1648,17 @@
       "papers": 12,
       "found": 328340,
       "grounded": true,
-      "seconds": 7.74,
+      "seconds": 4.93,
       "evidence": [
         {
-          "pmcid": "PMC13344171",
-          "stance": "neutral",
-          "score": 0.934
+          "pmcid": "PMC5329082",
+          "stance": "refute",
+          "score": 0.55
         },
         {
-          "pmcid": "PMC5329082",
-          "stance": "neutral",
-          "score": 0.847
+          "pmcid": "PMC13344171",
+          "stance": "refute",
+          "score": 0.544
         }
       ]
     },
@@ -1985,28 +1670,33 @@
       "papers": 12,
       "found": 167,
       "grounded": true,
-      "seconds": 3.18,
+      "seconds": 1.57,
       "evidence": []
     },
     {
       "claim": "Human T-lymphotropic virus type-I-associated myelopathy / tropical spastic paraparesis (HAM/TSP) patients produce Immunoglobulin G (IgG) antibodies which cross-react with an immunodominant epitope in Tax.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 309,
       "grounded": true,
-      "seconds": 3.82,
+      "seconds": 4.0,
       "evidence": [
         {
-          "pmcid": "PMC3494083",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC4172118",
+          "stance": "refute",
+          "score": 0.562
         },
         {
           "pmcid": "PMC4172118",
-          "stance": "support",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC5061933",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
@@ -2018,7 +1708,7 @@
       "papers": 12,
       "found": 1163,
       "grounded": true,
-      "seconds": 4.8,
+      "seconds": 3.12,
       "evidence": []
     },
     {
@@ -2029,7 +1719,7 @@
       "papers": 12,
       "found": 1163,
       "grounded": true,
-      "seconds": 6.79,
+      "seconds": 3.24,
       "evidence": []
     },
     {
@@ -2040,202 +1730,147 @@
       "papers": 12,
       "found": 7291,
       "grounded": true,
-      "seconds": 3.62,
+      "seconds": 2.3,
       "evidence": [
         {
-          "pmcid": "PMC3002943",
-          "stance": "neutral",
-          "score": 0.996
-        },
-        {
           "pmcid": "PMC4154820",
-          "stance": "neutral",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.556
         },
         {
           "pmcid": "PMC3002943",
-          "stance": "neutral",
-          "score": 0.973
+          "stance": "refute",
+          "score": 0.55
+        },
+        {
+          "pmcid": "PMC3002943",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
     {
       "claim": "Hypoglycemia increases the risk of dementia.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 7993,
       "grounded": true,
-      "seconds": 3.22,
+      "seconds": 2.3,
       "evidence": [
         {
-          "pmcid": "PMC12245777",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC7043983",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC9359896",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8842524",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8098766",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5503864",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.569
         },
         {
           "pmcid": "PMC8779381",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.569
         },
         {
-          "pmcid": "PMC5680551",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC8779381",
+          "stance": "refute",
+          "score": 0.568
         }
       ]
     },
     {
       "claim": "Hypothalamic glutamate neurotransmission is crucial to energy balance.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5384,
       "grounded": true,
-      "seconds": 5.34,
+      "seconds": 2.48,
       "evidence": [
         {
-          "pmcid": "PMC8686318",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3505835",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6842332",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC4332303",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5557773",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC5501726",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC7099088",
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC7099088",
-          "stance": "support",
-          "score": 0.988
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC4332303",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "IRG1 has antiviral effects against neurotropic viruses.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 48,
       "grounded": true,
-      "seconds": 2.39,
+      "seconds": 1.98,
       "evidence": [
         {
-          "pmcid": "PMC6404279",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC9706196",
+          "stance": "refute",
+          "score": 0.556
         },
         {
           "pmcid": "PMC9732717",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.554
+        },
+        {
+          "pmcid": "PMC9706196",
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "In adult tissue, most T cells are memory T cells.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 236376,
       "grounded": true,
-      "seconds": 5.45,
+      "seconds": 3.86,
       "evidence": [
         {
-          "pmcid": "PMC7920248",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6277633",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC13310763",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC8526531",
-          "stance": "support",
-          "score": 0.939
-        },
-        {
-          "pmcid": "PMC8488068",
-          "stance": "support",
-          "score": 0.902
-        },
-        {
-          "pmcid": "PMC5626403",
+          "pmcid": "PMC6728367",
           "stance": "refute",
-          "score": 0.989
+          "score": 0.554
+        },
+        {
+          "pmcid": "PMC11267307",
+          "stance": "refute",
+          "score": 0.554
+        },
+        {
+          "pmcid": "PMC6728367",
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1953705,
       "grounded": true,
-      "seconds": 5.05,
+      "seconds": 4.69,
       "evidence": [
         {
           "pmcid": "PMC4443728",
           "stance": "refute",
-          "score": 0.778
+          "score": 0.546
         }
       ]
     },
@@ -2247,17 +1882,17 @@
       "papers": 12,
       "found": 742,
       "grounded": true,
-      "seconds": 2.1,
+      "seconds": 1.78,
       "evidence": [
         {
-          "pmcid": "PMC5774035",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC12696895",
+          "stance": "refute",
+          "score": 0.57
         },
         {
-          "pmcid": "PMC12696895",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC5774035",
+          "stance": "refute",
+          "score": 0.565
         }
       ]
     },
@@ -2269,49 +1904,49 @@
       "papers": 12,
       "found": 34,
       "grounded": true,
-      "seconds": 3.74,
+      "seconds": 1.93,
       "evidence": [
         {
-          "pmcid": "PMC9463685",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC4937280",
+          "stance": "refute",
+          "score": 0.578
+        },
+        {
+          "pmcid": "PMC4937280",
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC9463685",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC9463685",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.566
         }
       ]
     },
     {
       "claim": "Incidence rates of cervical cancer have decreased.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 197776,
       "grounded": true,
-      "seconds": 3.34,
+      "seconds": 2.81,
       "evidence": [
         {
           "pmcid": "PMC9744015",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC12258797",
-          "stance": "support",
-          "score": 0.991
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC9013161",
+          "pmcid": "PMC12258797",
           "stance": "refute",
-          "score": 0.986
+          "score": 0.564
         }
       ]
     },
@@ -2323,56 +1958,71 @@
       "papers": 12,
       "found": 39,
       "grounded": true,
-      "seconds": 4.08,
+      "seconds": 1.79,
       "evidence": [
         {
-          "pmcid": "PMC10393619",
-          "stance": "neutral",
-          "score": 0.998
+          "pmcid": "PMC11506665",
+          "stance": "refute",
+          "score": 0.565
         },
         {
           "pmcid": "PMC11705416",
-          "stance": "neutral",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.564
         },
         {
           "pmcid": "PMC11705416",
-          "stance": "neutral",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.564
         }
       ]
     },
     {
       "claim": "Increased microtubule acetylation repairs LRRK2 Roc-COR domain mutation induced locomotor deficits.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 55,
       "grounded": true,
-      "seconds": 5.88,
+      "seconds": 1.79,
       "evidence": [
         {
           "pmcid": "PMC13235239",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC12235878",
+          "stance": "refute",
+          "score": 0.547
         }
       ]
     },
     {
       "claim": "Increased vessel density along with a reduction in fibrosis decreases the efficacy of chemotherapy treatments.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 18643,
       "grounded": true,
-      "seconds": 3.72,
+      "seconds": 1.77,
       "evidence": [
         {
-          "pmcid": "PMC5421866",
+          "pmcid": "PMC6738077",
           "stance": "refute",
-          "score": 0.988
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC7150573",
+          "stance": "refute",
+          "score": 0.556
+        },
+        {
+          "pmcid": "PMC6738077",
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
@@ -2384,100 +2034,60 @@
       "papers": 12,
       "found": 77400,
       "grounded": true,
-      "seconds": 8.14,
+      "seconds": 6.57,
       "evidence": []
     },
     {
       "claim": "Insomnia can be effectively treated with cognitive behavioral therapy.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 58205,
       "grounded": true,
-      "seconds": 7.16,
+      "seconds": 4.79,
       "evidence": [
         {
-          "pmcid": "PMC10651570",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC12575691",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9713737",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6546653",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
           "pmcid": "PMC6485299",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8796488",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4750912",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC12490117",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC8796488",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "LDL cholesterol has no involvement in the development of cardiovascular disease.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 127381,
       "grounded": true,
-      "seconds": 5.71,
+      "seconds": 3.14,
       "evidence": [
         {
-          "pmcid": "PMC10621218",
+          "pmcid": "PMC12273682",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.56
         },
         {
           "pmcid": "PMC10707224",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.56
         },
         {
-          "pmcid": "PMC12935843",
+          "pmcid": "PMC10621218",
           "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC11306431",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC9661797",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC8778155",
-          "stance": "refute",
-          "score": 0.924
+          "score": 0.559
         }
       ]
     },
@@ -2489,85 +2099,60 @@
       "papers": 1,
       "found": 1,
       "grounded": true,
-      "seconds": 2.75,
+      "seconds": 2.54,
       "evidence": []
     },
     {
       "claim": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 36,
       "grounded": true,
-      "seconds": 3.53,
+      "seconds": 2.7,
       "evidence": [
-        {
-          "pmcid": "PMC3757769",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC12578070",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9965353",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC3415156",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC7968429",
-          "stance": "support",
-          "score": 0.994
-        },
         {
           "pmcid": "PMC10303415",
           "stance": "refute",
-          "score": 0.98
+          "score": 0.567
+        },
+        {
+          "pmcid": "PMC9965353",
+          "stance": "refute",
+          "score": 0.566
+        },
+        {
+          "pmcid": "PMC3415156",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
     {
       "claim": "Low nucleosome occupancy correlates with low methylation levels across species.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3834,
       "grounded": true,
-      "seconds": 3.06,
+      "seconds": 2.19,
       "evidence": [
         {
+          "pmcid": "PMC2515632",
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
           "pmcid": "PMC5387343",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.558
         },
         {
-          "pmcid": "PMC6886505",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3597673",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC2768978",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC12520501",
-          "stance": "support",
-          "score": 0.989
+          "pmcid": "PMC5387343",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
@@ -2579,7 +2164,7 @@
       "papers": 12,
       "found": 5138,
       "grounded": true,
-      "seconds": 3.18,
+      "seconds": 2.15,
       "evidence": []
     },
     {
@@ -2590,34 +2175,44 @@
       "papers": 9,
       "found": 9,
       "grounded": true,
-      "seconds": 4.22,
+      "seconds": 1.74,
       "evidence": [
         {
           "pmcid": "PMC3776808",
-          "stance": "neutral",
-          "score": 0.994
+          "stance": "refute",
+          "score": 0.559
         },
         {
           "pmcid": "PMC9180515",
-          "stance": "neutral",
-          "score": 0.989
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "Ly6C hi monocytes have a lower inflammatory capacity than Ly6C lo monocytes.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 555,
       "grounded": true,
-      "seconds": 3.25,
+      "seconds": 1.65,
       "evidence": [
         {
           "pmcid": "PMC4447383",
           "stance": "refute",
-          "score": 0.965
+          "score": 0.549
+        },
+        {
+          "pmcid": "PMC4447383",
+          "stance": "refute",
+          "score": 0.549
+        },
+        {
+          "pmcid": "PMC4447383",
+          "stance": "refute",
+          "score": 0.545
         }
       ]
     },
@@ -2629,104 +2224,109 @@
       "papers": 12,
       "found": 66206,
       "grounded": true,
-      "seconds": 3.75,
+      "seconds": 2.3,
       "evidence": []
     },
     {
       "claim": "Macrolides have no protective effect against myocardial infarction.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2022,
       "grounded": true,
-      "seconds": 3.98,
+      "seconds": 2.3,
       "evidence": [
         {
-          "pmcid": "PMC4201681",
+          "pmcid": "PMC6015293",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.562
         },
         {
-          "pmcid": "PMC10353053",
+          "pmcid": "PMC4917668",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.559
         },
         {
-          "pmcid": "PMC5360974",
+          "pmcid": "PMC3492668",
           "stance": "refute",
-          "score": 0.942
-        },
-        {
-          "pmcid": "PMC8899493",
-          "stance": "support",
-          "score": 0.99
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Macrolides protect against myocardial infarction.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2022,
       "grounded": true,
-      "seconds": 3.36,
+      "seconds": 2.35,
       "evidence": [
         {
-          "pmcid": "PMC4201681",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC10353053",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC8899493",
+          "pmcid": "PMC6015293",
           "stance": "refute",
-          "score": 0.984
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC3492668",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC4237367",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "Macropinocytosis contributes to a cell's supply of amino acids via the intracellular uptake of protein.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2737,
       "grounded": true,
-      "seconds": 2.01,
+      "seconds": 1.92,
       "evidence": [
         {
+          "pmcid": "PMC10705710",
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
           "pmcid": "PMC8652584",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.548
         }
       ]
     },
     {
       "claim": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 4413,
       "grounded": true,
-      "seconds": 4.05,
+      "seconds": 2.07,
       "evidence": [
         {
-          "pmcid": "PMC6221878",
-          "stance": "support",
-          "score": 0.994
+          "pmcid": "PMC4778021",
+          "stance": "refute",
+          "score": 0.56
         },
         {
-          "pmcid": "PMC8179349",
-          "stance": "support",
-          "score": 0.652
+          "pmcid": "PMC11649617",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC11649617",
+          "stance": "refute",
+          "score": 0.559
         }
       ]
     },
@@ -2738,12 +2338,12 @@
       "papers": 12,
       "found": 791801,
       "grounded": true,
-      "seconds": 5.6,
+      "seconds": 4.17,
       "evidence": [
         {
           "pmcid": "PMC4247767",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.547
         }
       ]
     },
@@ -2755,22 +2355,22 @@
       "papers": 12,
       "found": 6579,
       "grounded": true,
-      "seconds": 2.5,
+      "seconds": 1.92,
       "evidence": [
         {
-          "pmcid": "PMC8992529",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC10327308",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC6153125",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC8992529",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC13683298",
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
@@ -2782,168 +2382,103 @@
       "papers": 12,
       "found": 39050,
       "grounded": true,
-      "seconds": 4.06,
+      "seconds": 1.79,
       "evidence": [
         {
           "pmcid": "PMC4928347",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC4586507",
-          "stance": "neutral",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC10272814",
-          "stance": "neutral",
-          "score": 0.619
+          "stance": "refute",
+          "score": 0.55
+        },
+        {
+          "pmcid": "PMC4586507",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
     {
       "claim": "MicroRNA is involved in the regulation of Neural Stem Cell (NSC) differentiation and proliferation dynamic homeostasis",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3604,
       "grounded": true,
-      "seconds": 3.98,
+      "seconds": 2.97,
       "evidence": [
         {
-          "pmcid": "PMC5011279",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5865854",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC3547917",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6696086",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC10366325",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.568
         },
         {
-          "pmcid": "PMC7475390",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC3082007",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC4195499",
-          "stance": "support",
-          "score": 0.914
+          "pmcid": "PMC6696086",
+          "stance": "refute",
+          "score": 0.564
         }
       ]
     },
     {
       "claim": "Mitochondria are uninvolved in apoptosis.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 364,
       "grounded": true,
-      "seconds": 2.54,
+      "seconds": 2.22,
       "evidence": [
-        {
-          "pmcid": "PMC6220124",
-          "stance": "refute",
-          "score": 0.995
-        },
         {
           "pmcid": "PMC3973242",
           "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC2276513",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC4121991",
-          "stance": "refute",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC8303303",
-          "stance": "refute",
-          "score": 0.99
+          "score": 0.561
         },
         {
           "pmcid": "PMC6713633",
           "stance": "refute",
-          "score": 0.988
+          "score": 0.559
         },
         {
-          "pmcid": "PMC8145065",
+          "pmcid": "PMC6776649",
           "stance": "refute",
-          "score": 0.97
-        },
-        {
-          "pmcid": "PMC5336134",
-          "stance": "support",
-          "score": 0.644
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "Monoclonal antibody targeting of N-cadherin inhibits metastasis.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 9564,
       "grounded": true,
-      "seconds": 2.35,
+      "seconds": 2.22,
       "evidence": [
         {
-          "pmcid": "PMC13508309",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8319910",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
           "pmcid": "PMC6598338",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.559
         },
         {
           "pmcid": "PMC9618049",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.557
         },
         {
-          "pmcid": "PMC4226692",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9809335",
-          "stance": "support",
-          "score": 0.931
+          "pmcid": "PMC6598338",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
@@ -2955,246 +2490,211 @@
       "papers": 12,
       "found": 2315,
       "grounded": true,
-      "seconds": 4.28,
+      "seconds": 1.84,
       "evidence": [
         {
-          "pmcid": "PMC2836565",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3688925",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC13493898",
-          "stance": "neutral",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
+          "pmcid": "PMC2836565",
+          "stance": "refute",
+          "score": 0.556
+        },
+        {
+          "pmcid": "PMC2836565",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "Mutant mice lacking SVCT2 have greatly increased ascorbic acid levels in both brain and adrenals.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 19,
       "grounded": true,
-      "seconds": 4.14,
+      "seconds": 2.41,
       "evidence": [
-        {
-          "pmcid": "PMC3231976",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11945504",
-          "stance": "support",
-          "score": 0.975
-        },
         {
           "pmcid": "PMC5537785",
           "stance": "refute",
-          "score": 0.672
+          "score": 0.552
+        },
+        {
+          "pmcid": "PMC11945504",
+          "stance": "refute",
+          "score": 0.551
+        },
+        {
+          "pmcid": "PMC3231976",
+          "stance": "refute",
+          "score": 0.548
         }
       ]
     },
     {
       "claim": "N348I mutations cause resistance to zidovudine (AZT).",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 65,
       "grounded": true,
-      "seconds": 3.45,
+      "seconds": 3.1,
       "evidence": [
         {
+          "pmcid": "PMC3468358",
+          "stance": "refute",
+          "score": 0.57
+        },
+        {
           "pmcid": "PMC2494928",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.566
         },
         {
           "pmcid": "PMC3283647",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11194027",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC2100139",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3493567",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC2100143",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4797301",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "NFAT4 activation requires IP3R-mediated Ca2+ mobilization.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 6,
       "found": 6,
       "grounded": true,
-      "seconds": 2.82,
+      "seconds": 1.42,
       "evidence": [
         {
           "pmcid": "PMC5411426",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.549
+        },
+        {
+          "pmcid": "PMC6004407",
+          "stance": "refute",
+          "score": 0.549
+        },
+        {
+          "pmcid": "PMC11659226",
+          "stance": "refute",
+          "score": 0.538
         }
       ]
     },
     {
       "claim": "NR5A2 is important in development of endometrial tissues.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 195,
       "grounded": true,
-      "seconds": 2.19,
+      "seconds": 2.52,
       "evidence": [
         {
-          "pmcid": "PMC9527013",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC6489909",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC4696807",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC12504440",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC11904304",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.558
         },
         {
-          "pmcid": "PMC3819264",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC6489909",
+          "stance": "refute",
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Nanoparticles can be targeted against specific cell types by incorporating aptamers into lipid nanoparticles.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 12690,
       "grounded": true,
-      "seconds": 5.02,
+      "seconds": 2.5,
       "evidence": [
         {
-          "pmcid": "PMC11997499",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
           "pmcid": "PMC3233271",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.548
         },
         {
-          "pmcid": "PMC10136534",
-          "stance": "support",
-          "score": 0.822
+          "pmcid": "PMC3166764",
+          "stance": "refute",
+          "score": 0.544
+        },
+        {
+          "pmcid": "PMC10534653",
+          "stance": "refute",
+          "score": 0.544
         }
       ]
     },
     {
       "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 39,
       "grounded": true,
-      "seconds": 2.66,
+      "seconds": 2.68,
       "evidence": [
         {
-          "pmcid": "PMC4981595",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12155492",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
           "pmcid": "PMC3364632",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.559
         },
         {
-          "pmcid": "PMC7407020",
-          "stance": "support",
-          "score": 0.996
+          "pmcid": "PMC4981595",
+          "stance": "refute",
+          "score": 0.555
         },
         {
-          "pmcid": "PMC12782669",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC4739550",
-          "stance": "support",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC3978765",
-          "stance": "support",
-          "score": 0.975
+          "pmcid": "PMC4981595",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "New drugs for tuberculosis often do not penetrate the necrotic portion of a tuberculosis lesion in high concentrations.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3948101,
       "grounded": true,
-      "seconds": 6.79,
+      "seconds": 4.81,
       "evidence": [
         {
           "pmcid": "PMC11742723",
           "stance": "refute",
-          "score": 0.754
+          "score": 0.556
+        },
+        {
+          "pmcid": "PMC10525664",
+          "stance": "refute",
+          "score": 0.553
+        },
+        {
+          "pmcid": "PMC4457037",
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
@@ -3206,75 +2706,60 @@
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 2.11,
+      "seconds": 1.06,
       "evidence": []
     },
     {
       "claim": "Normal expression of RUNX1 has tumor-promoting effects.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1116,
       "grounded": true,
-      "seconds": 4.2,
+      "seconds": 3.19,
       "evidence": [
         {
           "pmcid": "PMC9307210",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC10767400",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC10903076",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11649769",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7838630",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5813226",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC13483722",
-          "stance": "support",
-          "score": 0.99
+          "stance": "refute",
+          "score": 0.562
         },
         {
           "pmcid": "PMC5043276",
-          "stance": "support",
-          "score": 0.967
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC5043276",
+          "stance": "refute",
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Obesity is determined solely by environmental factors.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 173400,
       "grounded": true,
-      "seconds": 3.47,
+      "seconds": 2.27,
       "evidence": [
         {
           "pmcid": "PMC11500758",
           "stance": "refute",
-          "score": 0.963
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC11500758",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC10694215",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
@@ -3286,7 +2771,7 @@
       "papers": 12,
       "found": 137502,
       "grounded": true,
-      "seconds": 3.94,
+      "seconds": 2.23,
       "evidence": []
     },
     {
@@ -3297,12 +2782,12 @@
       "papers": 12,
       "found": 34620,
       "grounded": true,
-      "seconds": 3.84,
+      "seconds": 3.08,
       "evidence": [
         {
           "pmcid": "PMC11926189",
-          "stance": "neutral",
-          "score": 0.822
+          "stance": "refute",
+          "score": 0.544
         }
       ]
     },
@@ -3314,50 +2799,60 @@
       "papers": 12,
       "found": 18681,
       "grounded": true,
-      "seconds": 4.03,
+      "seconds": 2.39,
       "evidence": []
     },
     {
       "claim": "PD-1 triggering on monocytes reduces IL-10 production by monocytes.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 11,
       "found": 19028,
       "grounded": true,
-      "seconds": 5.44,
+      "seconds": 5.84,
       "evidence": [
         {
-          "pmcid": "PMC11785918",
+          "pmcid": "PMC6719222",
           "stance": "refute",
-          "score": 0.977
+          "score": 0.556
         },
         {
-          "pmcid": "PMC4447383",
+          "pmcid": "PMC4427776",
           "stance": "refute",
-          "score": 0.889
+          "score": 0.554
+        },
+        {
+          "pmcid": "PMC8920235",
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "PDPN promotes efficient motility along stromal surfaces by activating the C-type lectin receptor to rearrange the actin cytoskeleton in dendritic cells.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 151,
       "grounded": true,
-      "seconds": 9.18,
+      "seconds": 1.94,
       "evidence": [
         {
-          "pmcid": "PMC3556784",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC5216379",
+          "stance": "refute",
+          "score": 0.555
         },
         {
-          "pmcid": "PMC5216379",
-          "stance": "support",
-          "score": 0.995
+          "pmcid": "PMC3556784",
+          "stance": "refute",
+          "score": 0.552
+        },
+        {
+          "pmcid": "PMC3556784",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
@@ -3369,383 +2864,298 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 1.93,
+      "seconds": 1.48,
       "evidence": []
     },
     {
       "claim": "Participating in six months of physical activity improves cognitive functioning.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 171918,
       "grounded": true,
-      "seconds": 8.36,
+      "seconds": 3.63,
       "evidence": [
         {
-          "pmcid": "PMC10670180",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7325149",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7333382",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5923842",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
           "pmcid": "PMC12121059",
-          "stance": "support",
-          "score": 0.99
-        },
-        {
-          "pmcid": "PMC6957787",
-          "stance": "support",
-          "score": 0.798
+          "stance": "refute",
+          "score": 0.567
         },
         {
           "pmcid": "PMC8418733",
-          "stance": "support",
-          "score": 0.733
+          "stance": "refute",
+          "score": 0.567
+        },
+        {
+          "pmcid": "PMC7325149",
+          "stance": "refute",
+          "score": 0.565
         }
       ]
     },
     {
       "claim": "Patients in stable partnerships have a faster progression from HIV to AIDS.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 4697,
       "grounded": true,
-      "seconds": 3.56,
+      "seconds": 2.62,
       "evidence": [
         {
+          "pmcid": "PMC4017636",
+          "stance": "refute",
+          "score": 0.567
+        },
+        {
           "pmcid": "PMC3261749",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.566
         },
         {
           "pmcid": "PMC8296539",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.562
         }
       ]
     },
     {
       "claim": "Peroxynitrite is required for nitration of TCR/CD8.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 258,
       "grounded": true,
-      "seconds": 5.44,
+      "seconds": 2.29,
       "evidence": [
         {
-          "pmcid": "PMC10560791",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11116624",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13226151",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3182051",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC13551473",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC3644376",
-          "stance": "support",
-          "score": 0.986
-        },
-        {
           "pmcid": "PMC5179535",
-          "stance": "support",
-          "score": 0.858
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC13835546",
-          "stance": "support",
-          "score": 0.66
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC13551473",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "Podocytes are motile and migrate in the presence of injury.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2547,
       "grounded": true,
-      "seconds": 3.01,
+      "seconds": 1.64,
       "evidence": [
         {
           "pmcid": "PMC5333633",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC5333633",
+          "stance": "refute",
+          "score": 0.547
+        },
+        {
+          "pmcid": "PMC5333633",
+          "stance": "refute",
+          "score": 0.54
         }
       ]
     },
     {
       "claim": "Polymeal nutrition reduces cardiovascular mortality.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 8,
       "found": 8,
       "grounded": true,
-      "seconds": 1.68,
+      "seconds": 1.52,
       "evidence": [
         {
-          "pmcid": "PMC2682451",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC1360667",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
           "pmcid": "PMC3824783",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC3199886",
-          "stance": "support",
-          "score": 0.99
+          "pmcid": "PMC2682451",
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC2682451",
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 419373,
       "grounded": true,
-      "seconds": 3.81,
+      "seconds": 2.48,
       "evidence": [
         {
           "pmcid": "PMC5868805",
-          "stance": "support",
-          "score": 0.986
+          "stance": "refute",
+          "score": 0.554
         },
         {
           "pmcid": "PMC6591008",
-          "stance": "support",
-          "score": 0.87
+          "stance": "refute",
+          "score": 0.542
         }
       ]
     },
     {
       "claim": "Primary cervical cancer screening with HPV detection has higher longitudinal sensitivity than conventional cytology to detect cervical intraepithelial neoplasia grade 2.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5415,
       "grounded": true,
-      "seconds": 4.84,
+      "seconds": 3.76,
       "evidence": [
         {
-          "pmcid": "PMC3191726",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8074415",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC3516684",
+          "stance": "refute",
+          "score": 0.571
         },
         {
           "pmcid": "PMC12804866",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.567
         },
         {
-          "pmcid": "PMC4368762",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6907114",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11661515",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8849094",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12997704",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC3191726",
+          "stance": "refute",
+          "score": 0.565
         }
       ]
     },
     {
       "claim": "Proteins synthesized at the growth cone are ubiquitinated at a higher rate than proteins from the cell body.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1305,
       "grounded": true,
-      "seconds": 4.73,
+      "seconds": 1.87,
       "evidence": [
         {
-          "pmcid": "PMC4878096",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC4408908",
+          "stance": "refute",
+          "score": 0.546
         },
         {
           "pmcid": "PMC4408908",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.545
+        },
+        {
+          "pmcid": "PMC4408908",
+          "stance": "refute",
+          "score": 0.545
         }
       ]
     },
     {
       "claim": "Pseudogene PTENP1 regulates the expression of PTEN by functioning as an miRNA decoy.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 272,
       "grounded": true,
-      "seconds": 3.08,
+      "seconds": 2.43,
       "evidence": [
         {
-          "pmcid": "PMC10605164",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC7579691",
+          "stance": "refute",
+          "score": 0.564
         },
         {
           "pmcid": "PMC6084318",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7058547",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7579691",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.563
         },
         {
           "pmcid": "PMC5817727",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5432239",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3206313",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC11264600",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Pyridostatin destabilizes the G - quadruplex in the telomeric region.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 254,
       "grounded": true,
-      "seconds": 3.73,
+      "seconds": 1.91,
       "evidence": [
         {
-          "pmcid": "PMC13270859",
+          "pmcid": "PMC10939409",
           "stance": "refute",
-          "score": 0.992
+          "score": 0.568
         },
         {
           "pmcid": "PMC9920732",
           "stance": "refute",
-          "score": 0.991
+          "score": 0.565
         },
         {
           "pmcid": "PMC8953082",
-          "stance": "support",
-          "score": 0.83
+          "stance": "refute",
+          "score": 0.565
         }
       ]
     },
     {
       "claim": "Radioiodine treatment of non-toxic multinodular goitre reduces thyroid volume.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 95,
       "grounded": true,
-      "seconds": 3.34,
+      "seconds": 2.15,
       "evidence": [
         {
+          "pmcid": "PMC10542302",
+          "stance": "refute",
+          "score": 0.556
+        },
+        {
           "pmcid": "PMC6289932",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.55
         },
         {
-          "pmcid": "PMC2948305",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11083233",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC6969001",
-          "stance": "support",
-          "score": 0.993
+          "pmcid": "PMC7944849",
+          "stance": "refute",
+          "score": 0.549
         }
       ]
     },
@@ -3757,7 +3167,7 @@
       "papers": 12,
       "found": 33,
       "grounded": true,
-      "seconds": 3.13,
+      "seconds": 1.46,
       "evidence": []
     },
     {
@@ -3768,7 +3178,7 @@
       "papers": 12,
       "found": 378,
       "grounded": true,
-      "seconds": 4.06,
+      "seconds": 1.93,
       "evidence": []
     },
     {
@@ -3779,23 +3189,33 @@
       "papers": 12,
       "found": 378,
       "grounded": true,
-      "seconds": 2.01,
+      "seconds": 1.5,
       "evidence": []
     },
     {
       "claim": "Recurrent mutations occur frequently within CTCF anchor sites adjacent to oncogenes.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1266816,
       "grounded": true,
-      "seconds": 5.2,
+      "seconds": 3.5,
       "evidence": [
         {
-          "pmcid": "PMC10920299",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC6765117",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC13252187",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC13252187",
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
@@ -3807,154 +3227,191 @@
       "papers": 12,
       "found": 4683813,
       "grounded": true,
-      "seconds": 10.95,
+      "seconds": 8.95,
       "evidence": [
         {
           "pmcid": "PMC5022010",
-          "stance": "neutral",
-          "score": 0.975
+          "stance": "refute",
+          "score": 0.547
+        }
+      ]
+    },
+    {
+      "claim": "Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.",
+      "want": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "",
+      "papers": 12,
+      "found": 520,
+      "grounded": true,
+      "seconds": 2.23,
+      "evidence": [
+        {
+          "pmcid": "PMC4508883",
+          "stance": "refute",
+          "score": 0.561
+        },
+        {
+          "pmcid": "PMC5411710",
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
+          "pmcid": "PMC4995100",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "Ribosomopathies have a low degree of cell and tissue specific pathology.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 232,
       "grounded": true,
-      "seconds": 3.69,
+      "seconds": 1.81,
       "evidence": [
         {
           "pmcid": "PMC4666468",
           "stance": "refute",
-          "score": 0.978
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 12,
       "grounded": true,
-      "seconds": 5.12,
+      "seconds": 2.07,
       "evidence": [
         {
-          "pmcid": "PMC13594702",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6721562",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3058138",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC4383849",
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC3707438",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.557
         },
         {
-          "pmcid": "PMC4383849",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC2972384",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC6769533",
-          "stance": "support",
-          "score": 0.996
+          "pmcid": "PMC6721562",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "Sildenafil improves erectile function in men who experience sexual dysfunction as a result of the use of SSRI antidepressants.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 144,
       "grounded": true,
-      "seconds": 4.57,
+      "seconds": 1.68,
       "evidence": [
         {
+          "pmcid": "PMC13561754",
+          "stance": "refute",
+          "score": 0.56
+        },
+        {
           "pmcid": "PMC3976909",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC8766276",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 10016,
       "grounded": true,
-      "seconds": 2.99,
+      "seconds": 2.61,
       "evidence": [
         {
           "pmcid": "PMC6549776",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.56
         },
         {
-          "pmcid": "PMC8451900",
-          "stance": "support",
-          "score": 0.718
+          "pmcid": "PMC11926181",
+          "stance": "refute",
+          "score": 0.555
+        },
+        {
+          "pmcid": "PMC6549776",
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "Smc5/6 engagment drives the activation of SUMO E3 ligase Mms21 by ATP-dependent remolding.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2258,
       "grounded": true,
-      "seconds": 4.16,
+      "seconds": 2.23,
       "evidence": [
         {
           "pmcid": "PMC4357442",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
+          "pmcid": "PMC4357442",
+          "stance": "refute",
+          "score": 0.556
+        },
+        {
+          "pmcid": "PMC4357442",
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "Stroke patients with prior use of direct oral anticoagulants have a lower risk of in-hospital mortality than stroke patients with prior use of warfarin.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 7273,
       "grounded": true,
-      "seconds": 4.39,
+      "seconds": 2.9,
       "evidence": [
         {
-          "pmcid": "PMC5547037",
-          "stance": "support",
-          "score": 0.975
+          "pmcid": "PMC12530032",
+          "stance": "refute",
+          "score": 0.573
         },
         {
-          "pmcid": "PMC12530032",
-          "stance": "support",
-          "score": 0.968
+          "pmcid": "PMC5880631",
+          "stance": "refute",
+          "score": 0.57
+        },
+        {
+          "pmcid": "PMC9804988",
+          "stance": "refute",
+          "score": 0.566
         }
       ]
     },
@@ -3966,33 +3423,33 @@
       "papers": 12,
       "found": 1914,
       "grounded": true,
-      "seconds": 4.11,
+      "seconds": 1.45,
       "evidence": []
     },
     {
       "claim": "Suboptimal nutrition is not predictive of chronic disease",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 27355,
       "grounded": true,
-      "seconds": 2.93,
+      "seconds": 2.58,
       "evidence": [
         {
-          "pmcid": "PMC11703468",
+          "pmcid": "PMC11615876",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12242102",
-          "stance": "refute",
-          "score": 0.979
+          "score": 0.564
         },
         {
           "pmcid": "PMC12260603",
-          "stance": "support",
-          "score": 0.986
+          "stance": "refute",
+          "score": 0.564
+        },
+        {
+          "pmcid": "PMC11703468",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
@@ -4004,108 +3461,93 @@
       "papers": 12,
       "found": 35849,
       "grounded": true,
-      "seconds": 4.82,
+      "seconds": 2.28,
       "evidence": [
         {
           "pmcid": "PMC10635076",
-          "stance": "neutral",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6476855",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.55
         },
         {
           "pmcid": "PMC10635076",
-          "stance": "neutral",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.546
+        },
+        {
+          "pmcid": "PMC6476855",
+          "stance": "refute",
+          "score": 0.546
         }
       ]
     },
     {
       "claim": "T regulatory cells (tTregs) lacking \u03b1v\u03b28 are more adept at suppressing pathogenic T-cell responses during active inflammation.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 11.82,
+      "seconds": 5.02,
       "evidence": [
         {
           "pmcid": "PMC5989423",
-          "stance": "support",
-          "score": 0.68
+          "stance": "refute",
+          "score": 0.547
         }
       ]
     },
     {
       "claim": "TCR/CD3 microdomains are a required to induce the immunologic synapse to activate T cells.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 643,
       "grounded": true,
-      "seconds": 3.17,
+      "seconds": 1.65,
       "evidence": [
         {
           "pmcid": "PMC3830804",
-          "stance": "support",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.553
+        },
+        {
+          "pmcid": "PMC3830804",
+          "stance": "refute",
+          "score": 0.553
         },
         {
           "pmcid": "PMC2693923",
-          "stance": "support",
-          "score": 0.981
-        },
-        {
-          "pmcid": "PMC3372939",
-          "stance": "support",
-          "score": 0.796
+          "stance": "refute",
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "TNFAIP3 is a tumor suppressor in glioblastoma.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1127,
       "grounded": true,
-      "seconds": 4.92,
+      "seconds": 2.55,
       "evidence": [
         {
-          "pmcid": "PMC2826371",
+          "pmcid": "PMC10540236",
           "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC9306597",
-          "stance": "refute",
-          "score": 0.987
-        },
-        {
-          "pmcid": "PMC12747788",
-          "stance": "refute",
-          "score": 0.98
+          "score": 0.559
         },
         {
           "pmcid": "PMC4611719",
           "stance": "refute",
-          "score": 0.935
+          "score": 0.558
         },
         {
           "pmcid": "PMC2694268",
           "stance": "refute",
-          "score": 0.88
-        },
-        {
-          "pmcid": "PMC11912915",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.556
         }
       ]
     },
@@ -4117,85 +3559,60 @@
       "papers": 12,
       "found": 1890005,
       "grounded": true,
-      "seconds": 27.52,
+      "seconds": 8.88,
       "evidence": []
     },
     {
       "claim": "Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 107,
       "grounded": true,
-      "seconds": 5.42,
+      "seconds": 1.85,
       "evidence": [
         {
-          "pmcid": "PMC9053456",
+          "pmcid": "PMC4853528",
           "stance": "refute",
-          "score": 0.991
+          "score": 0.563
         },
         {
           "pmcid": "PMC4510779",
           "stance": "refute",
-          "score": 0.718
+          "score": 0.563
         },
         {
-          "pmcid": "PMC4853528",
+          "pmcid": "PMC11835746",
           "stance": "refute",
-          "score": 0.718
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "Teaching hospitals do not provide better care than non-teaching hospitals.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 9,
       "found": 2637,
       "grounded": true,
-      "seconds": 2.7,
+      "seconds": 2.54,
       "evidence": [
         {
-          "pmcid": "PMC11227120",
+          "pmcid": "PMC12416677",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.568
         },
         {
           "pmcid": "PMC3849646",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10292031",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12416677",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.568
         },
         {
           "pmcid": "PMC12917237",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC4985844",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC10519666",
-          "stance": "refute",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC5371749",
-          "stance": "support",
-          "score": 0.986
+          "score": 0.567
         }
       ]
     },
@@ -4207,85 +3624,60 @@
       "papers": 12,
       "found": 41,
       "grounded": true,
-      "seconds": 3.78,
+      "seconds": 1.69,
       "evidence": []
     },
     {
       "claim": "The DdrB protein from Deinococcus radiodurans is an alternative SSB.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 52,
       "grounded": true,
-      "seconds": 3.12,
+      "seconds": 2.0,
       "evidence": [
         {
+          "pmcid": "PMC4627823",
+          "stance": "refute",
+          "score": 0.568
+        },
+        {
           "pmcid": "PMC3739723",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC2879517",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC3834827",
-          "stance": "support",
-          "score": 0.991
+          "pmcid": "PMC4338110",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
     {
       "claim": "The PRR MDA5 is a sensor of RNA virus infection.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 2190,
       "grounded": true,
-      "seconds": 5.15,
+      "seconds": 2.74,
       "evidence": [
         {
-          "pmcid": "PMC7293308",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC7409145",
+          "stance": "refute",
+          "score": 0.568
         },
         {
           "pmcid": "PMC13506345",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5379974",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.563
         },
         {
           "pmcid": "PMC8209947",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7409145",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7086882",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11486742",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3515599",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.562
         }
       ]
     },
@@ -4297,123 +3689,103 @@
       "papers": 12,
       "found": 4500,
       "grounded": true,
-      "seconds": 2.94,
+      "seconds": 1.95,
       "evidence": [
         {
           "pmcid": "PMC9978246",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.562
         },
         {
-          "pmcid": "PMC7093047",
-          "stance": "neutral",
-          "score": 0.999
+          "pmcid": "PMC1888686",
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC4408314",
-          "stance": "neutral",
-          "score": 0.999
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "The YAP1 and TEAD complex tanslocates into the nucleus where it interacts with transcription factors and DNA-binding proteins that modulate target gene transcription.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 25412,
       "grounded": true,
-      "seconds": 6.9,
+      "seconds": 2.79,
       "evidence": [
         {
-          "pmcid": "PMC8990296",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
           "pmcid": "PMC12803072",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC7081327",
-          "stance": "support",
-          "score": 0.879
+          "pmcid": "PMC8990296",
+          "stance": "refute",
+          "score": 0.564
+        },
+        {
+          "pmcid": "PMC8990296",
+          "stance": "refute",
+          "score": 0.558
         }
       ]
     },
     {
       "claim": "The center of the granuloma in an immune cell induces a pro-inflammatory immune response.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 7139,
       "grounded": true,
-      "seconds": 4.34,
+      "seconds": 2.94,
       "evidence": [
         {
-          "pmcid": "PMC3631743",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC10585178",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10861745",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10589937",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
           "pmcid": "PMC4303275",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.564
         },
         {
-          "pmcid": "PMC9006845",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC6479067",
-          "stance": "support",
-          "score": 0.986
+          "pmcid": "PMC10778651",
+          "stance": "refute",
+          "score": 0.56
         },
         {
           "pmcid": "PMC4753379",
           "stance": "refute",
-          "score": 0.966
+          "score": 0.56
         }
       ]
     },
     {
       "claim": "The extracellular domain of TMEM27 is cleaved in human beta cells.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 48,
       "grounded": true,
-      "seconds": 3.64,
+      "seconds": 2.07,
       "evidence": [
         {
           "pmcid": "PMC4739698",
-          "stance": "support",
-          "score": 0.992
+          "stance": "refute",
+          "score": 0.551
         },
         {
-          "pmcid": "PMC3369137",
-          "stance": "support",
-          "score": 0.909
+          "pmcid": "PMC9503639",
+          "stance": "refute",
+          "score": 0.551
+        },
+        {
+          "pmcid": "PMC5680294",
+          "stance": "refute",
+          "score": 0.55
         }
       ]
     },
@@ -4425,82 +3797,77 @@
       "papers": 12,
       "found": 1920877,
       "grounded": true,
-      "seconds": 4.79,
+      "seconds": 3.82,
       "evidence": []
     },
     {
       "claim": "The locus rs647161 is associated with colorectal carcinoma.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 20,
       "grounded": true,
-      "seconds": 5.92,
+      "seconds": 1.7,
       "evidence": [
         {
+          "pmcid": "PMC4575091",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC4305320",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
           "pmcid": "PMC4072675",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6587859",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC6483948",
-          "stance": "support",
-          "score": 0.938
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
     {
       "claim": "The minor G allele of FOXO3 is related to more severe symptoms of Crohn's Disease.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 65,
       "grounded": true,
-      "seconds": 5.51,
+      "seconds": 2.24,
       "evidence": [
         {
-          "pmcid": "PMC5091631",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3790457",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6971394",
-          "stance": "support",
-          "score": 0.988
+          "pmcid": "PMC4075408",
+          "stance": "refute",
+          "score": 0.559
         },
         {
           "pmcid": "PMC6687658",
           "stance": "refute",
-          "score": 0.95
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC6971394",
+          "stance": "refute",
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "The myocardial lineage develops from cardiac progenitors of mesodermal origin.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3960,
       "grounded": true,
-      "seconds": 1.88,
+      "seconds": 1.53,
       "evidence": [
         {
           "pmcid": "PMC4356145",
-          "stance": "support",
-          "score": 0.993
+          "stance": "refute",
+          "score": 0.545
         }
       ]
     },
@@ -4512,153 +3879,163 @@
       "papers": 12,
       "found": 10240,
       "grounded": true,
-      "seconds": 4.09,
+      "seconds": 1.68,
       "evidence": []
     },
     {
       "claim": "The repair of Cas9-induced double strand breaks in human DNA is error-prone.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1303,
       "grounded": true,
-      "seconds": 4.27,
+      "seconds": 2.55,
       "evidence": [
         {
-          "pmcid": "PMC5728401",
-          "stance": "support",
-          "score": 0.799
+          "pmcid": "PMC6137971",
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC6137971",
+          "stance": "refute",
+          "score": 0.557
+        },
+        {
+          "pmcid": "PMC5664317",
+          "stance": "refute",
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 16,
       "grounded": true,
-      "seconds": 3.81,
+      "seconds": 1.71,
       "evidence": [
         {
-          "pmcid": "PMC2880435",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC10139893",
+          "stance": "refute",
+          "score": 0.573
         },
         {
-          "pmcid": "PMC2917030",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC2880435",
+          "stance": "refute",
+          "score": 0.569
+        },
+        {
+          "pmcid": "PMC10139893",
+          "stance": "refute",
+          "score": 0.568
         }
       ]
     },
     {
       "claim": "The risk of male prisoners harming themselves is ten times that of female prisoners.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 3361,
       "grounded": true,
-      "seconds": 2.03,
+      "seconds": 2.05,
       "evidence": [
         {
-          "pmcid": "PMC13260690",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC1553442",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
           "pmcid": "PMC9230562",
-          "stance": "support",
-          "score": 0.99
+          "stance": "refute",
+          "score": 0.565
         },
         {
-          "pmcid": "PMC3726684",
-          "stance": "support",
-          "score": 0.963
+          "pmcid": "PMC13121682",
+          "stance": "refute",
+          "score": 0.564
+        },
+        {
+          "pmcid": "PMC11055976",
+          "stance": "refute",
+          "score": 0.563
         }
       ]
     },
     {
       "claim": "The severity of cardiac involvement in amyloidosis can be described by the degree of transmurality of late gadolinium enhancement in MRI.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 606,
       "grounded": true,
-      "seconds": 3.15,
+      "seconds": 1.44,
       "evidence": [
         {
           "pmcid": "PMC4606985",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC8055575",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "The sliding activity of kinesin-8 protein Kip3 promotes bipolar spindle assembly.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 94,
       "grounded": true,
-      "seconds": 3.48,
+      "seconds": 2.35,
       "evidence": [
         {
-          "pmcid": "PMC5221583",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3767134",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC5509784",
+          "stance": "refute",
+          "score": 0.558
         },
         {
           "pmcid": "PMC5509784",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.557
         },
         {
           "pmcid": "PMC8098747",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7311174",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3998799",
-          "stance": "support",
-          "score": 0.996
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
     {
       "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 982,
       "grounded": true,
-      "seconds": 5.92,
+      "seconds": 3.01,
       "evidence": [
         {
-          "pmcid": "PMC8728615",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC5924787",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC13584744",
+          "stance": "refute",
+          "score": 0.559
+        },
+        {
+          "pmcid": "PMC5924787",
+          "stance": "refute",
+          "score": 0.557
         }
       ]
     },
@@ -4666,359 +4043,264 @@
       "claim": "There is an inverse relationship between hip fractures and statin use.",
       "want": "SUPPORTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 902,
       "grounded": true,
-      "seconds": 3.46,
+      "seconds": 2.3,
       "evidence": [
         {
-          "pmcid": "PMC8199133",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
           "pmcid": "PMC8835770",
-          "stance": "support",
-          "score": 0.995
+          "stance": "refute",
+          "score": 0.563
         },
         {
-          "pmcid": "PMC6386076",
+          "pmcid": "PMC10473408",
           "stance": "refute",
-          "score": 0.994
+          "score": 0.563
         },
         {
           "pmcid": "PMC4591168",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC11680841",
-          "stance": "support",
-          "score": 0.918
+          "stance": "refute",
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 702,
       "grounded": true,
-      "seconds": 4.26,
+      "seconds": 3.19,
       "evidence": [
         {
-          "pmcid": "PMC8381553",
+          "pmcid": "PMC7219517",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9367155",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11884326",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.563
         },
         {
           "pmcid": "PMC7338863",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.562
         },
         {
-          "pmcid": "PMC2692021",
+          "pmcid": "PMC8381553",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC8509226",
-          "stance": "refute",
-          "score": 0.848
-        },
-        {
-          "pmcid": "PMC7219517",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3954238",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.561
         }
       ]
     },
     {
       "claim": "Tirasemtiv has no effect on fast-twitch muscle.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 27,
       "grounded": true,
-      "seconds": 4.45,
+      "seconds": 2.58,
       "evidence": [
         {
           "pmcid": "PMC8255131",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10876480",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC8430961",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.557
         },
         {
           "pmcid": "PMC8000428",
           "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC3865762",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC7749611",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC11484890",
-          "stance": "refute",
-          "score": 0.991
+          "score": 0.556
         },
         {
           "pmcid": "PMC6681065",
           "stance": "refute",
-          "score": 0.9
+          "score": 0.555
         }
       ]
     },
     {
       "claim": "Transplanted human glial cells can differentiate within the host animal.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 36,
       "grounded": true,
-      "seconds": 3.35,
+      "seconds": 1.42,
       "evidence": [
         {
           "pmcid": "PMC11621337",
-          "stance": "support",
-          "score": 0.99
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC11235385",
+          "stance": "refute",
+          "score": 0.553
         }
       ]
     },
     {
       "claim": "Transplanted human glial progenitor cells are incapable of forming a neural network with host animals' neurons.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 504,
       "grounded": true,
-      "seconds": 4.46,
+      "seconds": 2.24,
       "evidence": [
         {
-          "pmcid": "PMC10855641",
+          "pmcid": "PMC10033800",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC13072390",
-          "stance": "refute",
-          "score": 0.966
-        },
-        {
-          "pmcid": "PMC9954545",
-          "stance": "refute",
-          "score": 0.945
+          "score": 0.555
         },
         {
           "pmcid": "PMC2853578",
           "stance": "refute",
-          "score": 0.905
+          "score": 0.554
         },
         {
-          "pmcid": "PMC10033800",
+          "pmcid": "PMC13072390",
           "stance": "refute",
-          "score": 0.891
-        },
-        {
-          "pmcid": "PMC4160849",
-          "stance": "refute",
-          "score": 0.716
-        },
-        {
-          "pmcid": "PMC10377788",
-          "stance": "support",
-          "score": 0.629
+          "score": 0.552
         }
       ]
     },
     {
       "claim": "UCB T cells maintain high TCR diversity after transplantation.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 464,
       "grounded": true,
-      "seconds": 4.95,
+      "seconds": 2.03,
       "evidence": [
         {
           "pmcid": "PMC11886888",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC5111540",
-          "stance": "support",
-          "score": 0.939
+          "stance": "refute",
+          "score": 0.561
         },
         {
           "pmcid": "PMC7412601",
-          "stance": "support",
-          "score": 0.893
+          "stance": "refute",
+          "score": 0.558
+        },
+        {
+          "pmcid": "PMC11886888",
+          "stance": "refute",
+          "score": 0.554
         }
       ]
     },
     {
       "claim": "UCB T cells reduce TCR diversity after transplantation.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 531,
       "grounded": true,
-      "seconds": 4.37,
+      "seconds": 2.66,
       "evidence": [
         {
-          "pmcid": "PMC7412601",
+          "pmcid": "PMC5111540",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.563
         },
         {
-          "pmcid": "PMC6730489",
+          "pmcid": "PMC12424646",
           "stance": "refute",
-          "score": 0.99
-        },
-        {
-          "pmcid": "PMC3266259",
-          "stance": "refute",
-          "score": 0.736
-        },
-        {
-          "pmcid": "PMC11886888",
-          "stance": "refute",
-          "score": 0.694
-        },
-        {
-          "pmcid": "PMC10534014",
-          "stance": "support",
-          "score": 0.902
+          "score": 0.562
         },
         {
           "pmcid": "PMC5112259",
-          "stance": "support",
-          "score": 0.857
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
     {
       "claim": "Ubiquitin ligase UBC13 generates a K63-linked polyubiquitin moiety at PCNA K164.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 101,
       "grounded": true,
-      "seconds": 3.88,
+      "seconds": 2.57,
       "evidence": [
         {
+          "pmcid": "PMC9098123",
+          "stance": "refute",
+          "score": 0.568
+        },
+        {
           "pmcid": "PMC10482348",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.568
         },
         {
-          "pmcid": "PMC11833686",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC6265450",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC3488225",
-          "stance": "support",
-          "score": 0.962
+          "pmcid": "PMC2770100",
+          "stance": "refute",
+          "score": 0.566
         }
       ]
     },
     {
       "claim": "Ultrasound guidance significantly raises the number of traumatic procedures when attempting needle insertion.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 1439,
       "grounded": true,
-      "seconds": 3.33,
+      "seconds": 2.48,
       "evidence": [
         {
           "pmcid": "PMC5292855",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12566756",
-          "stance": "refute",
-          "score": 0.998
+          "score": 0.564
         },
         {
           "pmcid": "PMC8289656",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8522234",
-          "stance": "refute",
-          "score": 0.998
+          "score": 0.562
         },
         {
           "pmcid": "PMC13889997",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.556
         }
       ]
     },
     {
       "claim": "Upregulation of mosGCTL-1 is induced upon infection with West Nile virus.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 43,
       "grounded": true,
-      "seconds": 5.85,
+      "seconds": 3.26,
       "evidence": [
         {
-          "pmcid": "PMC11373435",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC8043182",
+          "stance": "refute",
+          "score": 0.562
+        },
+        {
+          "pmcid": "PMC6161159",
+          "stance": "refute",
+          "score": 0.56
+        },
+        {
+          "pmcid": "PMC3917430",
+          "stance": "refute",
+          "score": 0.56
         }
       ]
     },
@@ -5026,103 +4308,53 @@
       "claim": "Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.",
       "want": "REFUTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 275,
       "grounded": true,
-      "seconds": 4.13,
+      "seconds": 2.84,
       "evidence": [
         {
-          "pmcid": "PMC8246946",
+          "pmcid": "PMC11059041",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5896474",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4198796",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.566
         },
         {
           "pmcid": "PMC8897753",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC11059041",
-          "stance": "support",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC7539569",
-          "stance": "support",
-          "score": 0.977
-        },
-        {
-          "pmcid": "PMC11211956",
-          "stance": "support",
-          "score": 0.976
-        },
-        {
-          "pmcid": "PMC12087981",
           "stance": "refute",
-          "score": 0.963
+          "score": 0.566
+        },
+        {
+          "pmcid": "PMC8897753",
+          "stance": "refute",
+          "score": 0.565
         }
       ]
     },
     {
       "claim": "Vitamin D deficiency effects the term of delivery.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 52023,
       "grounded": true,
-      "seconds": 4.48,
+      "seconds": 23.95,
       "evidence": [
         {
-          "pmcid": "PMC10226976",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11590038",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC8213249",
+          "stance": "refute",
+          "score": 0.565
         },
         {
           "pmcid": "PMC4405493",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8213249",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11349904",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12124564",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.562
         },
         {
           "pmcid": "PMC7213008",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC5117241",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.56
         }
       ]
     },
@@ -5130,83 +4362,53 @@
       "claim": "Vitamin D deficiency is unrelated to birth weight.",
       "want": "REFUTED",
       "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "note": "",
       "papers": 12,
       "found": 4019,
       "grounded": true,
-      "seconds": 3.23,
+      "seconds": 2.12,
       "evidence": [
+        {
+          "pmcid": "PMC13846312",
+          "stance": "refute",
+          "score": 0.562
+        },
         {
           "pmcid": "PMC5695448",
           "stance": "refute",
-          "score": 0.98
+          "score": 0.561
         },
         {
-          "pmcid": "PMC6816329",
-          "stance": "support",
-          "score": 0.977
-        },
-        {
-          "pmcid": "PMC13644940",
+          "pmcid": "PMC5695448",
           "stance": "refute",
-          "score": 0.807
-        },
-        {
-          "pmcid": "PMC6024806",
-          "stance": "support",
-          "score": 0.798
-        },
-        {
-          "pmcid": "PMC8270442",
-          "stance": "refute",
-          "score": 0.778
+          "score": 0.559
         }
       ]
     },
     {
       "claim": "Women with a higher birth weight are more likely to develop breast cancer later in life.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 15367,
       "grounded": true,
-      "seconds": 2.91,
+      "seconds": 2.24,
       "evidence": [
         {
-          "pmcid": "PMC6497616",
-          "stance": "support",
-          "score": 0.999
+          "pmcid": "PMC10857724",
+          "stance": "refute",
+          "score": 0.567
         },
         {
-          "pmcid": "PMC3398929",
-          "stance": "support",
-          "score": 0.998
+          "pmcid": "PMC3978910",
+          "stance": "refute",
+          "score": 0.565
         },
         {
           "pmcid": "PMC2409836",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC10857724",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC2851691",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC2695686",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2360202",
-          "stance": "refute",
-          "score": 0.998
+          "score": 0.562
         }
       ]
     },
@@ -5218,33 +4420,33 @@
       "papers": 12,
       "found": 16,
       "grounded": true,
-      "seconds": 4.32,
+      "seconds": 1.93,
       "evidence": []
     },
     {
       "claim": "cSMAC formation enhances weak ligand signalling.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 119,
       "grounded": true,
-      "seconds": 4.93,
+      "seconds": 1.63,
       "evidence": [
         {
-          "pmcid": "PMC6821493",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC5560663",
+          "stance": "refute",
+          "score": 0.56
         },
         {
           "pmcid": "PMC2118480",
-          "stance": "support",
-          "score": 0.997
+          "stance": "refute",
+          "score": 0.559
         },
         {
-          "pmcid": "PMC5560663",
-          "stance": "support",
-          "score": 0.799
+          "pmcid": "PMC6821493",
+          "stance": "refute",
+          "score": 0.559
         }
       ]
     },
@@ -5256,7 +4458,7 @@
       "papers": 12,
       "found": 22623,
       "grounded": true,
-      "seconds": 6.38,
+      "seconds": 5.14,
       "evidence": []
     }
   ]

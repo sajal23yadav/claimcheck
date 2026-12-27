@@ -1,0 +1,117 @@
+{
+  "claims": 200,
+  "best": {
+    "threshold": 0.6,
+    "margin": 0.0,
+    "answer_rate": 0.0,
+    "correct_when_answered": 0.0,
+    "net": 0.0
+  },
+  "table": [
+    {
+      "threshold": 0.5,
+      "margin": 0.0,
+      "answer_rate": 0.885,
+      "correct_when_answered": 0.299,
+      "net": -0.355
+    },
+    {
+      "threshold": 0.5,
+      "margin": 0.25,
+      "answer_rate": 0.885,
+      "correct_when_answered": 0.299,
+      "net": -0.355
+    },
+    {
+      "threshold": 0.5,
+      "margin": 0.5,
+      "answer_rate": 0.885,
+      "correct_when_answered": 0.299,
+      "net": -0.355
+    },
+    {
+      "threshold": 0.6,
+      "margin": 0.0,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "margin": 0.25,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.6,
+      "margin": 0.5,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "margin": 0.0,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "margin": 0.25,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "margin": 0.5,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.0,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.25,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.5,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.0,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.25,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.5,
+      "answer_rate": 0.0,
+      "correct_when_answered": 0.0,
+      "net": 0.0
+    }
+  ]
+}
