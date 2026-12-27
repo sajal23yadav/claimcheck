@@ -85,3 +85,19 @@ def scifact(raw: dict, split: str, seed: int = 0) -> list[Pair]:
 def describe(name: str, pairs: list[Pair]) -> str:
     n = Counter(CLASSES[y] for *_, y in pairs)
     return f"{name:<16}{len(pairs):>6} pairs  {len({c for c, *_ in pairs}):>5} claims  {dict(n)}"
+
+
+def main() -> None:
+    """How independent are the tests? Print what they share with the training pairs."""
+    raw = scifact_raw(Path("artifacts/cache"))
+    train = healthver("train") + scifact(raw, "train")
+    for name, test in (("HealthVer test", healthver("test")), ("SciFact dev", scifact(raw, "dev"))):
+        print(describe(name, test))
+        for what, i in (("claims", 0), ("sentences", 1)):
+            seen = {" ".join(tokens(p[i])) for p in train}
+            hit = sum(" ".join(tokens(p[i])) in seen for p in test)
+            print(f"    pairs whose {what[:-1]} is also in a training file: {hit} of {len(test)}")
+
+
+if __name__ == "__main__":
+    main()

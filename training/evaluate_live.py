@@ -10,6 +10,7 @@ often it reaches the same verdict. PubMed Central changes daily, so reruns will 
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import random
 import time
@@ -55,6 +56,54 @@ def summarise(rows: list[dict]) -> dict:
     return out
 
 
+class Recorder(LiveClaimCheck):
+    """Keeps every judged sentence, so cut-offs can be compared without searching again."""
+
+    last: tuple = ()
+
+    def _decide(self, claim, cands, probs):
+        self.last = (claim, copy.deepcopy(cands), probs)
+        return super()._decide(claim, cands, probs)
+
+
+def sweep(cc: Recorder, claims: list[tuple[str, str]]) -> dict:
+    """Pick the two cut-offs on SciFact's training claims, never on the ones we report."""
+    kept = []
+    for i, (claim, want) in enumerate(claims, 1):
+        cc.last = ()
+        try:
+            cc.check(claim)
+        except SourceUnavailable:
+            continue
+        kept.append((want, cc.last))
+        if i % 25 == 0:
+            print(f"  sweep {i}/{len(claims)}", flush=True)
+    table = []
+    for threshold in (0.5, 0.6, 0.7, 0.8, 0.9):
+        for margin in (0.0, 0.25, 0.5):
+            cc.threshold, cc.margin = threshold, margin
+            got = [
+                (w, LiveClaimCheck._decide(cc, c[0], copy.deepcopy(c[1]), c[2]).label.value)
+                for w, c in kept
+                if c
+            ]
+            said = [(w, g) for w, g in got if g != "NOT_ENOUGH_EVIDENCE"]
+            right = sum(w == g for w, g in said)
+            row = {
+                "threshold": threshold,
+                "margin": margin,
+                "answer_rate": round(len(said) / len(kept), 3),
+                "correct_when_answered": round(right / max(len(said), 1), 3),
+                # Right answers earn a point and wrong ones cost one. Silence costs nothing.
+                "net": round((2 * right - len(said)) / len(kept), 3),
+            }
+            table.append(row)
+            print("  " + "  ".join(f"{k} {v}" for k, v in row.items()), flush=True)
+    best = max(table, key=lambda t: t["net"])
+    print(f"  best on the training claims: {best}", flush=True)
+    return {"claims": len(kept), "best": best, "table": table}
+
+
 def run(cc: LiveClaimCheck, claims: list[tuple[str, str]], name: str) -> list[dict]:
     rows = []
     for i, (claim, want) in enumerate(claims, 1):
@@ -93,10 +142,16 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=Path("artifacts/live.json"))
     ap.add_argument("--split", choices=["train", "dev"], default="dev")
     ap.add_argument("--n", type=int, default=0, help="score only N claims")
+    ap.add_argument("--sweep", action="store_true", help="compare cut-offs instead of scoring")
     args = ap.parse_args()
     claims = labelled(scifact_raw(args.cache), args.split)
     if args.n:
         claims = random.Random(1).sample(claims, min(args.n, len(claims)))
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    if args.sweep:
+        result = sweep(Recorder(TransformerJudge(args.model)), claims)
+        args.out.write_text(json.dumps(result, indent=2))
+        return
     cc = LiveClaimCheck(TransformerJudge(args.model))
     rows = run(cc, claims, args.split)
     summary = {"split": args.split, "date": time.strftime("%Y-%m-%d"), **summarise(rows)}

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["training/**", ".github/workflows/train.yml"]
+    paths: ["training/finetune.py", "training/requirements.txt"]
 
 concurrency: train
 permissions:

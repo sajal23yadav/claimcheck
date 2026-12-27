@@ -1,5 +1,41 @@
 # ClaimCheck architecture
 
+ClaimCheck runs in two modes that share the parser, the verdict types and the
+quote check.
+
+- **Live** (`claimcheck/live.py`, the website): every claim is a fresh search of
+  PubMed Central, read by a fine-tuned PubMedBERT. Nothing is stored.
+- **Offline** (`claimcheck/pipeline.py`): a local index, a learned reranker and a
+  small net that train in seconds. It exists to show the retrieval stack and to
+  run with no network at all.
+
+## Live mode
+
+**Search.** NCBI's E-utilities, strict first: every topic word in the title or
+abstract, then anywhere in the paper, then the subject plus any of the rest.
+Direction words ("reduces", "increases") are left out of the query. Searching for
+"zinc lowers glucose" would hide the papers that found it doesn't.
+
+**Read.** One request returns the full text of the 12 best matches. Retraction
+notices and retracted papers are dropped, and methods sections are skipped. The
+32 sentences covering most of the claim's topic words go on, at most five a paper.
+
+**Judge.** PubMedBERT was pretrained on PubMed abstracts and PubMed Central full
+text. `training/finetune.py` teaches it to label a (claim, sentence) pair as
+support, refute or neutral, on pairs labelled by people. It is exported to int8
+ONNX so the site needs neither a GPU nor PyTorch.
+
+**Weigh.** One vote per paper, using its clearest sentence, so a paper that repeats
+its finding in three sections doesn't count three times. If the two sides are
+close, the answer is "no clear answer" with both sides shown.
+
+**Training runs on GitHub Actions**, not on anyone's laptop. The workflow scores
+the exact file it publishes, on claims kept out of training, and commits the logs.
+
+---
+
+The rest of this document covers offline mode.
+
 ## The shape of the problem
 
 Verifying a claim against the literature is three problems wearing one coat:
@@ -113,8 +149,9 @@ against.
 
 ## Evaluation
 
-No public benchmark ships with (claim, PMC evidence) pairs, so the harness
-builds one from the corpus and says so loudly:
+The live judge is scored on two public, human-labelled sets (HealthVer and
+SciFact). Offline mode has no such labels for a fresh corpus, so its harness
+builds a claim set from the corpus and says so loudly:
 
 | label | construction |
 |---|---|
@@ -151,5 +188,5 @@ recall@k / MRR / nDCG@10, **grounding rate**, and latency p50/p95.
 - **No study-quality weighting.** A case report counts the same as a
   meta-analysis. Fixing this properly needs publication-type metadata and a
   weighting scheme worth its own project.
-- **No temporal reasoning.** A 2008 finding retracted in 2015 still reads as
-  support.
+- **No temporal reasoning.** A 2008 finding overturned in 2015 still counts as
+  support. Live mode drops retracted papers, offline mode does not.

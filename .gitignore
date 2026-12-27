@@ -7,3 +7,5 @@ __pycache__/
 artifacts/
 artifacts-*.log
 smoke/
+live-out/
+live-*.log
