@@ -1,0 +1,23 @@
+name: diagnose
+on:
+  push:
+    branches: [diagnose]
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        copy: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          grep -m1 "model name" /proc/cpuinfo; grep -m1 flags /proc/cpuinfo | grep -oE "avx512_vnni|avx_vnni|avx2|avx512f" | sort -u | tr '\n' ' '; echo RESULT flags
+          for v in 1.20.1 1.22.1 1.23.2 1.24.4 latest; do
+            if [ $v = latest ]; then s=onnxruntime; else s=onnxruntime==$v; fi
+            pip install -q -U numpy "tokenizers<0.23" "$s" 2>&1 | grep -i error || true
+            python diag.py 2>&1 | grep -E "RESULT|Error" || true
+          done
