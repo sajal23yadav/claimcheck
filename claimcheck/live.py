@@ -3,7 +3,7 @@
     claim -> search PMC (NCBI E-utilities) -> read the full text of the best matches
           -> keep the sentences on topic -> judge each one -> weigh the papers
 
-NCBI allows three requests a second without a key. A claim costs two or three, spaced out here.
+NCBI allows three requests a second without a key. A claim costs two to four, spaced out here.
 """
 
 from __future__ import annotations

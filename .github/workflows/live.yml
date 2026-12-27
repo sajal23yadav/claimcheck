@@ -10,6 +10,10 @@ concurrency: live
 permissions:
   contents: write
 
+defaults:
+  run:
+    shell: bash  # with pipefail, so a crash before `| tee` fails the step
+
 jobs:
   score:
     runs-on: ubuntu-latest
@@ -20,9 +24,11 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install
-        run: pip install numpy onnxruntime tokenizers
+        run: pip install numpy onnxruntime "tokenizers>=0.20,<0.23"
       - name: Overlap between training and test sets
         run: python -m training.data | tee live-overlap.log
+      - name: Score held-out pairs
+        run: python -m training.score_pairs --out live-out/pairs.json | tee live-pairs.log
       - name: Choose the cut-offs on training claims
         run: python -m training.evaluate_live --split train --n 200 --sweep --out live-out/sweep.json | tee live-sweep.log
       - name: Score on held-out claims
@@ -30,7 +36,7 @@ jobs:
       - name: Save the results in the repository
         run: |
           mkdir -p results/real
-          cp live-overlap.log live-sweep.log live-score.log live-out/sweep.json live-out/live.json results/real/
+          cp live-overlap.log live-pairs.log live-sweep.log live-score.log live-out/pairs.json live-out/sweep.json live-out/live.json results/real/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results/real && git commit -m "Live PubMed Central results" && git pull --rebase && git push || true

@@ -12,7 +12,7 @@ pydantic>=2.5
 
 # PubMedBERT judge
 onnxruntime>=1.20
-tokenizers>=0.20
+tokenizers>=0.20,<0.23
 
 # LLM backend (optional at runtime; required for --backend llm)
 httpx>=0.26
