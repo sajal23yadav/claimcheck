@@ -157,7 +157,7 @@ class LiveClaimCheck:
         max_papers: int = 12,
         max_sentences: int = 32,
         per_paper: int = 5,
-        threshold: float = 0.6,
+        threshold: float = 0.7,  # both cut-offs were chosen on SciFact's training claims
         margin: float = 0.25,
     ):
         self.judge = judge

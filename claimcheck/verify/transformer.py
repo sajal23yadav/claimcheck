@@ -55,6 +55,21 @@ class TransformerJudge:
             str(path / "model.int8.onnx"), opts, providers=["CPUExecutionProvider"]
         )
 
+        self.self_test()
+
+    def self_test(self) -> None:
+        """Refuse to start if known answers come out wrong. An int8 model on a CPU it doesn't suit
+        still runs and still returns confident-looking numbers, so nothing else would notice."""
+        claim = "Metformin lowers blood glucose in type 2 diabetes."
+        known = [
+            "Metformin significantly reduced fasting glucose compared with placebo.",
+            "Metformin did not reduce blood glucose in patients with type 2 diabetes.",
+            "Participants were recruited from twelve clinics.",
+        ]
+        got = self.predict(claim, known).argmax(1).tolist()
+        if got != [0, 1, 2]:
+            raise RuntimeError(f"the model failed its self-test on this machine: {got}")
+
     def predict(self, claim: str, sentences: list[str], batch: int = 8) -> np.ndarray:
         return self.predict_pairs([(claim, s) for s in sentences], batch)
 

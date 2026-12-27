@@ -146,6 +146,20 @@ def test_repaired_weights_cannot_overflow():
     assert onnx.__version__
 
 
+def test_a_model_that_always_says_the_same_thing_refuses_to_start():
+    from claimcheck.verify.transformer import TransformerJudge
+
+    class Broken(TransformerJudge):
+        def __init__(self):  # skip loading a real model
+            self.self_test()
+
+        def predict(self, claim, sentences, batch=8):
+            return np.tile([0.2, 0.6, 0.2], (len(sentences), 1))
+
+    with pytest.raises(RuntimeError, match="self-test"):
+        Broken()
+
+
 def test_nothing_found():
     v = check(ids=[]).verdict
     assert v.label is Label.NOT_ENOUGH_EVIDENCE and "No open-access paper" in v.notes

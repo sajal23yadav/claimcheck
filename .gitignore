@@ -5,7 +5,7 @@ __pycache__/
 .pytest_cache/
 .venv/
 artifacts/
-artifacts-*.log
+/artifacts-*.log
 smoke/
 live-out/
-live-*.log
+/live-*.log
