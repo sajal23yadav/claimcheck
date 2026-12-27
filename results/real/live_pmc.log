@@ -1,0 +1,22 @@
+  dev 25/188  {'claims': 25, 'answered': 21, 'answer_rate': 0.84, 'correct_when_answered': 0.6667, 'correct_overall': 0.56, 'no_papers': 0, 'quotes_verified': 1.0, 'latency_p50_s': 3.5, 'correct_when_answered_supported': 0.7857, 'correct_when_answered_refuted': 0.4286}
+  dev 50/188  {'claims': 50, 'answered': 38, 'answer_rate': 0.76, 'correct_when_answered': 0.6316, 'correct_overall': 0.48, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 3.4, 'correct_when_answered_supported': 0.7917, 'correct_when_answered_refuted': 0.3571}
+  dev 75/188  {'claims': 75, 'answered': 53, 'answer_rate': 0.7067, 'correct_when_answered': 0.6981, 'correct_overall': 0.4933, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 3.62, 'correct_when_answered_supported': 0.8333, 'correct_when_answered_refuted': 0.4118}
+  dev 100/188  {'claims': 100, 'answered': 68, 'answer_rate': 0.68, 'correct_when_answered': 0.7206, 'correct_overall': 0.49, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 3.63, 'correct_when_answered_supported': 0.8444, 'correct_when_answered_refuted': 0.4783}
+  dev 125/188  {'claims': 125, 'answered': 86, 'answer_rate': 0.688, 'correct_when_answered': 0.7326, 'correct_overall': 0.504, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.68, 'correct_when_answered_supported': 0.8571, 'correct_when_answered_refuted': 0.5}
+  skipped, PubMed Central did not answer: HTTP Error 400: Bad Request
+  dev 150/188  {'claims': 149, 'answered': 104, 'answer_rate': 0.698, 'correct_when_answered': 0.7596, 'correct_overall': 0.5302, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.74, 'correct_when_answered_supported': 0.8824, 'correct_when_answered_refuted': 0.5278}
+  dev 175/188  {'claims': 174, 'answered': 123, 'answer_rate': 0.7069, 'correct_when_answered': 0.7642, 'correct_overall': 0.5402, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.76, 'correct_when_answered_supported': 0.8795, 'correct_when_answered_refuted': 0.525}
+{
+  "split": "dev",
+  "date": "2026-12-27",
+  "claims": 187,
+  "answered": 132,
+  "answer_rate": 0.7059,
+  "correct_when_answered": 0.7803,
+  "correct_overall": 0.5508,
+  "no_papers": 3,
+  "quotes_verified": 1.0,
+  "latency_p50_s": 3.82,
+  "correct_when_answered_supported": 0.8876,
+  "correct_when_answered_refuted": 0.5581
+}
