@@ -114,3 +114,17 @@ def test_an_outage_is_an_error_not_a_verdict(monkeypatch):
     monkeypatch.setattr("time.sleep", lambda _s: None)
     with pytest.raises(SourceUnavailable):
         LiveClaimCheck(WordJudge()).check(CLAIM)
+
+
+def test_website_api():
+    from fastapi.testclient import TestClient
+
+    from claimcheck.service.live_api import create_live_app
+
+    app = create_live_app(LiveClaimCheck(WordJudge(), FakePmc(article("PMC1", DOWN))))
+    with TestClient(app) as c:
+        assert "ClaimCheck" in c.get("/").text
+        body = c.post("/api/check", json={"claim": CLAIM}).json()
+        assert body["label"] == "SUPPORTED" and body["papers"][0]["pmcid"] == "PMC1"
+        assert c.post("/api/check", json={"claim": "hello there"}).status_code == 422
+        assert c.post("/api/check", json={"claim": "x" * 301}).status_code == 422

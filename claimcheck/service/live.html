@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimCheck: check a health claim against PubMed Central</title>
+<meta name="description" content="Type a biomedical claim. ClaimCheck searches PubMed Central live and shows the exact sentences that support or contradict it.">
+<style>
+  :root { --ink: #1c1d2b; --mute: #5d5f75; --line: #d3d4e1; --bg: #f3f3f8; --card: #fff; --accent: #3a3fb0;
+          --on-accent: #fff; --yes: #b9efc3; --no: #ffc4bd; --near: #e6e6ef; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink: #ececf4; --mute: #a5a7bd; --line: #3b3d52; --bg: #15161f; --card: #1f202c; --accent: #a9adff;
+            --on-accent: #15161f; --yes: #1f5a2d; --no: #75302a; --near: #34364a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; }
+  main { max-width: 800px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  h2 { font-size: 1rem; margin: 36px 0 12px; }
+  .sub { color: var(--mute); margin: 0 0 28px; max-width: 58ch; }
+  form { display: flex; gap: 10px; flex-wrap: wrap; }
+  input { flex: 1 1 340px; min-width: 0; font: inherit; color: inherit; padding: 13px 15px; border: 1.5px solid var(--line); border-radius: 9px; background: var(--card); }
+  button { font: inherit; cursor: pointer; }
+  form button { padding: 12px 22px; border-radius: 9px; border: 0; background: var(--accent); color: var(--on-accent); font-weight: 600; }
+  button:disabled { opacity: .6; cursor: default; }
+  .try { margin: 14px 0 0; color: var(--mute); display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .try button { background: none; border: 0; padding: 6px 0; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-align: left; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #verdict { font-size: 2.3rem; font-weight: 750; letter-spacing: -.02em; line-height: 1.1; margin: 44px 0 8px; }
+  .meta, .note { color: var(--mute); margin: 0; }
+  .note { color: var(--ink); margin-top: 10px; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  li { background: var(--card); border-radius: 11px; padding: 18px 20px; }
+  blockquote { margin: 0 0 12px; font: 1.1rem/1.65 Georgia, "Times New Roman", serif; overflow-wrap: anywhere; }
+  mark { padding: 2px 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; color: inherit; }
+  .support mark { background: var(--yes); } .refute mark { background: var(--no); } .neutral mark { background: var(--near); }
+  li p { margin: 0; } li strong { font-weight: 600; }
+  a { color: var(--accent); }
+  details { margin-top: 28px; } summary { cursor: pointer; } details ul { padding-left: 20px; } details li { background: none; padding: 3px 0; }
+  footer { margin-top: 56px; color: var(--mute); font-size: .94rem; max-width: 62ch; }
+</style>
+<main>
+  <h1>ClaimCheck</h1>
+  <p class="sub">Type a health or biology claim. It searches PubMed Central now, reads the best-matching papers, and shows the exact sentences behind the answer.</p>
+  <form id="form">
+    <input id="claim" required minlength="8" maxlength="300" aria-label="Claim" autocomplete="off" placeholder="Vitamin C prevents the common cold">
+    <button>Check</button>
+  </form>
+  <div class="try">Try one: <span id="examples" style="display:contents"></span></div>
+  <section id="out" aria-live="polite"></section>
+  <footer>This reports what a few open-access papers say, read by a small AI model that makes mistakes. Open the paper before relying on it. It is not medical advice. <a href="https://github.com/sajal23yadav/claimcheck">How it works, and how often it is right</a>.</footer>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const NAMES = { SUPPORTED: "Supported", REFUTED: "Contradicted", NOT_ENOUGH_EVIDENCE: "No clear answer" };
+const STANCE = { support: "Supports the claim", refute: "Contradicts the claim", neutral: "Related, but doesn’t settle it" };
+const EXAMPLES = ["Hydroxychloroquine reduces deaths from COVID-19", "Metformin lowers blood glucose in type 2 diabetes", "Vitamin C prevents the common cold"];
+
+// Everything from a paper or a model is set as text, never parsed as HTML.
+function el(tag, props = {}, ...kids) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...kids);
+  return node;
+}
+const link = (url, text) => el("a", { href: /^https:/.test(url) ? url : "#", target: "_blank", rel: "noopener", textContent: text });
+const plural = (n, word) => `${n.toLocaleString("en")} ${word}${n === 1 ? "" : "s"}`;
+
+for (const text of EXAMPLES) {
+  $("examples").append(el("button", { type: "button", textContent: text, onclick: () => { $("claim").value = text; $("form").requestSubmit(); } }));
+}
+
+function show(d) {
+  const cards = d.evidence.map((e) => el("li", { className: e.stance },
+    el("blockquote", {}, el("mark", { textContent: e.quote })),
+    el("p", {}, el("strong", { textContent: STANCE[e.stance] ?? e.stance })),
+    el("p", { className: "meta" }, link(e.url, e.title), ` (${e.section})`)));
+  const sure = d.label === "NOT_ENOUGH_EVIDENCE" ? "" : `Model confidence ${Math.round(d.confidence * 100)}%. `;
+  $("out").replaceChildren(
+    el("p", { id: "verdict", textContent: NAMES[d.label] ?? d.label }),
+    el("p", { className: "meta", textContent: `${sure}Read ${plural(d.papers.length, "paper")} of ${plural(d.found, "match")
+      .replace("matchs", "matches")} in ${(d.latency_ms / 1000).toFixed(1)} s.` }),
+    ...(d.notes ? [el("p", { className: "note", textContent: d.notes })] : []),
+    ...(cards.length ? [el("h2", { textContent: d.label === "NOT_ENOUGH_EVIDENCE" && !d.notes ? "Closest sentences" : "Evidence, one sentence per paper" }), el("ol", {}, ...cards)] : []),
+    ...(d.papers.length ? [el("details", {}, el("summary", { textContent: `All ${plural(d.papers.length, "paper")} it read` }),
+      el("ul", {}, ...d.papers.map((p) => el("li", {}, link(p.url, p.title), p.year ? ` (${p.year})` : ""))))] : []));
+}
+
+$("form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const buttons = document.querySelectorAll("button");
+  buttons.forEach((b) => (b.disabled = true));
+  $("out").replaceChildren(el("p", { className: "meta", style: "margin-top:44px", textContent: "Searching PubMed Central and reading papers. This takes a few seconds, longer on the first check." }));
+  try {
+    const res = await fetch("/api/check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ claim: $("claim").value }) });
+    const d = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(typeof d.detail === "string" ? d.detail : "The claim could not be checked. Try again in a moment.");
+    show(d);
+  } catch (e) {
+    $("out").replaceChildren(el("p", { className: "note", style: "margin-top:44px", textContent: e.message }));
+  } finally {
+    buttons.forEach((b) => (b.disabled = false));
+  }
+});
+</script>
+</html>

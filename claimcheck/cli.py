@@ -140,8 +140,35 @@ def cmd_verify(args) -> int:
     return 0
 
 
+def cmd_live(args) -> int:
+    from .live import LiveClaimCheck, SourceUnavailable
+    from .verify.transformer import TransformerJudge
+
+    try:
+        r = LiveClaimCheck(TransformerJudge()).check(args.claim)
+    except SourceUnavailable as exc:
+        print(exc, file=sys.stderr)
+        return 2
+    if args.json:
+        print(json.dumps(r.to_dict(), indent=2))
+        return 0
+    v = r.verdict
+    print(f"\n{v.label.value}  (confidence {v.confidence:.2f}, {len(r.papers)} papers read)")
+    if v.notes:
+        print(v.notes)
+    for e in v.evidence:
+        print(f'\n  [{e.stance} {e.score:.2f}] "{e.quote}"\n  {e.title}\n  {e.url}')
+    return 0
+
+
 def cmd_serve(args) -> int:
     import uvicorn
+
+    if args.live:
+        from .service.live_api import create_live_app
+
+        uvicorn.run(create_live_app(), host=args.host, port=args.port, log_level="info")
+        return 0
 
     from .service.api import create_app
 
@@ -193,7 +220,13 @@ def main(argv: list[str] | None = None) -> int:
     v.add_argument("--json", action="store_true")
     v.set_defaults(fn=cmd_verify)
 
+    lv = sub.add_parser("live", help="check one claim against PubMed Central, live")
+    lv.add_argument("claim")
+    lv.add_argument("--json", action="store_true")
+    lv.set_defaults(fn=cmd_live)
+
     s = sub.add_parser("serve", help="run the HTTP API")
+    s.add_argument("--live", action="store_true", help="the website, backed by live PubMed Central")
     s.add_argument("--host", default="127.0.0.1")
     s.add_argument("--port", type=int, default=8000)
     s.set_defaults(fn=cmd_serve)

@@ -10,6 +10,10 @@ fastapi>=0.110
 uvicorn>=0.27
 pydantic>=2.5
 
+# PubMedBERT judge
+onnxruntime>=1.20
+tokenizers>=0.20
+
 # LLM backend (optional at runtime; required for --backend llm)
 httpx>=0.26
 
