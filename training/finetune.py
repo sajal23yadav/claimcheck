@@ -25,6 +25,7 @@ from transformers import (
 )
 
 from claimcheck.live import CLASSES
+from claimcheck.text import tokens
 from claimcheck.verify.torch_nli import NliNet, featurise
 from claimcheck.verify.transformer import MAX_TOKENS, TransformerJudge
 
@@ -53,6 +54,10 @@ def score(y: np.ndarray, pred: np.ndarray) -> dict:
 def show(name: str, s: dict) -> None:
     per = "  ".join(f"{k} {v:.3f}" for k, v in s["f1"].items())
     print(f"{name:<34} acc {s['accuracy']:.3f}  macro F1 {s['macro_f1']:.3f}  ({per})", flush=True)
+
+
+def key(claim: str) -> str:
+    return " ".join(tokens(claim))
 
 
 def labels(pairs) -> np.ndarray:
@@ -165,6 +170,7 @@ def export(model, tok, out: Path) -> None:
         str(full), str(out / "model.int8.onnx"), weight_type=QuantType.QInt8, per_channel=True
     )
     full.unlink()
+    model.config.return_dict = True
     tok.backend_tokenizer.save(str(out / "tokenizer.json"))
 
 
@@ -186,9 +192,12 @@ def main() -> None:
         ("SciFact dev", sf_dev),
     ]:
         print(describe(name, pairs))
-    seen_claims = {c for c, *_ in hv["train"] + hv["dev"] + sf_train}
-    assert not seen_claims & {c for c, *_ in hv["test"] + sf_dev}, "a test claim is in training"
-    train = hv["train"] + sf_train
+    # A few claims appear in both a training and a test file. Keep them for testing only.
+    held_out = {key(c) for c, *_ in hv["test"] + sf_dev}
+    everything = hv["train"] + sf_train
+    train = [p for p in everything if key(p[0]) not in held_out]
+    dev = [p for p in hv["dev"] if key(p[0]) not in held_out]
+    print(f"removed {len(everything) - len(train)} training pairs whose claim is in a test set")
     if args.limit:
         train = random.Random(SEED).sample(train, args.limit)
 
@@ -218,7 +227,7 @@ def main() -> None:
 
     print(f"\nfine-tuning on {len(train):,} pairs, {torch.get_num_threads()} threads", flush=True)
     t0 = time.time()
-    model, tok, report["history"] = finetune(train, hv["dev"], args.epochs, args.lr, args.batch)
+    model, tok, report["history"] = finetune(train, dev, args.epochs, args.lr, args.batch)
     report["train_minutes"] = round((time.time() - t0) / 60, 1)
 
     print("\nPubMedBERT on held-out claims", flush=True)
