@@ -84,6 +84,23 @@ def _first(root: ET.Element, *paths: str) -> str:
     return ""
 
 
+def _abstract_text(abstract: ET.Element) -> str:
+    """Headings and paragraphs sit next to each other with no space in the XML, so reading it
+    straight through gives "...were reported.ConclusionsTreatment did not..." as one sentence."""
+    out: list[str] = []
+    for el in abstract.iter():
+        tag = el.tag.split("}")[-1]
+        text = _text_of(el) if tag in ("title", "p") else ""
+        if not text:
+            continue
+        if tag == "title":
+            text = "" if text.lower() == "abstract" else text.rstrip(":. ") + ":"
+        elif text[-1] not in ".!?":
+            text += "."
+        out.append(text)
+    return normalise(" ".join(out)) or _text_of(abstract)
+
+
 def _article_id(root: ET.Element, kind: str) -> str:
     for el in root.iter():
         if el.tag.split("}")[-1] == "article-id" and el.get("pub-id-type") == kind:
@@ -119,7 +136,7 @@ def parse(xml: str | bytes) -> Article | None:
 
     abstract = root.find(".//abstract")
     if abstract is not None:
-        art.abstract = _text_of(abstract)
+        art.abstract = _abstract_text(abstract)
 
     body = root.find(".//body")
     if body is not None:

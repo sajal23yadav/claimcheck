@@ -101,6 +101,51 @@ def test_retracted_papers_are_ignored(bad):
     assert not check(bad).papers
 
 
+def test_abstract_sections_are_not_glued_together():
+    from claimcheck.ingest.jats import parse
+    from claimcheck.text import sentences
+
+    xml = article("PMC1", "").replace(
+        "<abstract><p>We tested whether zinc changes fasting glucose. </p></abstract>",
+        "<abstract><sec><title>Results</title><p>Harm was rare</p></sec>"
+        "<sec><title>Conclusions</title><p>Zinc did nothing [<xref>1</xref>, <xref>2</xref>].</p></sec></abstract>",
+    )
+    assert sentences(parse(xml).abstract) == [
+        "Results: Harm was rare.",
+        "Conclusions: Zinc did nothing.",
+    ]
+
+
+def test_repaired_weights_cannot_overflow():
+    onnx = pytest.importorskip("onnx")
+    from onnx import TensorProto as T
+    from onnx import helper, numpy_helper
+
+    from training.requantize import requantize
+
+    w = np.array([[127, -127], [10, 0]], dtype=np.int8)
+    model = helper.make_model(
+        helper.make_graph(
+            [helper.make_node("MatMulInteger", ["x", "w_quantized", "z", "w_zero_point"], ["y"])],
+            "g",
+            [helper.make_tensor_value_info("x", T.UINT8, [1, 2])],
+            [helper.make_tensor_value_info("y", T.INT32, [1, 2])],
+            [
+                numpy_helper.from_array(w, "w_quantized"),
+                numpy_helper.from_array(np.float32(0.5), "w_scale"),
+                numpy_helper.from_array(np.int8(0), "w_zero_point"),
+            ],
+        )
+    )
+    before = w * 0.5
+    assert requantize(model) == 1
+    init = {t.name: numpy_helper.to_array(t) for t in model.graph.initializer}
+    assert 255 * int(np.abs(init["w_quantized"].astype(int)).max()) * 2 < 2**15
+    assert np.abs(init["w_quantized"] * init["w_scale"] - before).max() <= 0.5
+    assert requantize(model) == 0  # running it twice changes nothing
+    assert onnx.__version__
+
+
 def test_nothing_found():
     v = check(ids=[]).verdict
     assert v.label is Label.NOT_ENOUGH_EVIDENCE and "No open-access paper" in v.notes

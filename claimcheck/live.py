@@ -234,7 +234,9 @@ class LiveClaimCheck:
         ref = sum(e.score for e in votes if e.stance == "refute")
         name = self.judge.name
         if not votes:
-            near = sorted(cands, key=lambda e: -e.score)[:3]
+            near = cands[:3]  # the most on-topic sentences; none was clear enough to take a side
+            for ev in near:
+                ev.stance = "neutral"
             return Verdict(claim, Label.NOT_ENOUGH_EVIDENCE, 0.0, near, backend=name)
         balance = (sup - ref) / (sup + ref)
         if abs(balance) < self.margin:

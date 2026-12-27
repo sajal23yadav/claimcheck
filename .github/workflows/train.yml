@@ -2,10 +2,7 @@ name: train
 # Runs on GitHub's servers: fine-tunes PubMedBERT on real labelled claims, scores the result on
 # held-out claims and on live PubMed Central, and publishes the model as a release.
 on:
-  workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ["training/finetune.py", "training/requirements.txt"]
+  workflow_dispatch: # about three hours on a free runner, so only by hand
 
 concurrency: train
 permissions:

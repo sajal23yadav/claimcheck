@@ -42,7 +42,8 @@ _ABBREV = {
 }
 _SENT_END = re.compile(r"(?<=[.!?])[\"')\]]*\s+")
 _WS = re.compile(r"\s+")
-_CITATION = re.compile(r"\[\s*\d+(?:\s*[-,–]\s*\d+)*\s*\]")
+# "[12, 14-16]", and the "[,]" or "( ; )" left behind once the reference links are removed.
+_CITATION = re.compile(r"\[\s*\d+(?:\s*[-,–]\s*\d+)*\s*\]|[\[(][\s,;–-]*[\])]")
 _TOKEN = re.compile(r"[a-z0-9][a-z0-9\-']*")
 
 NEGATIONS = {
@@ -120,7 +121,8 @@ def normalise(text: str) -> str:
     """NFKC-normalise, strip bracketed citation markers, collapse whitespace."""
     text = unicodedata.normalize("NFKC", text or "")
     text = _CITATION.sub(" ", text)
-    return _WS.sub(" ", text).strip()
+    text = _WS.sub(" ", text)
+    return re.sub(r" ([.,;])(?= |$)", r"\1", text).strip()  # "effect [12] ." -> "effect."
 
 
 def sentences(text: str) -> list[str]:
@@ -161,6 +163,7 @@ def numbers(text: str) -> list[float]:
 
 _AIM = re.compile(
     r"\b(test|investigat|examin|assess|evaluat|ask|explor|determin|stud(y|i))\w*\s+(whether|if|the effects?)\b"
+    r"|^(\w+:\s*)?to (test|investigate|examine|assess|evaluate|explore|determine|compare|study)\b"
     r"|\b(aim(ed|s)?|sought|objective|purpose)\b[^.]*\bto\b",
     re.I,
 )

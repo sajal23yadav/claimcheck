@@ -167,7 +167,11 @@ def export(model, tok, out: Path) -> None:
         opset_version=17,
     )
     quantize_dynamic(
-        str(full), str(out / "model.int8.onnx"), weight_type=QuantType.QInt8, per_channel=True
+        str(full),
+        str(out / "model.int8.onnx"),
+        weight_type=QuantType.QInt8,
+        per_channel=True,
+        reduce_range=True,  # without it, CPUs lacking VNNI overflow and quietly answer wrongly
     )
     full.unlink()
     model.config.return_dict = True
