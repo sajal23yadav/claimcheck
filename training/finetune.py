@@ -29,7 +29,17 @@ from claimcheck.text import tokens
 from claimcheck.verify.torch_nli import NliNet, featurise
 from claimcheck.verify.transformer import MAX_TOKENS, TransformerJudge
 
-from .data import describe, healthver, scifact, scifact_raw
+from .checklist import PAIRS
+from .data import (
+    background_pairs,
+    cap_per_claim,
+    describe,
+    healthver,
+    is_background,
+    mirrored,
+    scifact,
+    scifact_raw,
+)
 
 BASE = "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext"
 SEED = 20261228
@@ -102,8 +112,11 @@ def finetune(train, dev, epochs: int, lr: float, size: int):
     model = AutoModelForSequenceClassification.from_pretrained(
         BASE, num_labels=len(CLASSES), attn_implementation="eager"
     )
-    decay = [p for n, p in model.named_parameters() if p.ndim > 1]
-    rest = [p for n, p in model.named_parameters() if p.ndim <= 1]
+    # The lowest layers read vocabulary and word order, which PubMed already taught them.
+    for part in (model.bert.embeddings, *model.bert.encoder.layer[:3]):
+        part.requires_grad_(False)
+    decay = [p for n, p in model.named_parameters() if p.ndim > 1 and p.requires_grad]
+    rest = [p for n, p in model.named_parameters() if p.ndim <= 1 and p.requires_grad]
     opt = torch.optim.AdamW(
         [{"params": decay, "weight_decay": 0.01}, {"params": rest, "weight_decay": 0.0}], lr=lr
     )
@@ -136,13 +149,14 @@ def finetune(train, dev, epochs: int, lr: float, size: int):
                     f"  epoch {epoch + 1} step {step}/{len(plan)}  loss {total / step:.3f}  {mins:.0f} min",
                     flush=True,
                 )
-        s = score(labels(dev), predict(model, tok, dev))
-        history.append(
-            {"epoch": epoch + 1, "loss": total / len(plan), "dev_macro_f1": s["macro_f1"]}
-        )
-        show(f"epoch {epoch + 1}, HealthVer dev", s)
-        if s["macro_f1"] > best:  # chosen on dev; the test sets are scored once, at the end
-            best = s["macro_f1"]
+        f1 = {}
+        for name, pairs in dev.items():
+            s = score(labels(pairs), predict(model, tok, pairs))
+            f1[name] = s["macro_f1"]
+            show(f"epoch {epoch + 1}, {name}", s)
+        history.append({"epoch": epoch + 1, "loss": total / len(plan), "dev_macro_f1": f1})
+        if np.mean(list(f1.values())) > best:  # the test sets are scored once, at the end
+            best = np.mean(list(f1.values()))
             state = {k: v.clone() for k, v in model.state_dict().items()}
     model.load_state_dict(state)
     return model, tok, history
@@ -181,7 +195,7 @@ def export(model, tok, out: Path) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--out", type=Path, default=Path("artifacts"))
-    ap.add_argument("--epochs", type=int, default=3)
+    ap.add_argument("--epochs", type=int, default=2)
     ap.add_argument("--lr", type=float, default=3e-5)
     ap.add_argument("--batch", type=int, default=16)
     ap.add_argument("--limit", type=int, default=0, help="use only N training pairs (smoke test)")
@@ -198,10 +212,30 @@ def main() -> None:
         print(describe(name, pairs))
     # A few claims appear in both a training and a test file. Keep them for testing only.
     held_out = {key(c) for c, *_ in hv["test"] + sf_dev}
-    everything = hv["train"] + sf_train
-    train = [p for p in everything if key(p[0]) not in held_out]
-    dev = [p for p in hv["dev"] if key(p[0]) not in held_out]
-    print(f"removed {len(everything) - len(train)} training pairs whose claim is in a test set")
+    # A tenth of SciFact's training claims choose the best epoch, together with HealthVer's dev set.
+    sf_claims = sorted({c for c, *_ in sf_train})
+    random.Random(SEED).shuffle(sf_claims)
+    sf_val_claims = set(sf_claims[: len(sf_claims) // 10])
+    sf_val = [p for p in sf_train if p[0] in sf_val_claims]
+    clean_hv = [p for p in hv["train"] if p[2] == 2 or not is_background(p[1])]
+    parts = {
+        "HealthVer": cap_per_claim(clean_hv, 5, SEED),
+        "SciFact": [p for p in sf_train if p[0] not in sf_val_claims],
+    }
+    parts["mirrored"] = mirrored(parts["HealthVer"] + parts["SciFact"])
+    pool = [s for _, s, _ in hv["train"]] + [s for d in raw["corpus"] for s in d["abstract"]]
+    parts["background"] = background_pairs(
+        sorted({c for k in ("HealthVer", "SciFact") for c, *_ in parts[k]}), pool
+    )
+    print("\ntraining mix")
+    for name, pairs in parts.items():
+        print("  " + describe(name, pairs))
+    train = [p for pairs in parts.values() for p in pairs if key(p[0]) not in held_out]
+    report_mix = {name: len(pairs) for name, pairs in parts.items()}
+    dev = {
+        "HealthVer dev": [p for p in hv["dev"] if key(p[0]) not in held_out],
+        "SciFact val": sf_val,
+    }
     if args.limit:
         train = random.Random(SEED).sample(train, args.limit)
 
@@ -211,8 +245,9 @@ def main() -> None:
         "healthver_test": hv["test"],
         "healthver_test_new_sentences": fresh,
         "scifact_dev": sf_dev,
+        "checklist": PAIRS,
     }
-    report: dict = {"base_model": BASE, "train_pairs": len(train), "results": {}}
+    report: dict = {"base_model": BASE, "train_pairs": len(train), "mix": report_mix, "results": {}}
 
     print("\nbaselines, trained on the same pairs", flush=True)
     net = NliNet()
@@ -240,8 +275,10 @@ def main() -> None:
         report["results"][name]["pubmedbert"] = s
         show(name, s)
 
+    model.half().save_pretrained(args.out / "full")  # kept, so a later export needs no retraining
+    model.float()
     export(model, tok, args.out)
-    judge = TransformerJudge(args.out)
+    judge = TransformerJudge(args.out, check=False)
     report["model_mb"] = round((args.out / "model.int8.onnx").stat().st_size / 1e6, 1)
     print(f"\nthe int8 file the website runs ({report['model_mb']} MB)", flush=True)
     for name, pairs in tests.items():

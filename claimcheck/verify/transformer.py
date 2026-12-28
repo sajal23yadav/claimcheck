@@ -41,7 +41,7 @@ def model_dir() -> Path:
 class TransformerJudge:
     name = "pubmedbert"
 
-    def __init__(self, path: Path | None = None, threads: int = 0):
+    def __init__(self, path: Path | None = None, threads: int = 0, check: bool = True):
         import onnxruntime as ort
         from tokenizers import Tokenizer
 
@@ -55,7 +55,8 @@ class TransformerJudge:
             str(path / "model.int8.onnx"), opts, providers=["CPUExecutionProvider"]
         )
 
-        self.self_test()
+        if check:
+            self.self_test()
 
     def self_test(self) -> None:
         """Refuse to start if known answers come out wrong. An int8 model on a CPU it doesn't suit
