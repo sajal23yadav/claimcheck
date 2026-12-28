@@ -9,7 +9,7 @@
     "correct_overall": 0.7,
     "no_papers": 0,
     "quotes_verified": 1.0,
-    "latency_p50_s": 2.06,
+    "latency_p50_s": 1.75,
     "correct_when_answered_supported": 1.0,
     "correct_when_answered_refuted": 0.5
   },
@@ -19,57 +19,51 @@
       "want": "SUPPORTED",
       "got": "SUPPORTED",
       "note": "",
-      "papers": 11,
+      "papers": 12,
       "found": 219674,
       "grounded": true,
-      "seconds": 1.77,
+      "seconds": 1.78,
       "evidence": [
         {
-          "pmcid": "PMC4437397",
+          "pmcid": "PMC13678052",
           "stance": "support",
-          "score": 0.972,
-          "quote": "A vast array of data suggests that early age of smoking onset enhances the risk for development of lung cancer in adulthood."
+          "score": 0.97,
+          "quote": "The pooled analysis of the cohort studies (7 effect sizes) indicated a statistically significant associationbetween marijuana (cannabis) smoking and increased lung cancer risk (ES: 2.06; 95% CI: [1.04\u20134.07]; P=0.038; I2=75%)."
+        },
+        {
+          "pmcid": "PMC13478757",
+          "stance": "support",
+          "score": 0.94,
+          "quote": "RRs ranged from 7.3 to 15.6 for smoking and lung cancer among global meta\u2010analyses."
         },
         {
           "pmcid": "PMC2246877",
           "stance": "support",
-          "score": 0.962,
+          "score": 0.97,
           "quote": "Epidemiological studies of active smokers have shown that the duration of smoking has a much greater effect on lung cancer risk than the amount smoked."
-        },
-        {
-          "pmcid": "PMC6982078",
-          "stance": "support",
-          "score": 0.934,
-          "quote": "The authors found that lung cancer mortality was increased by asbestos exposure alone among nonsmokers (rate (risk) ratio [RR] = 3.6; 95% confidence interval [CI] = 1.7\u20137.6) i.e., among those without evidence of asbestosis on chest x-ray at the beginning of the study, although 1.3% of this group died from asbestosis during the period 1981\u20132008), in comparison to asbestosis among nonsmokers (RR = 7.40; 95% CI = 4.0\u20133.7), and by smoking without asbestos exposure (RR = 10.3; 95% CI = 8.8\u20132.2)."
-        },
-        {
-          "pmcid": "PMC4592748",
-          "stance": "support",
-          "score": 0.908,
-          "quote": "Many Moroccan women affected by lung cancer have never smoked (75 %)."
-        },
-        {
-          "pmcid": "PMC1469661",
-          "stance": "support",
-          "score": 0.87,
-          "quote": "Taken together, more than half (55% and 56% for lung cancer and bladder cancer, respectively) of the patients who continued smoking (CS), less than 40% (38% and 38%) of those who had stopped smoking before > or = 1 or > or = 5 years) clinical diagnosis (ES), and less than 30% (25% and 29%) of those who were nonsmokers (NS) had a p53 mutation."
-        },
-        {
-          "pmcid": "PMC1240869",
-          "stance": "support",
-          "score": 0.813,
-          "quote": "Targeted intervention in adolescent smoking may yield even greater reductions in lung cancer occurrence than otherwise anticipated."
         },
         {
           "pmcid": "PMC1518964",
           "stance": "support",
-          "score": 0.791,
-          "quote": "Although cigarette consumption has gradually decreased in the United States from a high of about 3800 cigarettes per adult per year in 1965 to about 2800 cigarettes in 1993, death from lung cancer has reached a high among males at the rate of 74.9/100,000/year and among females at the rate of 28.5."
+          "score": 0.887,
+          "quote": "In 1950, the first large-scale epidemiological studies demonstrated that lung cancer is causatively associated with cigarette smoking, a finding subsequently confirmed by the Royal College of Physicians in London, the U.S."
+        },
+        {
+          "pmcid": "PMC1469661",
+          "stance": "support",
+          "score": 0.789,
+          "quote": "The compiled data from lung cancer and bladder cancer suggest an increasing proportion of patients with p53 mutations in nonsmokers, former smokers, and current smokers, in that order, in both cancer groups."
+        },
+        {
+          "pmcid": "PMC1240869",
+          "stance": "support",
+          "score": 0.733,
+          "quote": "Targeted intervention in adolescent smoking may yield even greater reductions in lung cancer occurrence than otherwise anticipated."
         },
         {
           "pmcid": "PMC2001639",
           "stance": "refute",
-          "score": 0.968,
+          "score": 0.974,
           "quote": "Amongst lifelong non-smokers, passive smoking was not associated with any significant increase in risk of lung cancer, chronic bronchitis, ischaemic heart disease or stroke in any analysis."
         }
       ]
@@ -82,49 +76,37 @@
       "papers": 12,
       "found": 57181,
       "grounded": true,
-      "seconds": 2.79,
+      "seconds": 2.42,
       "evidence": [
-        {
-          "pmcid": "PMC5514105",
-          "stance": "support",
-          "score": 0.974,
-          "quote": "The cholesterol-lowering effect of statin therapy is mainly due to the inhibition of 3-hydroxy-3-methylglutaryl-CoA reductase, a key enzyme in cholesterol synthesis that induces a reduction in intracellular cholesterol content and a subsequent increase in LDL receptor expression in different tissues and the promotion of transmembrane cholesterol transport, the primary altered mechanism in FH."
-        },
         {
           "pmcid": "PMC4184241",
           "stance": "support",
-          "score": 0.956,
-          "quote": "When all of the existing randomised evidence was synthesised in network meta-analyses, there were clear differences in the LDL cholesterol lowering effects of individual statins at different doses."
-        },
-        {
-          "pmcid": "PMC3229468",
-          "stance": "support",
-          "score": 0.947,
-          "quote": "From the model, it was demonstrated that a daily intake of 2 g phytosterols/-stanols reduces LDL cholesterol level by about 8% to 9% on top of the reduction resulting from statin use."
-        },
-        {
-          "pmcid": "PMC2496970",
-          "stance": "support",
-          "score": 0.923,
-          "quote": "Adding ezetimibe to ongoing statin therapy led to a substantial additional reduction in LDL cholesterol levels, facilitating attainment of NCEP goals."
+          "score": 0.963,
+          "quote": "In general, higher doses resulted in higher reductions in baseline LDL cholesterol levels."
         },
         {
           "pmcid": "PMC4220464",
           "stance": "support",
-          "score": 0.913,
+          "score": 0.947,
           "quote": "Statins effectively lower LDL cholesterol levels in large studies and the observed interindividual response variability may be partially explained by genetic variation."
+        },
+        {
+          "pmcid": "PMC3229468",
+          "stance": "support",
+          "score": 0.955,
+          "quote": "The additional decrease in LDL cholesterol caused by phytosterol/-stanol use at the recommended level of 2 g/d appeared to be similar or even greater than the decrease achieved by doubling the statin dose."
+        },
+        {
+          "pmcid": "PMC2752941",
+          "stance": "support",
+          "score": 0.879,
+          "quote": "Against this background, statins reduce LDL cholesterol by inhibiting hydroxymethylglutaryl-CoA reductase, the rate-limiting enzyme of lipid synthesis, and thus downregulate the mevalonate pathway."
         },
         {
           "pmcid": "PMC13106759",
           "stance": "refute",
-          "score": 0.913,
-          "quote": "Her initial LDL cholesterol level was 312 mg/dL, which was reduced to ~50 mg/dL using statins, ezetimibe, and evolocumab."
-        },
-        {
-          "pmcid": "PMC2752941",
-          "stance": "refute",
-          "score": 0.731,
-          "quote": "Statin nonusers with LDL cholesterol <2.80 mmol/l and albumunuria had a 4.9-fold risk of cancer compared with statin users with or without both risk factors."
+          "score": 0.849,
+          "quote": "Her initial low-density lipoprotein (LDL) cholesterol level was 312 mg/dL, which was reduced to ~50 mg/dL using statins, ezetimibe, and evolocumab."
         }
       ]
     },
@@ -136,37 +118,25 @@
       "papers": 12,
       "found": 75034,
       "grounded": true,
-      "seconds": 2.44,
+      "seconds": 1.74,
       "evidence": [
         {
           "pmcid": "PMC13840398",
           "stance": "support",
-          "score": 0.978,
-          "quote": "While it has previously been established that metformin treatment reduces blood glucose concentrations mostly through reductions in GNG in individuals with poorly controlled type 2 diabetes, the current study shows that the main glucose-lowering effect of metformin in individuals with moderately controlled type 2 diabetes is by increasing glucose clearance, which is consistent with previous studies."
-        },
-        {
-          "pmcid": "PMC3400159",
-          "stance": "support",
-          "score": 0.978,
-          "quote": "Metformin afforded more protection against macrovascular diabetes complications, increased systolic carotid artery diameter and total and systolic blood flow, and decreased insulin levels."
+          "score": 0.977,
+          "quote": "Conclusion: Metformin treatment in male individuals of European ancestry with moderately controlled T2D decreases blood glucose concentrations by increasing rates of whole-body glucose clearance."
         },
         {
           "pmcid": "PMC2991324",
           "stance": "support",
-          "score": 0.971,
-          "quote": "The UK Prospective Diabetes Study (UKPDS) demonstrated that metformin is as effective as sulfonylurea to control the blood glucose levels of obese patients with type 2 diabetes mellitus."
+          "score": 0.96,
+          "quote": "The course of HbA1c was similar between the non-obese and the obese groups, while the dose of metformin required to control blood glucose was significantly lower in the non-obese group than in the obese group."
         },
         {
-          "pmcid": "PMC3632165",
+          "pmcid": "PMC6468119",
           "stance": "support",
-          "score": 0.933,
-          "quote": "The 2008 consensus of the American Diabetes Association (ADA)\u2013European Association for the Study of Diabetes (EASD) proposes lifestyle intervention along with metformin at diagnosis of type 2 diabetes to rapidly reduce A1C levels to <7.0%."
-        },
-        {
-          "pmcid": "PMC12183423",
-          "stance": "refute",
-          "score": 0.932,
-          "quote": "As Model 1 exhibited the highest coefficient of determination (R2 = 0.786), it is highly probable that a prolonged duration of diabetes significantly diminishes the blood glucose-lowering effects dependent on the FD and metformin dose."
+          "score": 0.934,
+          "quote": "Our results support the view that the inhibition of transepithelial glucose transport in the intestine is responsible for lowering blood glucose levels during an early response to oral administration of metformin."
         }
       ]
     },
@@ -178,13 +148,13 @@
       "papers": 12,
       "found": 5299,
       "grounded": true,
-      "seconds": 1.78,
+      "seconds": 1.46,
       "evidence": [
         {
-          "pmcid": "PMC13599795",
+          "pmcid": "PMC12386989",
           "stance": "support",
-          "score": 0.988,
-          "quote": "Consistent with previous studies, our findings reaffirm the significant protective association of maternal folic acid supplementation against neural tube defects, with risk reductions ranging from 60% to over 70% in well-conducted trials and population studies., The 2023 US Preventive Services Task Force recommendation endorses daily supplementation of 0.4 to 0.8 mg folic acid for individuals planning or capable of pregnancy, supported by strong evidence of NTD risk reduction across diverse populations without associated harms."
+          "score": 0.962,
+          "quote": "This systematic review highlights a complex relationship between FA supplementation and the risk of GDM; while the standard FA dose (400 \u03bcg/day) remains essential for preventing neural tube defects, some studies suggest that no supplementation, high doses, or prolonged use\u2014especially when started preconceptionally and in the presence of vitamin B12 deficiency\u2014may increase GDM risk."
         },
         {
           "pmcid": "PMC3847759",
@@ -195,38 +165,20 @@
         {
           "pmcid": "PMC5561554",
           "stance": "support",
-          "score": 0.985,
-          "quote": "In 1991, one RCT demonstrated for the first time that periconceptional supplementation of folic acid was able to prevent the recurrence of NTDs."
-        },
-        {
-          "pmcid": "PMC3754462",
-          "stance": "support",
           "score": 0.984,
-          "quote": "We hypothesize that maternal supplementation with nucleotide precursors could not only prevent some folic acid-resistant neural tube defects but potentially enhance the protection afforded by folic acid in responsive cases."
-        },
-        {
-          "pmcid": "PMC13438623",
-          "stance": "support",
-          "score": 0.984,
-          "quote": "Our findings uncover a metabolic mechanism underlying the protective effect of FA against abnormal neural tube closure and provide initial evidence that vitamin A can enhance the efficiency of FA in preventing NTDs."
+          "quote": "In 1991 one randomised controlled trial (RCT) demonstrated for the first time that periconceptional supplementation of folic acid is able to prevent the recurrence of NTDs, finding confirmed by many other subsequent studies."
         },
         {
           "pmcid": "PMC7603060",
           "stance": "support",
-          "score": 0.97,
+          "score": 0.968,
           "quote": "Folic acid supplementation is recommended for neural tube defect prevention during pregnancy."
         },
         {
-          "pmcid": "PMC12773702",
-          "stance": "support",
-          "score": 0.91,
-          "quote": "Furthermore, we demonstrate that high-dose dietary folic acid prevents PN in both Shmt1-deficient and Leprdb/db diabetic mice, indicating that the diabetic state increases folic acid dietary needs to prevent PN."
-        },
-        {
-          "pmcid": "PMC11723246",
-          "stance": "support",
-          "score": 0.908,
-          "quote": "Therefore, folic acid supplementation is recommended to ensure that women receive the optimal dose of folate needed to support neural tube development in early pregnancy."
+          "pmcid": "PMC4909716",
+          "stance": "refute",
+          "score": 0.946,
+          "quote": "The curly tail mouse provides a model for neural tube defects (spina bifida and exencephaly) that are resistant to prevention by folic acid."
         }
       ]
     },
@@ -238,55 +190,55 @@
       "papers": 12,
       "found": 103977,
       "grounded": true,
-      "seconds": 2.05,
+      "seconds": 1.88,
       "evidence": [
         {
-          "pmcid": "PMC8976894",
+          "pmcid": "PMC13601051",
           "stance": "support",
           "score": 0.981,
-          "quote": "Results: When compared to controls, regular gymnastics exercise can significantly lower blood pressure (p < 0.05)."
+          "quote": "Meta-analysis indicates that supervised exercise training results in greater reductions in systolic blood pressure compared with non-supervised training, especially continuous aerobic exercise training."
+        },
+        {
+          "pmcid": "PMC13864002",
+          "stance": "support",
+          "score": 0.98,
+          "quote": "Morning, afternoon, and evening exercise were each associated with significant reductions in pooled blood pressure outcomes."
+        },
+        {
+          "pmcid": "PMC13477928",
+          "stance": "support",
+          "score": 0.962,
+          "quote": "Taking both efficacy rankings and clinical feasibility into account, CT may represent a preferred exercise strategy for blood pressure management in patients with hypertension."
+        },
+        {
+          "pmcid": "PMC13229893",
+          "stance": "support",
+          "score": 0.953,
+          "quote": "Conclusions: High-intensity exercise modalities, especially HIIT and combined high-intensity protocols, may provide the greatest benefit for cardiorespiratory fitness in youths with obesity, while moderate-intensity exercise appears more effective for blood pressure reduction."
         },
         {
           "pmcid": "PMC2845774",
           "stance": "support",
-          "score": 0.979,
-          "quote": "It has been conclusively shown that a single episode of aerobic exercise reduces ambulatory blood pressure in hypertensive patients."
-        },
-        {
-          "pmcid": "PMC11654863",
-          "stance": "support",
           "score": 0.978,
-          "quote": "Numerous systematic reviews and meta\u2010analyses demonstrated the effectiveness of western exercises, such as aerobic exercise and resistance exercise, in reducing blood pressure in hypertensive patients."
-        },
-        {
-          "pmcid": "PMC9469521",
-          "stance": "support",
-          "score": 0.976,
-          "quote": "After a 12-week exercise intervention among healthy and nonactive pregnant women, the changes in resting blood pressure between intervention and baseline were assessed, and the researchers found that regular, long-term physical exercise significantly reduced resting systolic blood pressure; In a recent meta-analysis, physical exercise interventions during pregnancy reduced the risk of pregnancy-induced hypertension and preeclampsia by 39 and 41%, respectively."
+          "quote": "It has been conclusively shown that a single episode of aerobic exercise reduces ambulatory blood pressure in hypertensive patients."
         },
         {
           "pmcid": "PMC7034707",
           "stance": "support",
-          "score": 0.917,
-          "quote": "In this paper, health belief referred to patient awareness that a lack of exercise had an adverse effect on blood pressure control, with serious consequences, which supported and promoted regular exercise."
+          "score": 0.976,
+          "quote": "Improving exercise-related behaviors and their management can help improve the effects of exercise interventions on blood pressure control in middle-aged and elderly hypertensive patients."
         },
         {
-          "pmcid": "PMC5332006",
+          "pmcid": "PMC12053447",
           "stance": "support",
-          "score": 0.895,
-          "quote": "In particular, it was described that regular exercise can lower the blood pressure up to a systolic blood pressure of 20 mmHg and a diastolic blood pressure of 11 mmHg."
+          "score": 0.976,
+          "quote": "Exercise interventions effectively reduce the variability of both systolic and diastolic blood pressure (DBP)."
         },
         {
-          "pmcid": "PMC12274591",
+          "pmcid": "PMC9469521",
           "stance": "support",
-          "score": 0.772,
-          "quote": "In addition to lower fibrinogen levels, the regular exercise group also had about 30% lower native blood viscosity and nearly 50% lower hematocrit-adjusted viscosity than the sedentary group."
-        },
-        {
-          "pmcid": "PMC5716206",
-          "stance": "refute",
-          "score": 0.935,
-          "quote": "Regular exercise did not induce changes in weight, body mass index (BMI), resting blood pressures, medications or haematology (all P > 0.05)."
+          "score": 0.973,
+          "quote": "Conclusion: Exercise intervention during pregnancy is beneficial to lower or normalize blood pressure, and this research provides clues for follow-up studies."
         }
       ]
     },
@@ -298,55 +250,49 @@
       "papers": 12,
       "found": 3740,
       "grounded": true,
-      "seconds": 1.78,
+      "seconds": 1.65,
       "evidence": [
+        {
+          "pmcid": "PMC13017608",
+          "stance": "support",
+          "score": 0.984,
+          "quote": "Results: HPV16/18-AS04 vaccine effectively prevented advanced cervical premalignant lesions and cancer in adolescent girls and women vaccinated at 12\u201325 years."
+        },
+        {
+          "pmcid": "PMC13367439",
+          "stance": "support",
+          "score": 0.977,
+          "quote": "These findings are consistent with the established role of early adolescent HPV vaccination as a cornerstone of cervical cancer prevention, while also supporting catch-up vaccination and equity-focused implementation."
+        },
+        {
+          "pmcid": "PMC13750546",
+          "stance": "support",
+          "score": 0.74,
+          "quote": "Although cervical cancer is largely preventable through HPV vaccination, vaccine coverage remains suboptimal."
+        },
         {
           "pmcid": "PMC12712365",
           "stance": "support",
-          "score": 0.985,
+          "score": 0.986,
           "quote": "Protection afforded by HPV vaccines against high\u2010grade cervical precancers, irrespective of type, remains considerable."
         },
         {
-          "pmcid": "PMC10743582",
-          "stance": "support",
-          "score": 0.985,
-          "quote": "The meta-analysis from 2021 demonstrates that HPV vaccination is effective as an adjunct to surgery in preventing the risk of relapse for cervical dysplasia."
-        },
-        {
-          "pmcid": "PMC8143003",
+          "pmcid": "PMC12640750",
           "stance": "support",
           "score": 0.984,
-          "quote": "The present meta-analysis demonstrates that HPV vaccination is effective as an adjunct to surgery in preventing the risk of relapse for cervical dysplasia."
-        },
-        {
-          "pmcid": "PMC10752828",
-          "stance": "support",
-          "score": 0.979,
-          "quote": "Through proactive measures such as vaccination, early detection, and education, it is possible to mitigate the impact of HPV on women's health and prevent the occurrence of invasive cervical cancer."
-        },
-        {
-          "pmcid": "PMC13544012",
-          "stance": "support",
-          "score": 0.967,
-          "quote": "A large prospective project demonstrated that post-treatment HPV vaccination achieved approximately 80% effectiveness in preventing disease relapse, with sustained benefits observed over long-term follow-up."
-        },
-        {
-          "pmcid": "PMC8734293",
-          "stance": "support",
-          "score": 0.965,
-          "quote": "Moreover, incidence rates of cervical cancer and precancer were substantial attributable to HPV genotypes covered by current nonavalent vaccination."
+          "quote": "HPV vaccination will prevent morbidity from screening and in those who do not have screen\u2010detected cancer."
         },
         {
           "pmcid": "PMC13823862",
           "stance": "support",
-          "score": 0.963,
-          "quote": "HPV vaccination has been shown to be highly effective in preventing infections with vaccine-targeted HPV types and their associated diseases."
+          "score": 0.976,
+          "quote": "Additionally, only few LSIL (CIN 1) and hardly any HSIL (CIN2-3) cases were seen in the vaccinated population, indicating an increased protection against advanced cervical disease conferred by vaccination.Novelty and impact: This evaluation showed the distribution of HPV genotypes in HSIL lesions (CIN 2\u20133) in three cohorts of young women after the introduction of HPV immunisation."
         },
         {
-          "pmcid": "PMC4967374",
+          "pmcid": "PMC8734293",
           "stance": "support",
-          "score": 0.935,
-          "quote": "Limitations of our study include the modest number of women who required treatment for cervical precancer during the study period and the imbalances by study arm created during follow-up due to the high prophylactic efficacy of the vaccine and the resultant smaller proportion of women who required treatment for incident disease on the HPV compared to control arm of the study."
+          "score": 0.955,
+          "quote": "Moreover, incidence rates of cervical cancer and precancer were substantial attributable to HPV genotypes covered by current nonavalent vaccination."
         }
       ]
     },
@@ -358,25 +304,25 @@
       "papers": 12,
       "found": 553350,
       "grounded": true,
-      "seconds": 2.39,
+      "seconds": 2.51,
       "evidence": [
         {
-          "pmcid": "PMC9016163",
+          "pmcid": "PMC12829954",
           "stance": "support",
-          "score": 0.944,
-          "quote": "Results: The age-specific incidence of obesity generally increased from 10 to 30% across the life span with two notable peaks at age 6\u201312 and 30\u201339 years, while that of type 2 diabetes mellitus generally increased from <2% at age 18\u201324 to reach a peak of 25% at age 40\u201349."
+          "score": 0.869,
+          "quote": "A Type 2 diabetes diagnosis and being in the geographical region of Asia were significantly associated with decreased FEV1 and FVC, but obesity was not."
+        },
+        {
+          "pmcid": "PMC3658866",
+          "stance": "support",
+          "score": 0.972,
+          "quote": "Patients with type 2 diabetes have a higher body weight than control populations."
         },
         {
           "pmcid": "PMC12622647",
           "stance": "support",
-          "score": 0.942,
-          "quote": "Based on the results of our study, a significant association has been established between obesity and type 2 diabetes in the studied population."
-        },
-        {
-          "pmcid": "PMC3989598",
-          "stance": "support",
-          "score": 0.866,
-          "quote": "Conclusions: The prevalence of obesity in patients with type 2 diabetes mellitus in Yemen is high with respect to the Yemeni population, especially in females."
+          "score": 0.817,
+          "quote": "Obesity has a negative impact on lipid profile and glycemic control in type 2 diabetes patients, which highlights the significance of considering the effect of obesity on the relationship between leptin and lipid profile in diabetic patients."
         }
       ]
     },
@@ -388,55 +334,49 @@
       "papers": 12,
       "found": 21624,
       "grounded": true,
-      "seconds": 5.06,
+      "seconds": 2.86,
       "evidence": [
         {
-          "pmcid": "PMC8232727",
+          "pmcid": "PMC10236382",
           "stance": "support",
-          "score": 0.979,
-          "quote": "Starting with the main results of the RECOVERY trial, the most robust until now, that gave dexamethasone a central role in the treatment of COVID-19, dexamethasone at a dose of 6 mg per day for ten days was effective at reducing the mortality rate in both ventilated and oxygenated patients by one-third and one-fifth, respectively, compared to the usual care alone."
+          "score": 0.974,
+          "quote": "The results suggest intermediate- to high-dose dexamethasone to be as effective as low-dose dexamethasone in reducing the risk of mortality among patients with COVID-19 requiring respiratory support."
+        },
+        {
+          "pmcid": "PMC10162003",
+          "stance": "support",
+          "score": 0.967,
+          "quote": "Moreover, subgroup analyses observed that severe COVID-19 patients treated with a moderate dose (2 mg/kg/day) of methylprednisolone were related to a better prognosis than those treated with dexamethasone."
         },
         {
           "pmcid": "PMC11797391",
           "stance": "support",
-          "score": 0.978,
-          "quote": "Consistent results were obtained with the 2 methods indicating association of remdesivir + dexamethasone with a significantly lower mortality risk at 14 and 28 days versus dexamethasone alone in patients with COVID-19 across all baseline oxygen requirements."
-        },
-        {
-          "pmcid": "PMC12326618",
-          "stance": "support",
-          "score": 0.977,
-          "quote": "Recent studies have revealed that dexamethasone is an effective drug against severe COVID-19 and can reduce the mortality rate."
-        },
-        {
-          "pmcid": "PMC8863516",
-          "stance": "support",
-          "score": 0.97,
-          "quote": "Dexamethasone was found to reduce the 28-day mortality in hospitalized patients with COVID-19 who received respiratory support in the RECOVERY trial."
-        },
-        {
-          "pmcid": "PMC8269070",
-          "stance": "support",
-          "score": 0.958,
-          "quote": "A recent large randomized study employing over 6000 hospitalized cases clearly demonstrated that dexamethasone (oral or intravenous administration) at a dose of 6 mg/day for up to 10 days reduced mortality of the patients requiring mechanical respiratory assistance (thus, severe cases) by one-third, and the mortality of patients requiring O2 supplementation without mechanical support (moderate cases) by one-fifth."
+          "score": 0.864,
+          "quote": "Remdesivir + dexamethasone was associated with lower mortality risk versus dexamethasone alone across all baseline oxygen requirements at 14-days (no supplemental oxygen charges: adjusted hazard ratio [95% confidence interval {CI}]: 0.79 [.72\u2013.87], low flow oxygen: 0.70 [.64\u2013.77], high flow oxygen/non-invasive ventilation: 0.69 [.62\u2013.76], invasive mechanical ventilation/extracorporeal membrane oxygen (IMV/ECMO): 0.78 [.64\u2013.94]), with similar results at 28-days."
         },
         {
           "pmcid": "PMC8253716",
           "stance": "support",
-          "score": 0.933,
-          "quote": "The use of dexamethasone in patients with COVID-19 pneumonia who require supplementary oxygen is associated with lower 28-day mortality; the highest efficacy of dexamethasone was noticeable in patients requiring intubation and mechanical ventilation, while in patients requiring low-to high-flow oxygen the effect was less pronounced in the RECOVERY Collaborative Group."
+          "score": 0.843,
+          "quote": "Overall thirty-day mortality was 27.9% (55/197); Mortality was significantly lower in the baricitinib plus dexamethasone group compared to the dexamethasone monotherapy group (20.3% vs 40.5%, P = <.05)."
         },
         {
-          "pmcid": "PMC9086692",
-          "stance": "support",
-          "score": 0.878,
-          "quote": "The deterioration of oxygenation despite a reduced viral load suggests that the critical pathophysiology of severe coronavirus disease (COVID-19) may be associated with an immune response induced by SARS-CoV-2, and low-dose dexamethasone treatment has become a mainstay of COVID-19 therapy after the RECOVERY dexamethasone trial suggested a survival benefit for 6 mg-dexamethasone treatment."
+          "pmcid": "PMC8863516",
+          "stance": "refute",
+          "score": 0.967,
+          "quote": "Conclusion: Patients treated with dexamethasone for severe COVID-19 had a higher risk of developing ICU-acquired respiratory tract infections after adjusting for days of invasive mechanical ventilation and ICU length of stay, suggesting a cautious use of this treatment."
         },
         {
-          "pmcid": "PMC8148307",
-          "stance": "support",
-          "score": 0.858,
-          "quote": "Conclusions: In this study, the treatment of severe Covid-19 Pneumonia with high-dose methylprednisolone for three days followed by oral prednisone for 14 days, compared with 6 mg dexamethasone for 7 to 10 days, statistically significantly decreased the recovery time, the need for transfer to intensive care and the severity markers C-reactive protein (CRP), D-dimer and LDH."
+          "pmcid": "PMC8269070",
+          "stance": "refute",
+          "score": 0.94,
+          "quote": "However, glucocorticoids are generally harmful for infectious diseases, such as bacterial sepsis and severe influenza pneumonia, which can develop respiratory failure and systemic inflammation similar to COVID-19."
+        },
+        {
+          "pmcid": "PMC12326618",
+          "stance": "refute",
+          "score": 0.74,
+          "quote": "Conclusion: Both dexamethasone and methylprednisolone demonstrated similar efficacy in outcomes such as mortality rate need for mechanical ventilation in hospitalized COVID-19 patients."
         }
       ]
     },
@@ -448,13 +388,19 @@
       "papers": 12,
       "found": 27433,
       "grounded": true,
-      "seconds": 2.07,
+      "seconds": 1.76,
       "evidence": [
         {
-          "pmcid": "PMC8094449",
+          "pmcid": "PMC13853989",
           "stance": "support",
-          "score": 0.986,
-          "quote": "Hand\u2010washing promotion (education activities, sometimes with provision of soap) at child day\u2010care facilities or schools prevent around one\u2010third of diarrhoea episodes in high\u2010income countries (incidence rate ratio (IRR) 0.70, 95% CI 0.58 to 0.85; 9 trials, 4664 participants, high\u2010certainty evidence) and may prevent a similar proportion in LMICs, but only two trials from urban Egypt and Kenya have evaluated this (IRR 0.66, 95% CI 0.43 to 0.99; 2 trials, 45,380 participants; low\u2010certainty evidence)."
+          "score": 0.969,
+          "quote": "In Bangladesh, WASH interventions were associated with 33% lower odds of diarrhoea (OR 0.67; 95% CI 0.61\u20130.74; I2 = 26%; p < 0.001), with 33% lower odds for water quality interventions (OR 0.67), 30% lower odds for sanitation interventions (OR 0.70) and 38% lower odds for handwashing interventions (OR 0.62)."
+        },
+        {
+          "pmcid": "PMC12820825",
+          "stance": "support",
+          "score": 0.908,
+          "quote": "Standalone food hygiene interventions (n=2) reduced childhood diarrhoea by 51% (RR 0.49, 95% CI 0.36 to 0.65), whereas combined food hygiene interventions with water, sanitation and hygiene (WASH), nutrition and childhood development (n=8) showed no evidence of an effect (RR 0.88, 95% CI 0.68 to 1.15)."
         },
         {
           "pmcid": "PMC4563982",
@@ -463,28 +409,22 @@
           "quote": "Hand washing promotion for the one trial conducted in a hospital among high\u2010risk population showed significant reduction in mean episodes of diarrhoea (1.68 fewer) in the intervention group (Mean difference 1.68, 95% CI 1.93 to 1.43; one trial, 148 participants, moderate quality evidence)."
         },
         {
+          "pmcid": "PMC8094449",
+          "stance": "support",
+          "score": 0.98,
+          "quote": "Hand\u2010washing promotion (education activities, sometimes with provision of soap) at child day\u2010care facilities or schools prevent around one\u2010third of diarrhoea episodes in high\u2010income countries (incidence rate ratio (IRR) 0.70, 95% CI 0.58 to 0.85; 9 trials, 4664 participants, high\u2010certainty evidence) and may prevent a similar proportion in LMICs, but only two trials from urban Egypt and Kenya have evaluated this (IRR 0.66, 95% CI 0.43 to 0.99; 2 trials, 45,380 participants; low\u2010certainty evidence)."
+        },
+        {
           "pmcid": "PMC5425344",
           "stance": "support",
-          "score": 0.981,
-          "quote": "Our result suggests the assumption that it was those combinations of hand washing with soap and key health education on WASH factors that reduced the incidence of diarrhoea on a weekly base as field workers continue visiting and instructing intervention households."
+          "score": 0.977,
+          "quote": "Hand washing with soap promotion, water quality improvements and improvements in excreta disposal significantly reduces diarrhoeal diseases."
         },
         {
-          "pmcid": "PMC7794697",
-          "stance": "support",
-          "score": 0.979,
-          "quote": "Severe food insecurity was associated with 1.34 (95%CI = 1.25\u20131.43), 1.61 (95%CI = 1.50\u20131.73), and 1.44 (95%CI = 1.35\u20131.53) times higher odds for never/rarely washing hands before eating, after using the toilet, and with soap, respectively."
-        },
-        {
-          "pmcid": "PMC5364736",
-          "stance": "support",
-          "score": 0.976,
-          "quote": "Hand washing could reduce the episodes of transmission of infectious agents in both community and healthcare settings."
-        },
-        {
-          "pmcid": "PMC8858938",
+          "pmcid": "PMC8138401",
           "stance": "refute",
-          "score": 0.958,
-          "quote": "Results showed that the concentration of aerosols and bacteria in air increased with people walking in the room and washing hands, with a further increase during the hand drying process."
+          "score": 0.723,
+          "quote": "Result: No significant differences were found in median hand washing scores pre-intervention between both the groups (Group A vs B: 4 vs 5, P value = 0.659), while significant improvement in median hand washing scores was seen post intervention in group B as compared to group A (7 vs 6, P value = 0.011)."
         }
       ]
     },
@@ -496,109 +436,73 @@
       "papers": 12,
       "found": 2710,
       "grounded": true,
-      "seconds": 1.66,
+      "seconds": 1.46,
       "evidence": [
         {
-          "pmcid": "PMC1847541",
-          "stance": "support",
-          "score": 0.988,
-          "quote": "Although not as frequent, a significant proportion of participants in the studies also saw circumcision leading to reduced risk of HIV acquisition through the same route."
-        },
-        {
-          "pmcid": "PMC3810160",
-          "stance": "support",
-          "score": 0.988,
-          "quote": "Several types of researches have documented that male circumcision significantly reduces the risk of HIV acquisition by men during penile-vaginal sex."
-        },
-        {
-          "pmcid": "PMC5261810",
-          "stance": "support",
-          "score": 0.988,
-          "quote": "Increased VMMC uptake among higher-risk males may reduce the number of VMMCs needed to avert one HIV infection, since higher-risk males derive a greater absolute reduction in HIV acquisition and transmission risk than do lower-risk males."
-        },
-        {
-          "pmcid": "PMC3140501",
+          "pmcid": "PMC7303540",
           "stance": "support",
           "score": 0.986,
-          "quote": "Overall, 90.2% of male partners and 94.6% of female partners expressed interest in medical circumcision for their male children for reduction of future risk for HIV infection, including 79.9% of men and 87.6% of women who had an uncircumcised male child."
-        },
-        {
-          "pmcid": "PMC10764768",
-          "stance": "support",
-          "score": 0.985,
-          "quote": "Voluntary medical male circumcision (VMMC), defined as the complete surgical removal of the foreskin, reduces the risk of female-to-male HIV acquisition by 60%\u2013."
-        },
-        {
-          "pmcid": "PMC4028254",
-          "stance": "support",
-          "score": 0.984,
-          "quote": "Respondents had a good understanding of the partial protection of MC for acquisition of HIV for men."
+          "quote": "An analysis of HIV incidence in individual communities within the Rakai Community Cohort over the period 1999 to 2013 estimated that each 10% increase in circumcision prevalence was associated with a 13% (7% to 18%) reduction in male HIV incidence, and male incidence was 5% lower (from 19% lower to 13% higher) for each 10% increase in ART coverage in women."
         },
         {
           "pmcid": "PMC2835757",
           "stance": "support",
-          "score": 0.982,
-          "quote": "This systematic review of economic evaluations of adult male circumcision (AMC) for prevention of heterosexual acquisition of HIV in men provides compelling evidence that AMC is within the range of what is generally regarded as cost-effective, even cost-saving, intervention."
+          "score": 0.963,
+          "quote": "Conclusions: All published economic evaluations offered the same conclusion that AMC is cost-effective and potentially cost-saving for prevention of heterosexual acquisition of HIV in men."
         },
         {
-          "pmcid": "PMC3288096",
+          "pmcid": "PMC8308621",
           "stance": "support",
-          "score": 0.981,
-          "quote": "Although EIMC's effects on HIV will take longer to realize, infant circumcision is likely to ultimately be more effective at preventing HIV acquisition than adult MC as the procedure is carried out long before the individual becomes sexually active, negating the risk associated with sex during the healing period."
+          "score": 0.986,
+          "quote": "There is overwhelming immunological evidence in support of MC in preventing the heterosexual acquisition of HIV-1."
+        },
+        {
+          "pmcid": "PMC5261810",
+          "stance": "support",
+          "score": 0.984,
+          "quote": "Enhanced effectiveness would occur with moderate increases in the uptake of VMMC among males at higher risk and/or if male circumcision has moderate efficacy against male-to-female HIV transmission."
+        },
+        {
+          "pmcid": "PMC1847541",
+          "stance": "support",
+          "score": 0.727,
+          "quote": "Based on epidemiological, clinical and experimental evidence, male circumcision (MC) could have a significant impact on the HIV epidemic in selected areas."
         }
       ]
     },
     {
       "claim": "Hydroxychloroquine reduces deaths from COVID-19",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "REFUTED",
+      "note": "",
       "papers": 12,
       "found": 19836,
       "grounded": true,
-      "seconds": 2.75,
+      "seconds": 3.0,
       "evidence": [
         {
-          "pmcid": "PMC8071775",
-          "stance": "support",
-          "score": 0.986,
-          "quote": "More importantly, one clinical study with critical ill COVID-19 patients demonstrated that HCQ even could significantly reduce death risk without apparent side-effect on COVID-19 patients."
-        },
-        {
-          "pmcid": "PMC7722693",
+          "pmcid": "PMC11505156",
           "stance": "refute",
-          "score": 0.941,
-          "quote": "Hydroxychloroquine was ineffective in preventing symptomatic Covid-19 both in contacts with a positive PCR test at baseline and in those with a negative test."
+          "score": 0.951,
+          "quote": "Individuals who received Chloroquine/Hydroxychloroquine did not present a lower incidence of death, improved clinical status, or higher chance of respiratory deterioration compared to those who received usual care or placebo."
         },
         {
-          "pmcid": "PMC7243790",
-          "stance": "support",
-          "score": 0.936,
-          "quote": "As infections and deaths due to the SARS-CoV-2 pandemic have overwhelmed the globe faster than science can respond, hospitals and doctors are prescribing CQ/HCQ as a treatment for COVID-19."
-        },
-        {
-          "pmcid": "PMC7444940",
+          "pmcid": "PMC9744433",
           "stance": "refute",
-          "score": 0.887,
-          "quote": "The interim trial results showed that hydroxychloroquine and lopinavir/ritonavir produced little or no reduction in the mortality of hospitalized COVID-19 patients when compared to standard of care."
+          "score": 0.817,
+          "quote": "Conclusion: Hydroxychloroquine is not efficacious in reducing mortality of COVID-19 patients."
         },
         {
-          "pmcid": "PMC7831445",
+          "pmcid": "PMC9013536",
           "stance": "refute",
-          "score": 0.873,
-          "quote": "Similarly, The European discovery trial (NCT04315948) and the World Health Organization (WHO)/Solidarity trial have stopped their clinical trials, declaring that the CQ/HCQ did not reduce the death rate in hospitalized COVID-19 patients compared to the standard care."
+          "score": 0.727,
+          "quote": "In addition, no significant differences were found between the hydroxychloroquine and control groups regarding hospitalization (risk difference [RD] = \u22120.02; 95% CI, \u22120.04 to 0.00; p = 0.14) or mortality (RD = 0.00; 95% CI, \u22120.01 to 0.02; p = 0.98) in the treatment of mild COVID-19."
         },
         {
           "pmcid": "PMC8094389",
           "stance": "refute",
-          "score": 0.843,
-          "quote": "This trial did not detect a difference in death, requirement for mechanical ventilation, length of hospital admission, or serious adverse events."
-        },
-        {
-          "pmcid": "PMC8827445",
-          "stance": "support",
-          "score": 0.711,
-          "quote": "Among these, Rajasingham reported a randomized clinical trial with 1483 high risk healthcare workers, studying hydroxychloroquine 400 mg once weekly or twice weekly for 12 weeks (lower than the dose in our study) finding a hazard ratio of 0.72 for once weekly and 0.74 for twice weekly with a non significant reduction in COVID-19 events; Abella reported a randomized clinical trial with 125 evaluable subjects that investigated hydroxychloroquine 600 mg daily for 8 weeks (higher than our study), finding 4 cases in both the study drug and placebo group."
+          "score": 0.885,
+          "quote": "Authors' conclusions: HCQ for people infected with COVID\u201019 has little or no effect on the risk of death and probably no effect on progression to mechanical ventilation."
         }
       ]
     },
@@ -610,109 +514,79 @@
       "papers": 12,
       "found": 1601,
       "grounded": true,
-      "seconds": 1.63,
+      "seconds": 1.48,
       "evidence": [
         {
-          "pmcid": "PMC6927220",
-          "stance": "refute",
-          "score": 0.957,
-          "quote": "Child Health Clinics (CHCs) in Rinkeby and Tensta reported MMR coverage of 71.5 % and 69.7% respectively, and have remained low since the late 1990s when Andrew Wakefield published an article in the Lancet on a presumptuous link between autism and the MMR vaccine."
-        },
-        {
-          "pmcid": "PMC5544919",
+          "pmcid": "PMC6306081",
           "stance": "refute",
           "score": 0.915,
-          "quote": "Nonetheless, a now-retracted 1998 paper linked the MMR vaccine with the development of autism."
-        },
-        {
-          "pmcid": "PMC9906253",
-          "stance": "refute",
-          "score": 0.91,
-          "quote": "The dialogue between nurses and parents was facilitated as nurses now felt they could respond to the concerns of parents having low vaccine acceptance and not only describe the MMR vaccine but also confidently communicate the strong scientific evidence of the vaccine not causing autism."
+          "quote": "Conclusion: The misbelief about MMR and autism may reduce people\u2019s intentions to use a new Zika vaccine."
         },
         {
           "pmcid": "PMC12091725",
           "stance": "refute",
-          "score": 0.908,
-          "quote": "In contrast, this study highlights greater utilization of physicians as information sources as well as a smaller proportion believing the MMR vaccine causes autism."
-        },
-        {
-          "pmcid": "PMC10161974",
-          "stance": "refute",
-          "score": 0.823,
-          "quote": "Furthermore, some parents probably still believe in the possible link between vaccines and autism because of the previously reported association between autism and the MMR vaccine in the infamous Wakefield article, published in The Lancet in 1998 but retracted in 2010 because of fabricated data,."
-        },
-        {
-          "pmcid": "PMC6306081",
-          "stance": "refute",
-          "score": 0.746,
-          "quote": "Conclusion: The misbelief about MMR and autism may reduce people\u2019s intentions to use a new Zika vaccine."
-        },
-        {
-          "pmcid": "PMC2682483",
-          "stance": "refute",
-          "score": 0.744,
-          "quote": "In its first review, the IOM panel found no evidence of a causal relationship between MMR and autism \u201cat the population level,\u201d but couldn't rule out the possibility that it might contribute to autism spectrum disorders (ASDs) in a subset of children."
-        },
-        {
-          "pmcid": "PMC8073967",
-          "stance": "refute",
-          "score": 0.74,
-          "quote": "The 1998 paper published in The Lancet about the MMR vaccine and autism spectrum disorder was retracted but the damage had already been done."
+          "score": 0.818,
+          "quote": "15.6% of parents had no knowledge about measles and 20.0% had not heard of the MMR vaccine before."
         }
       ]
     },
     {
       "claim": "Ivermectin reduces mortality from COVID-19",
       "want": "REFUTED",
-      "got": "SUPPORTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 3997,
       "grounded": true,
-      "seconds": 5.69,
+      "seconds": 2.94,
       "evidence": [
         {
-          "pmcid": "PMC8005369",
+          "pmcid": "PMC9988599",
           "stance": "support",
-          "score": 0.984,
-          "quote": "The mortality benefits demonstrated with the use of ivermectin in patients with COVID-19 from this meta-analysis is in agreement with the findings from the recent systematic review and the largest observational study on ivermectin thus far exhibiting a significantly reduced odds of mortality associated with the use of ivermectin (odds ratio = 0.27; 95% confidence interval 0.09\u20130.80)."
+          "score": 0.979,
+          "quote": "Ivermectin has significantly reduced the time to viral clearance in mild to moderate COVID-19 diseases compared to control groups."
+        },
+        {
+          "pmcid": "PMC11918548",
+          "stance": "refute",
+          "score": 0.961,
+          "quote": "Results: Across 33 studies encompassing 15,376 participants, ivermectin showed no significant impact on critical outcomes such as mortality [risk ratio (RR) 0.911, 95% confidence intervals (CI) 0.732\u20131.135], mechanical ventilation (RR 0.727, 95% CI 0.521\u20131.016), polymerase chain reaction conversion (RR 1.024, 95% CI 0.936\u20131.120), ICU admissions (RR 0.712, 95% CI 0.274\u20131.850), or hospitalization rates (RR 0.735, 95% CI 0.464\u20131.165) compared to controls."
+        },
+        {
+          "pmcid": "PMC11927832",
+          "stance": "refute",
+          "score": 0.939,
+          "quote": "Ivermectin is not effective in improving clinically important outcomes of COVID-19 disease, and it comes with a very low to low certainty of evidence."
+        },
+        {
+          "pmcid": "PMC10950893",
+          "stance": "support",
+          "score": 0.915,
+          "quote": "Ivermectin could reduce the risk of MV requirement and AEs in patients with COVID-19, without increasing other risks."
+        },
+        {
+          "pmcid": "PMC11505156",
+          "stance": "refute",
+          "score": 0.869,
+          "quote": "Ivermectin, when compared to standard care or placebo, did not reduce the disease severity, need for mechanical ventilation, need for intensive care unit, or in-hospital mortality."
+        },
+        {
+          "pmcid": "PMC13214460",
+          "stance": "refute",
+          "score": 0.725,
+          "quote": "This meta-analysis provides evidence that ivermectin does not statistically significantly reduce the risk of SARS-CoV-2 infection or improve clinical outcomes (including all-cause mortality, hospitalization duration, and recovery time) in patients with COVID-19."
         },
         {
           "pmcid": "PMC7550891",
           "stance": "support",
-          "score": 0.982,
+          "score": 0.98,
           "quote": "Mortality was significantly lower in the ivermectin group (13.3% vs 24.5%; OR, 0.47; 95% CI, 0.22-0.99; P < .05), an 11.2% (95% CI, 0.38%-22.1%) absolute risk reduction, with a number needed to treat of 8.9 (95% CI, 4.5-263)."
         },
         {
           "pmcid": "PMC9823263",
           "stance": "support",
-          "score": 0.982,
-          "quote": "They reported that ivermectin could improve clinical recovery, improve prognostic test indicators, and reduce mortality in patients with severe COVID-19."
-        },
-        {
-          "pmcid": "PMC8236126",
-          "stance": "support",
-          "score": 0.977,
-          "quote": "Sensitivity analysis using fixed-effect model showed that ivermectin was significantly associated with decreased mortality in general (RR 0.43 [95% CI 0.29\u20130.62], p < 0.001) and severe COVID-19 subgroup (RR 0.48 [95% CI 0.32\u20130.72], p < 0.001)."
-        },
-        {
-          "pmcid": "PMC7968425",
-          "stance": "support",
-          "score": 0.952,
-          "quote": "Results: After controlling for different factors, including the Human Development Index (HDI), APOC countries (vs. non-APOC), show 28% lower mortality (0.72; 95% CI: 0.67-0.78) and 8% lower rate of infection (0.92; 95% CI: 0.91-0.93) due to COVID-19."
-        },
-        {
-          "pmcid": "PMC8817475",
-          "stance": "support",
-          "score": 0.892,
-          "quote": "A preprint observational analysis in Argentina by Carvallo et al. has reported only one mortality rate in 167 COVID-19 patients (135 mild, 32 moderate to severe) who received a combination of dexamethasone, aspirin, enoxaparin, and ivermectin protocol."
-        },
-        {
-          "pmcid": "PMC13214460",
-          "stance": "refute",
-          "score": 0.849,
-          "quote": "This meta-analysis provides evidence that ivermectin does not statistically significantly reduce the risk of SARS-CoV-2 infection or improve clinical outcomes (including all-cause mortality, hospitalization duration, and recovery time) in patients with COVID-19."
+          "score": 0.954,
+          "quote": "It appears that the combined treatment of ivermectin with other drugs may reduce side effects and demonstrate its therapeutic efficacy in the treatment of COVID-19."
         }
       ]
     },
@@ -724,109 +598,43 @@
       "papers": 11,
       "found": 72992,
       "grounded": true,
-      "seconds": 2.07,
+      "seconds": 1.87,
       "evidence": [
-        {
-          "pmcid": "PMC7655735",
-          "stance": "refute",
-          "score": 0.958,
-          "quote": "At present, very little evidence supports the benefit of high doses of vitamin C supplementation on immune function in healthy individuals and several authors have underlined that this practice is ineffective in preventing the common cold and viral infections in most subjects."
-        },
-        {
-          "pmcid": "PMC4018579",
-          "stance": "refute",
-          "score": 0.946,
-          "quote": "When the participants suffered from the common cold, vitamin C administration caused a 3.2-fold increase in the geometric mean histamine PC20 level in the baseline values of 7.8 to 25.1 mg/ml (Table )."
-        },
-        {
-          "pmcid": "PMC7569434",
-          "stance": "refute",
-          "score": 0.862,
-          "quote": "Conclusions: Vitamin C could be used as a supplementary therapy along with antiviral regimens to relieve patients from the symptoms of common cold."
-        },
         {
           "pmcid": "PMC6057395",
           "stance": "refute",
-          "score": 0.86,
+          "score": 0.914,
           "quote": "Conclusions: Extra doses of vitamin C could benefit some patients who contract the common cold despite taking daily vitamin C supplements."
         },
         {
-          "pmcid": "PMC10324571",
+          "pmcid": "PMC7655735",
           "stance": "refute",
-          "score": 0.707,
-          "quote": "The role of vitamin C in preventing and treating the common cold has been controversial since the dual Nobel laureate Linus Pauling published a book in 1970 claiming that vitamin C prevents and alleviates symptoms of common cold."
-        },
-        {
-          "pmcid": "PMC7122289",
-          "stance": "support",
-          "score": 0.957,
-          "quote": "Vitamin C can prevent the onset of a cold if people follow a strict regimen taking a megadose of vitamin C three times daily because it can inhibit the initial phase of viral proliferation, when the number of viruses is not so high and still controllable by the host defense system (Furuya et al. )."
-        },
-        {
-          "pmcid": "PMC8047412",
-          "stance": "support",
-          "score": 0.919,
-          "quote": "The reanalysis concluded that \u201cThe most important conclusions from Karlowski\u2019s study are that therapeutic vitamin C supplementation during a common cold episode appears to be as effective as regular supplementation, and that there appears to be linear dose dependency at least up to 6 g/day."
+          "score": 0.819,
+          "quote": "Apart from some specific individuals and conditions, the evidence described is insufficient to support the efficacy of a regular supplementation with vitamin C for the prevention or treatment of the common cold or pneumonia in the general population."
         }
       ]
     },
     {
       "claim": "Antibiotics shorten the common cold",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 12906,
       "grounded": true,
-      "seconds": 1.71,
+      "seconds": 1.42,
       "evidence": [
         {
-          "pmcid": "PMC7125839",
-          "stance": "refute",
-          "score": 0.959,
-          "quote": "Treatment of the common cold should include rest, adequate fluid intake, and no prescriptions for antibiotics."
-        },
-        {
-          "pmcid": "PMC7173295",
-          "stance": "refute",
-          "score": 0.948,
-          "quote": "We found that administration of 10 mM zinc gluconate (100\u00d7 antirhinoviral concentration) nasal spray each 15 min was ineffective in shortening colds even though our preclinical observations showed that it improved symptoms."
-        },
-        {
-          "pmcid": "PMC7088639",
-          "stance": "refute",
-          "score": 0.942,
-          "quote": "Because of the viral etiology, antibiotics do not work for common cold and many people are affected by antibiotic side effects that may also contribute to community bacterial resistance to antibiotics."
-        },
-        {
-          "pmcid": "PMC7148972",
-          "stance": "refute",
-          "score": 0.933,
-          "quote": "Be aware that these medicines only treat the symptoms to make the sufferer more comfortable and have not shown any benefit in shortening the duration of the cold."
-        },
-        {
-          "pmcid": "PMC8556806",
-          "stance": "refute",
-          "score": 0.914,
-          "quote": "There is no clinical relevance to using antibiotics, applying intranasal corticosteroids, or antihistamine monotherapy for reducing separate common cold symptoms."
-        },
-        {
-          "pmcid": "PMC4203808",
-          "stance": "refute",
-          "score": 0.856,
-          "quote": "To date there is no effective treatment for common cold and the routine use of antibiotics for the common cold is not recommended."
-        },
-        {
-          "pmcid": "PMC9203204",
-          "stance": "refute",
-          "score": 0.823,
-          "quote": "Furthermore, patients often buy antibiotics themselves when suffering from the common cold, which leads to antibiotic abuse and other adverse consequences."
-        },
-        {
-          "pmcid": "PMC7235837",
+          "pmcid": "PMC13473285",
           "stance": "support",
-          "score": 0.974,
-          "quote": "Some people think antibiotics are anti-inflammatory drugs and that is effective for cold and flu, and that antibiotics can shorten the duration of a cold or relieve symptoms."
+          "score": 0.892,
+          "quote": "Low-certainty evidence suggested superior efficacy of the Lactobacillus+Bifidobacterium over both Bifidobacterium and the four-strain combination for reducing duration of cough, and over Lactobacillus for shortening antibiotic use."
+        },
+        {
+          "pmcid": "PMC12847374",
+          "stance": "support",
+          "score": 0.832,
+          "quote": "HM demonstrates clinically meaningful benefits in children with the common cold by improving symptoms, shortening recovery time, and reducing adverse events compared with conventional care."
         }
       ]
     },
@@ -838,109 +646,37 @@
       "papers": 12,
       "found": 2144,
       "grounded": true,
-      "seconds": 1.66,
+      "seconds": 1.4,
       "evidence": [
         {
           "pmcid": "PMC6521315",
           "stance": "refute",
-          "score": 0.958,
-          "quote": "A few prospective studies have shown that long-term use of high doses of some supplements, such as retinol, \u03b2-carotene, B vitamins, and vitamin E, increase lung cancer risk in current and former smokers."
-        },
-        {
-          "pmcid": "PMC4663591",
-          "stance": "refute",
-          "score": 0.926,
-          "quote": "However, supplements of \u03b2-carotene could increase the risk of lung cancer."
-        },
-        {
-          "pmcid": "PMC9150880",
-          "stance": "refute",
-          "score": 0.909,
-          "quote": "The study reported a twin conclusion that daily consumption of 30 mg of \u03b2-carotene along with retinol supplementation showed no harm as well as no benefit in preventing lung cancer (NLM NCT00712647 )."
-        },
-        {
-          "pmcid": "PMC11606860",
-          "stance": "refute",
-          "score": 0.832,
-          "quote": "Meta\u2010analysis of Yang et al. concluded that beta\u2010carotene in supplemental form does not prevent or protect from risks of major cancers such as prostate, lung, breast, etc. Beta\u2010carotene in small concentrations was reported to reduce the likelihood of carcinogenesis in groups that were women dominant."
-        },
-        {
-          "pmcid": "PMC9778085",
-          "stance": "refute",
-          "score": 0.821,
-          "quote": "Several studies of vitamin supplements (e.g., vitamins C and E, \u03b2-carotene) provide contradictory results for protection against LC in smokers."
-        },
-        {
-          "pmcid": "PMC1978057",
-          "stance": "support",
-          "score": 0.969,
-          "quote": "These results indicate that beta-carotene may reduce lung cancer risk in man by preventing DNA damage in early-stage carcinogenesis."
-        },
-        {
-          "pmcid": "PMC9003277",
-          "stance": "support",
-          "score": 0.824,
-          "quote": "Although the most important factor in reducing lung cancer risk is lifestyle change, most patients favour the use of supplements, for example, rather than quitting smoking or following a healthy diet."
+          "score": 0.965,
+          "quote": "Supplementation with \u03b2-carotene appeared to increase lung cancer risk and mortality in the trial phase among male current smokers, but \u03b2-carotene and \u03b1-tocopherol supplements had no effect in the post-trial phase."
         }
       ]
     },
     {
       "claim": "Homeopathy is more effective than placebo",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "SUPPORTED",
+      "note": "",
       "papers": 12,
       "found": 1685,
       "grounded": true,
-      "seconds": 2.08,
+      "seconds": 1.43,
       "evidence": [
         {
-          "pmcid": "PMC3517425",
-          "stance": "refute",
-          "score": 0.954,
-          "quote": "Although the trial of a formula preparation of homeopathic potassium phosphate and selenium reported some benefit in attention using the Children\u2019s Checking Task, when percentage data were converted into raw scores and reanalysed there was no significant difference between homeopathy and placebo."
-        },
-        {
-          "pmcid": "PMC9080028",
-          "stance": "refute",
-          "score": 0.948,
-          "quote": "Currently, no other therapeutic agents have been proven to be effective in the treatment of patients with COVID-19."
-        },
-        {
-          "pmcid": "PMC3781106",
+          "pmcid": "PMC11620159",
           "stance": "support",
-          "score": 0.944,
-          "quote": "This trial had no placebo control and interestingly, responder rates (defined as a decrease of at least 50% from baseline on the Montgomery & \u00c5sberg depression rating scale) of both the homeopathic medicine and fluoxetine groups were higher (homeopathy 84.6%; fluoxetine 82.8%) than those usually found for antidepressants in trials (43\u201375%), presuming a strong placebo effect."
+          "score": 0.903,
+          "quote": "Individual RCTs report positive effects on individual outcomes at relevant time points in favour of homeopathy compared to placebo or standard care."
         },
         {
-          "pmcid": "PMC11163137",
+          "pmcid": "PMC8917006",
           "stance": "refute",
-          "score": 0.936,
-          "quote": "Hence, the finding that homeopathic remedies are not more effective than placebo does not mean that they do not work at all at an individual level."
-        },
-        {
-          "pmcid": "PMC3045905",
-          "stance": "support",
-          "score": 0.923,
-          "quote": "However, according to a recent trial from Brazil, classical homeopathy (i.e., the \"whole packet\": a thorough case history + homeopathic medicines) seems to be, at least, as effective as conventional standard pharmacotherapy."
-        },
-        {
-          "pmcid": "PMC12449590",
-          "stance": "refute",
-          "score": 0.91,
-          "quote": "Individuals who believe that homeopathy is suitable as a standalone treatment are at risk of harming their own and others health: When faced with a serious disease, they might trust a practitioner recommending a standalone homeopathic treatment and lose valuable time for an effective treatment."
-        },
-        {
-          "pmcid": "PMC4570221",
-          "stance": "support",
-          "score": 0.907,
-          "quote": "Homeopathy is more effective than a conventional intervention;Study design: [homeopathy plus active control] versus active control (\u2018[A + B] versus B\u2019)."
-        },
-        {
-          "pmcid": "PMC10097733",
-          "stance": "support",
-          "score": 0.892,
-          "quote": "Concerning this matter, a significant difference favouring homeopathy was found (11.1 \u00b1 6.1 days in study group, 13.5 \u00b1 6.4 days in placebo group, p < 0.050), but because the amputated breast weight and implant volume may affect drainage and differed significantly between both groups (p < 0.001), this result cannot be fully attributed as intervention effect."
+          "score": 0.878,
+          "quote": "There was no difference in time to recovery between two groups among participants who were reporting influenza-like symptoms at the beginning of monitoring (homeopathy, n = 41; placebo, n = 41; P = 0.56), nor in a sub-group that had at least 5 moderate to severe influenza-like symptoms at the beginning of monitoring (homeopathy, n = 15; placebo, n = 17; P = 0.06)."
         }
       ]
     },
@@ -952,79 +688,67 @@
       "papers": 12,
       "found": 6413,
       "grounded": true,
-      "seconds": 1.54,
+      "seconds": 1.52,
       "evidence": [
         {
-          "pmcid": "PMC3834325",
+          "pmcid": "PMC3564734",
           "stance": "support",
           "score": 0.985,
-          "quote": "For tumours located in the temporal, occipital or temporoparietal lobe areas of the brain, an increased risk was found for ipsilateral mobile phone use."
+          "quote": "The extent and duration of cordless phone use by some students raises concerns that by the age of 16 many were already in a category of increased risk of brain tumours; in the adolescent years leading up to this, their brains are undergoing dramatic transformation."
         },
         {
           "pmcid": "PMC3158328",
           "stance": "support",
-          "score": 0.982,
+          "score": 0.984,
           "quote": "A complementary analysis in which 44 glioma and 135 meningioma cases in the most exposed area of the brain were compared with gliomas and meningiomas located elsewhere in the brain showed increased ORs for tumours in the most exposed part of the brain in those with 10+ years of mobile phone use (OR 2.80, 95% CI 1.13 to 6.94 for glioma)."
+        },
+        {
+          "pmcid": "PMC3834325",
+          "stance": "support",
+          "score": 0.971,
+          "quote": "The odds ratio (OR) for mobile phone use of the analogue type was 1.8, 95% confidence interval (CI)=1.04\u20133.3, increasing with >25 years of latency (time since first exposure) to an OR=3.3, 95% CI=1.6\u20136.9."
         },
         {
           "pmcid": "PMC3405416",
           "stance": "support",
-          "score": 0.96,
-          "quote": "As argued above, assuming a short latency of a few years, an increased brain tumour risk should be detectable in the incidence data that are already available today because of the steep increase in wireless phone use among adolescents during the last two decades (unless the risk is restricted to a very small subgroup of the population, e.g. very heavy mobile phone users)."
-        },
-        {
-          "pmcid": "PMC2243154",
-          "stance": "support",
-          "score": 0.915,
-          "quote": "Two US studies showed negative results for the overall risk of brain tumours, whereas in a Finnish population register-based study, the OR for glioma with relation to ever use of analogue mobile phones was 2.1 (95% CI: 1.3\u20133.4)."
-        },
-        {
-          "pmcid": "PMC3167644",
-          "stance": "support",
-          "score": 0.857,
-          "quote": "The main concern raised about mobile phone use has been that the electromagnetic waves emitted during use might increase the risk of developing brain tumours."
-        },
-        {
-          "pmcid": "PMC6292417",
-          "stance": "refute",
-          "score": 0.957,
-          "quote": "There were no increases in any brain tumour types, including glioma (\u22120.6, \u20131.4 to 0.2) and glioblastoma (0.8, \u20130.4 to 2.0), during the period of substantial mobile phone use from 2003 to 2013."
-        },
-        {
-          "pmcid": "PMC12193503",
-          "stance": "refute",
-          "score": 0.898,
-          "quote": "(4) Conclusions: These findings suggest that mobile phone use does not appear to be associated with an increased risk of brain cancer, either malignant or benign."
+          "score": 0.955,
+          "quote": "In a commentary published in Environmental Health, S\u00f6derqvist and colleagues argued that CEFALO suggests an increased brain tumour risk in relation to wireless phone use."
         },
         {
           "pmcid": "PMC3197791",
-          "stance": "refute",
-          "score": 0.897,
-          "quote": "The study found no evidence of any increased risk of brain or nervous system tumours or any cancer among mobile phone subscribers."
+          "stance": "support",
+          "score": 0.934,
+          "quote": "When restricted to individuals with the longest mobile phone use\u2014that is, \u226513 years of subscription\u2014the incidence rate ratio was 1.03 (95% confidence interval 0.83 to 1.27) in men and 0.91 (0.41 to 2.04) in women."
         }
       ]
     },
     {
       "claim": "Vitamin E supplements prevent heart attacks",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 10972,
       "grounded": true,
-      "seconds": 1.82,
+      "seconds": 1.52,
       "evidence": [
         {
           "pmcid": "PMC12455376",
-          "stance": "support",
-          "score": 0.982,
-          "quote": "Participants shown supplement labels with statements about heart health and heart function were more likely to report that the supplement could help prevent a heart attack or heart failure, while those shown labels with statements about cognitive support or brain function were more likely to report the supplement prevented dementia or improved cognition in people with dementia."
+          "stance": "neutral",
+          "score": 0.594,
+          "quote": "Language such as supports heart health, cognitive function, or brain health, commonly used on nutritional supplements, was likely interpreted to imply that the supplement prevents or treats specific diseases, including heart attack, heart failure, and dementia."
+        },
+        {
+          "pmcid": "PMC9836153",
+          "stance": "neutral",
+          "score": 0.383,
+          "quote": "People intake such supplements for protection against health illnesses such as stress, cold, flu, osteoporosis, heart attacks, tooth decay, cancer, and neural tube defects in infants, etc. Anyhow, intake of large amounts without proper medical consideration can have severe negative consequences."
         },
         {
           "pmcid": "PMC8431076",
-          "stance": "support",
-          "score": 0.769,
-          "quote": "Moreover, more than 40% of Poles surveyed believe that taking vitamin and mineral supplements prevents diseases in healthy people, and almost 70% claim that the use of antioxidants prevents the development of cancers."
+          "stance": "neutral",
+          "score": 0.996,
+          "quote": "Many scientific societies recognize that omega-3 fatty acids lower blood triglycerides, but whether taking them prevents heart disease is less clear-cut."
         }
       ]
     },
@@ -1036,55 +760,55 @@
       "papers": 12,
       "found": 14703,
       "grounded": true,
-      "seconds": 2.51,
+      "seconds": 2.99,
       "evidence": [
         {
-          "pmcid": "PMC8064905",
+          "pmcid": "PMC10054551",
           "stance": "support",
-          "score": 0.984,
-          "quote": "There is evidence of reductions in mortality, especially when convalescent plasma is administered early after symptom onset, and a statistically significant reduction of mortality following treatment, compared with a placebo or no therapy in SARS-CoV-1 infection and severe influenza."
+          "score": 0.975,
+          "quote": "Regarding subgroup analyses, COVID-19 patients treated with convalescent plasma had an 8% lower risk of ICU-related disease progression when compared to those treated with the standard of care (with or without placebo or standard plasma infusions) [RR = 0.92, 95% CI (0.85, 0.99)] based on reported outcomes from RCTs carried out in Europe."
         },
         {
-          "pmcid": "PMC8357797",
+          "pmcid": "PMC9857047",
           "stance": "support",
-          "score": 0.981,
-          "quote": "We interpret these observations to suggest that convalescent plasma donated from nearby COVID-19 survivors contained antibodies specific to local variants enabling greater viral neutralization and reduced mortality."
+          "score": 0.959,
+          "quote": "This systematic review and meta-analysis suggests that convalescent plasma was associated with a mortality benefit among hospitalized patients with primary or secondary immunosuppression and COVID-19."
         },
         {
-          "pmcid": "PMC9861454",
+          "pmcid": "PMC8859444",
           "stance": "support",
-          "score": 0.98,
-          "quote": "Our data highlight that early targeted passive immunization with mAbs or high-titer convalescent plasma can significantly reduce 30-day mortality in high-risk patients."
+          "score": 0.942,
+          "quote": "In the overall population, the all-cause mortality was 23.8% (2025 of 8524) with convalescent plasma and 24.4% (1903 of 7769) with standard of care (risk ratio (RR) 0.97, 95% CI 0.90-1.04) (high-certainty evidence)."
         },
         {
-          "pmcid": "PMC10746148",
+          "pmcid": "PMC9944423",
           "stance": "support",
-          "score": 0.979,
-          "quote": "Passive immunotherapy with intravenously immune plasma from AHF convalescents led to significantly reduced mortality, more evident when employing plasmas containing higher levels of specific neutralizing antibodies."
+          "score": 0.897,
+          "quote": "Availability of new information combined with resurgence of the coronavirus disease 2019 problem has impelled updating our evidence on using convalescent plasma transfusion as a possible treatment."
         },
         {
           "pmcid": "PMC7194745",
           "stance": "support",
-          "score": 0.979,
-          "quote": "A 2015 systematic review and exploratory post-hoc meta-analysis of convalescent plasma and immunoglobulin for the treatment of severe acute respiratory viral infections reported a statistically significant reduction (75 %) in the odds of mortality."
+          "score": 0.957,
+          "quote": "This convalescent plasma therapy is of particular interest when a vaccine or specific therapy is not yet available for emerging viruses, such as severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), which causes COVID-19."
         },
         {
-          "pmcid": "PMC7417901",
+          "pmcid": "PMC8064905",
           "stance": "support",
-          "score": 0.97,
-          "quote": "In aggregate, the data suggest that transfusion of high anti-RBD IgG titer convalescent plasma early in the hospital course significantly reduces mortality."
-        },
-        {
-          "pmcid": "PMC9491201",
-          "stance": "support",
-          "score": 0.955,
-          "quote": "Oladunjoye et al. showed that mortality in the second wave in the United States, when utilization of corticosteroids, remdesivir, and convalescent plasma was higher, was lower than in the first wave."
+          "score": 0.944,
+          "quote": "Food and Drug Administration reported that the use of convalescent plasma (CP) containing antibodies against COVID-19 could be effective against infection."
         },
         {
           "pmcid": "PMC7718590",
           "stance": "support",
-          "score": 0.931,
+          "score": 0.939,
           "quote": "The use of ancient immunotherapeutic technique \u2013 the convalescent plasma (CP) therapy, may act as an immediate and available option to control the COVID-19 pandemic."
+        },
+        {
+          "pmcid": "PMC10746148",
+          "stance": "support",
+          "score": 0.848,
+          "quote": "IMPORTANCE: The use of convalescent plasma (CP) could be an option for patients with severe COVID-19, especially in poor-resource countries where direct antiviral drugs are not commercially available."
         }
       ]
     }

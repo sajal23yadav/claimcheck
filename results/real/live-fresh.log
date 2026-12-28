@@ -1,0 +1,86 @@
+{
+  "split": "dev",
+  "date": "2026-12-28",
+  "claims": 20,
+  "answered": 15,
+  "answer_rate": 0.75,
+  "correct_when_answered": 0.6667,
+  "correct_overall": 0.5,
+  "no_papers": 0,
+  "quotes_verified": 1.0,
+  "latency_p50_s": 1.56,
+  "correct_when_answered_supported": 0.8889,
+  "correct_when_answered_refuted": 0.3333
+}
+  ok    SUPPORTED            Influenza vaccination reduces hospitalisation from influenza
+          support 0.97  Annual vaccination against circulating influenza strains reduces hospitalisations and increases survival rates but requires a yearly redesign of vaccines against prevalen
+          support 0.96  Conclusion: This review confirms that pediatric influenza vaccination is a cost-effective intervention, particularly with quadrivalent vaccines.
+          support 0.93  Influenza and COVID-19 vaccine promotion strategies can likely be combined to increase overall vaccination rates.
+  ok    SUPPORTED            Insecticide-treated bed nets reduce child mortality from malaria
+          support 0.97  Bed nets were associated with a 17% reduction in all-cause mortality for children aged 6–59 months, and the intervention estimate remained robust when allowing for the sp
+          support 0.78  Conclusion: This study underscore the need for increasing uptake of malaria interventions and complementing them with longer breastfeeding duration and improved toilet fa
+  ok    SUPPORTED            Bariatric surgery induces remission of type 2 diabetes
+          support 0.98  This surgery not only helps many patients achieve remission from diabetes but also decreases the risk of obesity-related health issues.
+          support 0.98  Based on the review, it appears that bariatric surgery is superior to LMI in inducing remission in T2DM patients, and especially the RYGB modality.
+          support 0.97  Conclusions: Patients with younger age, short diabetes duration, better glucose control, and better β cell function were more likely to achieve T2DM remission after baria
+  ok    SUPPORTED            Helicobacter pylori infection increases the risk of gastric cancer
+          support 0.91  The results revealed that H. pylori infection was positively correlated with the risk of GC [OR (95% CI) = 2.68 (1.85 ~ 3.89); P < 0.0001], and was negatively associated 
+          support 0.81  H. pylori infection resulted in significant alterations in gut and gastric microbiota, with a notable increase in inflammation-associated bacteria, such as Proteobacteria
+          support 0.95  In rodent models of gastric cancer, Hp infection accelerates carcinogenesis, and in a metaplasia model, Hp infection alters the metaplastic lineages present and causes in
+  ok    SUPPORTED            Antiretroviral therapy reduces HIV transmission
+          support 0.84  The risk of sexual transmission of HIV in serodiscordant couples when the partner living with HIV (PLHIV) uses antiretroviral therapy (ART) and maintains a suppressed vir
+          support 0.98  In the HPTN 052 study, transmission between HIV-discordant couples was reduced by 96% when the HIV-infected partner received suppressive antiretroviral therapy (ART).
+  ok    SUPPORTED            SGLT2 inhibitors reduce hospitalisation for heart failure
+          support 0.97  SGLT2 inhibitors were associated with significant reductions in cardiovascular death and heart failure-related hospitalizations.
+          support 0.96  In EMPEROR-Preserved (n = 5,792; median follow-up 26.2 months), empagliflozin reduced heart failure hospitalizations from 11.1% to 8.3% and cardiovascular mortality from 
+          support 0.77  In line with contemporary heart failure guidelines, SGLT2i (such as dapagliflozin and empagliflozin) should be considered a foundational treatment option for patients wit
+  ok    SUPPORTED            Magnesium sulfate prevents seizures in pre-eclampsia
+          support 0.98  Magnesium sulfate is the drug of choice for prevention of seizures as part of comprehensive management of the disease.
+          support 0.92  CONCLUSION: MgSO4 can prevent and treat seizures caused by nikethamide in mice.
+          support 0.75  Conclusion: Maintaining Mg for 6 h postpartum is equally effective in preventing eclampsia as receiving Mg for 24 h postpartum in patients with severe pre-eclampsia who r
+  ok    SUPPORTED            Asbestos exposure causes mesothelioma
+          support 0.93  Oxidative stress and DNA damage can occur in exposure to asbestos.
+          support 0.92  In future studies, further investigations should increase the accuracy and detail of asbestos exposure and provide a consistent measure of exposure to ionizing radiation,
+          support 0.98  ReNaM has collected 31,572 incident MM cases in the period from 1993 to 2018 and asbestos exposure has been assessed for 24,864 (78.2%) cases.
+  none  NOT_ENOUGH_EVIDENCE  Heavy alcohol consumption increases the risk of liver cirrhosis
+          support 0.98  This is the first meta-analysis to report that alcohol consumption increases the risks of cirrhosis and HCC in a dose-dependent manner in patients with HBV infection.
+          refute  0.90  Different studies have shown that females develop liver diseases at lower levels of alcohol consumption than males.
+          support 0.85  Consequently, the overall balance of evidence suggests that there is no safe level of alcohol consumption for patients with steatotic liver disease, reinforcing the recom
+  WRONG REFUTED              Aspirin reduces recurrent cardiovascular events
+          refute  0.81  Aspirin increased the risks of overall and major bleeding but did not elevate blood transfusion requirements or major cardiovascular events.
+          refute  0.95  After adjusting for demographic and clinical variables, aspirin was not identified as a predictor of cardiovascular death (HR 1.17, 95%CI 0.89 to 1.55), major cardiovascu
+          refute  0.73  Sub-analysis of the three components of MACE showed that clopidogrel conferred higher risk of recurrent stroke (OR 1.43, 95% CI = 1.06–1.92, p 0.02) and acute myocardial 
+  WRONG SUPPORTED            Lopinavir-ritonavir reduces mortality in hospitalised COVID-19 patients
+          support 0.97  This retrospective study demonstrated that early treatment with lopinavir-ritonavir was associated with significantly improved survival and mortality rates compared to da
+  none  NOT_ENOUGH_EVIDENCE  Azithromycin reduces mortality in hospitalised COVID-19 patients
+          refute  0.94  As the main finding, although Ivermectin, CQ/HCQ, and Azithromycin might have mechanistic effects against SARS-CoV-2 infection, most phase III clinical trials observed no
+          support 0.97  This study supports the idea that azithromycin should be considered as a treatment for COVID-19, since it was effective in reducing in-hospital mortality.
+          refute  0.89  Conclusions: The combination of azithromycin and hydroxychloroquine did not improve survival or length of hospitalisation in patients with COVID-19.
+  none  NOT_ENOUGH_EVIDENCE  Selenium supplements prevent prostate cancer
+          support 0.90  Conclusion: This meta-analysis suggests that selenium may have a protective effect against prostate cancer.
+          refute  0.86  However, randomized controlled studies have shown that selenium supplementation does not prevent prostate cancer (HR: 0.95; 95% CI 0.80–1.13).
+          refute  0.84  This randomized, double-blind, placebo-controlled, 2 × 2 factorial design clinical trial found that neither selenium nor vitamin E reduced the incidence of prostate cance
+  ok    REFUTED              Thimerosal in vaccines causes autism
+          refute  0.96  As seen in this review, the studies upon which the CDC relies and over which it exerted some level of control report that there is no increased risk of autism from exposu
+  none  NOT_ENOUGH_EVIDENCE  Arthroscopic surgery is better than placebo surgery for knee osteoarthritis
+          neutral 1.00  Background and purpose — Recent evidence has questioned the effect of arthroscopic knee surgery for middle-aged and older patients with degenerative meniscal tears with o
+          neutral 1.00  Background: Studies comparing the effectiveness of arthroscopic knee surgery and conservative treatment on knee osteoarthritis (OA) came up with inconsistent results.
+          neutral 1.00  Key Points: Question: Among patients with knee osteoarthritis (OA), does the addition of arthroscopic surgery (resection of degenerative knee tissues, including meniscal 
+  ok    REFUTED              B vitamin supplements reduce cardiovascular events
+          refute  0.96  Overall, there was no beneficial effect of these supplements in the subgroup meta-analyses by type of prevention, type of vitamins and antioxidants, type of cardiovascula
+          refute  0.95  Calcium and vitamin D supplements increased the risk of cardiovascular events in the WHI CaD participants who were not taking personal calcium supplements at the time of 
+          refute  0.94  Conclusions: Vitamin supplementation does not improve clinical cardiovascular outcomes in general population.
+  WRONG SUPPORTED            Sugar causes hyperactivity in children
+          support 0.95  The higher sugar consumption by children with ADHD is possibly a consequence rather than a determinant of the disorder.
+          support 0.80  In conclusion, children who consumed less sugar from fruit snacks or whose vitamin C intake was less than RI was at increased risks for ADHD (P < 0.05).
+  WRONG SUPPORTED            Aspirin prevents dementia
+          support 0.77  Given the established efficacy for preventing MACE in people with high vascular risk, clinicians are likely to continue considering aspirin for those with dementia and co
+          support 0.98  After matching aspirin users with non-users by propensity scores-matching method, the cumulative incidence of incident dementia was significantly lower in aspirin users o
+          support 0.97  For participants in the highest quintile of the platelet‐count PGS003548, aspirin allocation was associated with a 3.5‐fold reduction in incident dementia versus placebo 
+  none  NOT_ENOUGH_EVIDENCE  Multivitamin supplements reduce mortality
+          refute  0.95  There were no statistically significant associations of pre- or postdiagnosis multivitamin use with all-cause, colorectal cancer-specific, or noncolorectal cancer mortali
+          support 0.79  Unlike some single-vitamin supplements, MVM supplements are generally well tolerated and do not appear to increase the risk of mortality, cerebrovascular disease, or hear
+  WRONG SUPPORTED            Fluoride in drinking water causes cancer
+          support 0.96  In general, these effects occurred at drinking water fluoride concentrations >1.5 mg/L.
+          support 0.92  Conclusions: This study indicates increased risk of fractures with fluoride exposure > 1.5 mg/L in drinking water, with an enhanced susceptibility in postmenopausal femal
+          support 0.72  Men had higher incidence rates of lung cancer due to arsenic, asbestos, and radioactive material exposure, and increased incidence of cardiovascular disease due to magnes

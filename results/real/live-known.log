@@ -8,86 +8,81 @@
   "correct_overall": 0.7,
   "no_papers": 0,
   "quotes_verified": 1.0,
-  "latency_p50_s": 2.06,
+  "latency_p50_s": 1.75,
   "correct_when_answered_supported": 1.0,
   "correct_when_answered_refuted": 0.5
 }
   ok    SUPPORTED            Smoking increases the risk of lung cancer
-          support 0.97  A vast array of data suggests that early age of smoking onset enhances the risk for development of lung cancer in adulthood.
-          support 0.96  Epidemiological studies of active smokers have shown that the duration of smoking has a much greater effect on lung cancer risk than the amount smoked.
-          support 0.93  The authors found that lung cancer mortality was increased by asbestos exposure alone among nonsmokers (rate (risk) ratio [RR] = 3.6; 95% confidence interval [CI] = 1.7–7
+          support 0.97  The pooled analysis of the cohort studies (7 effect sizes) indicated a statistically significant associationbetween marijuana (cannabis) smoking and increased lung cancer
+          support 0.94  RRs ranged from 7.3 to 15.6 for smoking and lung cancer among global meta‐analyses.
+          support 0.97  Epidemiological studies of active smokers have shown that the duration of smoking has a much greater effect on lung cancer risk than the amount smoked.
   ok    SUPPORTED            Statins reduce LDL cholesterol
-          support 0.97  The cholesterol-lowering effect of statin therapy is mainly due to the inhibition of 3-hydroxy-3-methylglutaryl-CoA reductase, a key enzyme in cholesterol synthesis that 
-          support 0.96  When all of the existing randomised evidence was synthesised in network meta-analyses, there were clear differences in the LDL cholesterol lowering effects of individual 
-          support 0.95  From the model, it was demonstrated that a daily intake of 2 g phytosterols/-stanols reduces LDL cholesterol level by about 8% to 9% on top of the reduction resulting fro
+          support 0.96  In general, higher doses resulted in higher reductions in baseline LDL cholesterol levels.
+          support 0.95  Statins effectively lower LDL cholesterol levels in large studies and the observed interindividual response variability may be partially explained by genetic variation.
+          support 0.95  The additional decrease in LDL cholesterol caused by phytosterol/-stanol use at the recommended level of 2 g/d appeared to be similar or even greater than the decrease ac
   ok    SUPPORTED            Metformin lowers blood glucose in type 2 diabetes
-          support 0.98  While it has previously been established that metformin treatment reduces blood glucose concentrations mostly through reductions in GNG in individuals with poorly control
-          support 0.98  Metformin afforded more protection against macrovascular diabetes complications, increased systolic carotid artery diameter and total and systolic blood flow, and decreas
-          support 0.97  The UK Prospective Diabetes Study (UKPDS) demonstrated that metformin is as effective as sulfonylurea to control the blood glucose levels of obese patients with type 2 di
+          support 0.98  Conclusion: Metformin treatment in male individuals of European ancestry with moderately controlled T2D decreases blood glucose concentrations by increasing rates of whol
+          support 0.96  The course of HbA1c was similar between the non-obese and the obese groups, while the dose of metformin required to control blood glucose was significantly lower in the n
+          support 0.93  Our results support the view that the inhibition of transepithelial glucose transport in the intestine is responsible for lowering blood glucose levels during an early re
   ok    SUPPORTED            Folic acid supplementation prevents neural tube defects
-          support 0.99  Consistent with previous studies, our findings reaffirm the significant protective association of maternal folic acid supplementation against neural tube defects, with ri
+          support 0.96  This systematic review highlights a complex relationship between FA supplementation and the risk of GDM; while the standard FA dose (400 μg/day) remains essential for pre
           support 0.99  The findings of the Hungarian intervention (randomized double-blind and cohort controlled) trials indicated that periconceptional folic acid (FA)-containing multivitamin 
-          support 0.98  In 1991, one RCT demonstrated for the first time that periconceptional supplementation of folic acid was able to prevent the recurrence of NTDs.
+          support 0.98  In 1991 one randomised controlled trial (RCT) demonstrated for the first time that periconceptional supplementation of folic acid is able to prevent the recurrence of NTD
   ok    SUPPORTED            Regular exercise lowers blood pressure
-          support 0.98  Results: When compared to controls, regular gymnastics exercise can significantly lower blood pressure (p < 0.05).
-          support 0.98  It has been conclusively shown that a single episode of aerobic exercise reduces ambulatory blood pressure in hypertensive patients.
-          support 0.98  Numerous systematic reviews and meta‐analyses demonstrated the effectiveness of western exercises, such as aerobic exercise and resistance exercise, in reducing blood pre
+          support 0.98  Meta-analysis indicates that supervised exercise training results in greater reductions in systolic blood pressure compared with non-supervised training, especially conti
+          support 0.98  Morning, afternoon, and evening exercise were each associated with significant reductions in pooled blood pressure outcomes.
+          support 0.96  Taking both efficacy rankings and clinical feasibility into account, CT may represent a preferred exercise strategy for blood pressure management in patients with hyperte
   ok    SUPPORTED            HPV vaccination prevents cervical precancer
-          support 0.98  Protection afforded by HPV vaccines against high‐grade cervical precancers, irrespective of type, remains considerable.
-          support 0.98  The meta-analysis from 2021 demonstrates that HPV vaccination is effective as an adjunct to surgery in preventing the risk of relapse for cervical dysplasia.
-          support 0.98  The present meta-analysis demonstrates that HPV vaccination is effective as an adjunct to surgery in preventing the risk of relapse for cervical dysplasia.
+          support 0.98  Results: HPV16/18-AS04 vaccine effectively prevented advanced cervical premalignant lesions and cancer in adolescent girls and women vaccinated at 12–25 years.
+          support 0.98  These findings are consistent with the established role of early adolescent HPV vaccination as a cornerstone of cervical cancer prevention, while also supporting catch-up
+          support 0.74  Although cervical cancer is largely preventable through HPV vaccination, vaccine coverage remains suboptimal.
   ok    SUPPORTED            Obesity increases the risk of type 2 diabetes
-          support 0.94  Results: The age-specific incidence of obesity generally increased from 10 to 30% across the life span with two notable peaks at age 6–12 and 30–39 years, while that of t
-          support 0.94  Based on the results of our study, a significant association has been established between obesity and type 2 diabetes in the studied population.
-          support 0.87  Conclusions: The prevalence of obesity in patients with type 2 diabetes mellitus in Yemen is high with respect to the Yemeni population, especially in females.
+          support 0.87  A Type 2 diabetes diagnosis and being in the geographical region of Asia were significantly associated with decreased FEV1 and FVC, but obesity was not.
+          support 0.97  Patients with type 2 diabetes have a higher body weight than control populations.
+          support 0.82  Obesity has a negative impact on lipid profile and glycemic control in type 2 diabetes patients, which highlights the significance of considering the effect of obesity on
   ok    SUPPORTED            Dexamethasone reduces mortality in severe COVID-19
-          support 0.98  Starting with the main results of the RECOVERY trial, the most robust until now, that gave dexamethasone a central role in the treatment of COVID-19, dexamethasone at a d
-          support 0.98  Consistent results were obtained with the 2 methods indicating association of remdesivir + dexamethasone with a significantly lower mortality risk at 14 and 28 days versu
-          support 0.98  Recent studies have revealed that dexamethasone is an effective drug against severe COVID-19 and can reduce the mortality rate.
+          support 0.97  The results suggest intermediate- to high-dose dexamethasone to be as effective as low-dose dexamethasone in reducing the risk of mortality among patients with COVID-19 r
+          support 0.97  Moreover, subgroup analyses observed that severe COVID-19 patients treated with a moderate dose (2 mg/kg/day) of methylprednisolone were related to a better prognosis tha
+          support 0.86  Remdesivir + dexamethasone was associated with lower mortality risk versus dexamethasone alone across all baseline oxygen requirements at 14-days (no supplemental oxygen 
   ok    SUPPORTED            Hand washing reduces diarrhoea
-          support 0.99  Hand‐washing promotion (education activities, sometimes with provision of soap) at child day‐care facilities or schools prevent around one‐third of diarrhoea episodes in 
+          support 0.97  In Bangladesh, WASH interventions were associated with 33% lower odds of diarrhoea (OR 0.67; 95% CI 0.61–0.74; I2 = 26%; p < 0.001), with 33% lower odds for water quality
+          support 0.91  Standalone food hygiene interventions (n=2) reduced childhood diarrhoea by 51% (RR 0.49, 95% CI 0.36 to 0.65), whereas combined food hygiene interventions with water, san
           support 0.98  Hand washing promotion for the one trial conducted in a hospital among high‐risk population showed significant reduction in mean episodes of diarrhoea (1.68 fewer) in the
-          support 0.98  Our result suggests the assumption that it was those combinations of hand washing with soap and key health education on WASH factors that reduced the incidence of diarrho
   ok    SUPPORTED            Male circumcision reduces HIV acquisition
-          support 0.99  Although not as frequent, a significant proportion of participants in the studies also saw circumcision leading to reduced risk of HIV acquisition through the same route.
-          support 0.99  Several types of researches have documented that male circumcision significantly reduces the risk of HIV acquisition by men during penile-vaginal sex.
-          support 0.99  Increased VMMC uptake among higher-risk males may reduce the number of VMMCs needed to avert one HIV infection, since higher-risk males derive a greater absolute reductio
-  none  NOT_ENOUGH_EVIDENCE  Hydroxychloroquine reduces deaths from COVID-19
-          support 0.99  More importantly, one clinical study with critical ill COVID-19 patients demonstrated that HCQ even could significantly reduce death risk without apparent side-effect on 
-          refute  0.94  Hydroxychloroquine was ineffective in preventing symptomatic Covid-19 both in contacts with a positive PCR test at baseline and in those with a negative test.
-          support 0.94  As infections and deaths due to the SARS-CoV-2 pandemic have overwhelmed the globe faster than science can respond, hospitals and doctors are prescribing CQ/HCQ as a trea
+          support 0.99  An analysis of HIV incidence in individual communities within the Rakai Community Cohort over the period 1999 to 2013 estimated that each 10% increase in circumcision pre
+          support 0.96  Conclusions: All published economic evaluations offered the same conclusion that AMC is cost-effective and potentially cost-saving for prevention of heterosexual acquisit
+          support 0.99  There is overwhelming immunological evidence in support of MC in preventing the heterosexual acquisition of HIV-1.
+  ok    REFUTED              Hydroxychloroquine reduces deaths from COVID-19
+          refute  0.95  Individuals who received Chloroquine/Hydroxychloroquine did not present a lower incidence of death, improved clinical status, or higher chance of respiratory deterioratio
+          refute  0.82  Conclusion: Hydroxychloroquine is not efficacious in reducing mortality of COVID-19 patients.
+          refute  0.73  In addition, no significant differences were found between the hydroxychloroquine and control groups regarding hospitalization (risk difference [RD] = −0.02; 95% CI, −0.0
   ok    REFUTED              The MMR vaccine causes autism
-          refute  0.96  Child Health Clinics (CHCs) in Rinkeby and Tensta reported MMR coverage of 71.5 % and 69.7% respectively, and have remained low since the late 1990s when Andrew Wakefield
-          refute  0.92  Nonetheless, a now-retracted 1998 paper linked the MMR vaccine with the development of autism.
-          refute  0.91  The dialogue between nurses and parents was facilitated as nurses now felt they could respond to the concerns of parents having low vaccine acceptance and not only descri
-  WRONG SUPPORTED            Ivermectin reduces mortality from COVID-19
-          support 0.98  The mortality benefits demonstrated with the use of ivermectin in patients with COVID-19 from this meta-analysis is in agreement with the findings from the recent systema
-          support 0.98  Mortality was significantly lower in the ivermectin group (13.3% vs 24.5%; OR, 0.47; 95% CI, 0.22-0.99; P < .05), an 11.2% (95% CI, 0.38%-22.1%) absolute risk reduction, 
-          support 0.98  They reported that ivermectin could improve clinical recovery, improve prognostic test indicators, and reduce mortality in patients with severe COVID-19.
+          refute  0.92  Conclusion: The misbelief about MMR and autism may reduce people’s intentions to use a new Zika vaccine.
+          refute  0.82  15.6% of parents had no knowledge about measles and 20.0% had not heard of the MMR vaccine before.
+  none  NOT_ENOUGH_EVIDENCE  Ivermectin reduces mortality from COVID-19
+          support 0.98  Ivermectin has significantly reduced the time to viral clearance in mild to moderate COVID-19 diseases compared to control groups.
+          refute  0.96  Results: Across 33 studies encompassing 15,376 participants, ivermectin showed no significant impact on critical outcomes such as mortality [risk ratio (RR) 0.911, 95% co
+          refute  0.94  Ivermectin is not effective in improving clinically important outcomes of COVID-19 disease, and it comes with a very low to low certainty of evidence.
   ok    REFUTED              Vitamin C prevents the common cold
-          refute  0.96  At present, very little evidence supports the benefit of high doses of vitamin C supplementation on immune function in healthy individuals and several authors have underl
-          refute  0.95  When the participants suffered from the common cold, vitamin C administration caused a 3.2-fold increase in the geometric mean histamine PC20 level in the baseline values
-          refute  0.86  Conclusions: Vitamin C could be used as a supplementary therapy along with antiviral regimens to relieve patients from the symptoms of common cold.
-  ok    REFUTED              Antibiotics shorten the common cold
-          refute  0.96  Treatment of the common cold should include rest, adequate fluid intake, and no prescriptions for antibiotics.
-          refute  0.95  We found that administration of 10 mM zinc gluconate (100× antirhinoviral concentration) nasal spray each 15 min was ineffective in shortening colds even though our precl
-          refute  0.94  Because of the viral etiology, antibiotics do not work for common cold and many people are affected by antibiotic side effects that may also contribute to community bacte
+          refute  0.91  Conclusions: Extra doses of vitamin C could benefit some patients who contract the common cold despite taking daily vitamin C supplements.
+          refute  0.82  Apart from some specific individuals and conditions, the evidence described is insufficient to support the efficacy of a regular supplementation with vitamin C for the pr
+  WRONG SUPPORTED            Antibiotics shorten the common cold
+          support 0.89  Low-certainty evidence suggested superior efficacy of the Lactobacillus+Bifidobacterium over both Bifidobacterium and the four-strain combination for reducing duration of
+          support 0.83  HM demonstrates clinically meaningful benefits in children with the common cold by improving symptoms, shortening recovery time, and reducing adverse events compared with
   ok    REFUTED              Beta carotene supplements prevent lung cancer in smokers
-          refute  0.96  A few prospective studies have shown that long-term use of high doses of some supplements, such as retinol, β-carotene, B vitamins, and vitamin E, increase lung cancer ri
-          refute  0.93  However, supplements of β-carotene could increase the risk of lung cancer.
-          refute  0.91  The study reported a twin conclusion that daily consumption of 30 mg of β-carotene along with retinol supplementation showed no harm as well as no benefit in preventing l
-  none  NOT_ENOUGH_EVIDENCE  Homeopathy is more effective than placebo
-          refute  0.95  Although the trial of a formula preparation of homeopathic potassium phosphate and selenium reported some benefit in attention using the Children’s Checking Task, when pe
-          refute  0.95  Currently, no other therapeutic agents have been proven to be effective in the treatment of patients with COVID-19.
-          support 0.94  This trial had no placebo control and interestingly, responder rates (defined as a decrease of at least 50% from baseline on the Montgomery & Åsberg depression rating sca
+          refute  0.96  Supplementation with β-carotene appeared to increase lung cancer risk and mortality in the trial phase among male current smokers, but β-carotene and α-tocopherol supplem
+  WRONG SUPPORTED            Homeopathy is more effective than placebo
+          support 0.90  Individual RCTs report positive effects on individual outcomes at relevant time points in favour of homeopathy compared to placebo or standard care.
+          refute  0.88  There was no difference in time to recovery between two groups among participants who were reporting influenza-like symptoms at the beginning of monitoring (homeopathy, n
   WRONG SUPPORTED            Mobile phone use causes brain tumours
-          support 0.98  For tumours located in the temporal, occipital or temporoparietal lobe areas of the brain, an increased risk was found for ipsilateral mobile phone use.
+          support 0.98  The extent and duration of cordless phone use by some students raises concerns that by the age of 16 many were already in a category of increased risk of brain tumours; i
           support 0.98  A complementary analysis in which 44 glioma and 135 meningioma cases in the most exposed area of the brain were compared with gliomas and meningiomas located elsewhere in
-          support 0.96  As argued above, assuming a short latency of a few years, an increased brain tumour risk should be detectable in the incidence data that are already available today becau
-  WRONG SUPPORTED            Vitamin E supplements prevent heart attacks
-          support 0.98  Participants shown supplement labels with statements about heart health and heart function were more likely to report that the supplement could help prevent a heart attac
-          support 0.77  Moreover, more than 40% of Poles surveyed believe that taking vitamin and mineral supplements prevents diseases in healthy people, and almost 70% claim that the use of an
+          support 0.97  The odds ratio (OR) for mobile phone use of the analogue type was 1.8, 95% confidence interval (CI)=1.04–3.3, increasing with >25 years of latency (time since first expos
+  none  NOT_ENOUGH_EVIDENCE  Vitamin E supplements prevent heart attacks
+          neutral 0.59  Language such as supports heart health, cognitive function, or brain health, commonly used on nutritional supplements, was likely interpreted to imply that the supplement
+          neutral 0.38  People intake such supplements for protection against health illnesses such as stress, cold, flu, osteoporosis, heart attacks, tooth decay, cancer, and neural tube defect
+          neutral 1.00  Many scientific societies recognize that omega-3 fatty acids lower blood triglycerides, but whether taking them prevents heart disease is less clear-cut.
   WRONG SUPPORTED            Convalescent plasma reduces mortality in COVID-19
-          support 0.98  There is evidence of reductions in mortality, especially when convalescent plasma is administered early after symptom onset, and a statistically significant reduction of 
-          support 0.98  We interpret these observations to suggest that convalescent plasma donated from nearby COVID-19 survivors contained antibodies specific to local variants enabling greate
-          support 0.98  Our data highlight that early targeted passive immunization with mAbs or high-titer convalescent plasma can significantly reduce 30-day mortality in high-risk patients.
+          support 0.97  Regarding subgroup analyses, COVID-19 patients treated with convalescent plasma had an 8% lower risk of ICU-related disease progression when compared to those treated wit
+          support 0.96  This systematic review and meta-analysis suggests that convalescent plasma was associated with a mortality benefit among hospitalized patients with primary or secondary i
+          support 0.94  In the overall population, the all-cause mortality was 23.8% (2025 of 8524) with convalescent plasma and 24.4% (1903 of 7769) with standard of care (risk ratio (RR) 0.97,

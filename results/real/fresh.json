@@ -1,0 +1,762 @@
+{
+  "summary": {
+    "split": "dev",
+    "date": "2026-12-28",
+    "claims": 20,
+    "answered": 15,
+    "answer_rate": 0.75,
+    "correct_when_answered": 0.6667,
+    "correct_overall": 0.5,
+    "no_papers": 0,
+    "quotes_verified": 1.0,
+    "latency_p50_s": 1.56,
+    "correct_when_answered_supported": 0.8889,
+    "correct_when_answered_refuted": 0.3333
+  },
+  "rows": [
+    {
+      "claim": "Influenza vaccination reduces hospitalisation from influenza",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 120258,
+      "grounded": true,
+      "seconds": 1.88,
+      "evidence": [
+        {
+          "pmcid": "PMC11707602",
+          "stance": "support",
+          "score": 0.972,
+          "quote": "Annual vaccination against circulating influenza strains reduces hospitalisations and increases survival rates but requires a yearly redesign of vaccines against prevalent subtypes."
+        },
+        {
+          "pmcid": "PMC12611858",
+          "stance": "support",
+          "score": 0.956,
+          "quote": "Conclusion: This review confirms that pediatric influenza vaccination is a cost-effective intervention, particularly with quadrivalent vaccines."
+        },
+        {
+          "pmcid": "PMC13319041",
+          "stance": "support",
+          "score": 0.934,
+          "quote": "Influenza and COVID-19 vaccine promotion strategies can likely be combined to increase overall vaccination rates."
+        },
+        {
+          "pmcid": "PMC11172599",
+          "stance": "support",
+          "score": 0.916,
+          "quote": "Patients with heart failure are vulnerable to virus infections and vaccination against influenza and pneumococcus is necessary to reduce mortality and morbidity."
+        },
+        {
+          "pmcid": "PMC8365730",
+          "stance": "support",
+          "score": 0.764,
+          "quote": "Nevertheless, among the eight studies included, seven reported positive efficacy outcomes of influenza vaccination."
+        },
+        {
+          "pmcid": "PMC6386215",
+          "stance": "support",
+          "score": 0.98,
+          "quote": "In early part of the 2018/19 winter influenza season in Hong Kong, we found evidence that influenza vaccination provided very good protection against laboratory-confirmed influenza A(H1N1)pdm09 virus hospitalisation in children aged 6 months\u201317 years."
+        },
+        {
+          "pmcid": "PMC10747536",
+          "stance": "support",
+          "score": 0.975,
+          "quote": "The proportion of patients vaccinated against influenza during hospitalisation was 62.5%, an increase of 16% in influenza vaccination uptake among frail people in comparison with the previous influenza season (46.8% vaccinated during the 2021\u201322 influenza season)."
+        },
+        {
+          "pmcid": "PMC3712933",
+          "stance": "support",
+          "score": 0.965,
+          "quote": "Influenza vaccination was moderately protective against hospitalisation with influenza in the 2010 and 2011 seasons."
+        }
+      ]
+    },
+    {
+      "claim": "Insecticide-treated bed nets reduce child mortality from malaria",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 5020,
+      "grounded": true,
+      "seconds": 1.57,
+      "evidence": [
+        {
+          "pmcid": "PMC6896878",
+          "stance": "support",
+          "score": 0.968,
+          "quote": "Bed nets were associated with a 17% reduction in all-cause mortality for children aged 6\u201359 months, and the intervention estimate remained robust when allowing for the spatial structure of the data."
+        },
+        {
+          "pmcid": "PMC4314758",
+          "stance": "support",
+          "score": 0.78,
+          "quote": "Conclusion: This study underscore the need for increasing uptake of malaria interventions and complementing them with longer breastfeeding duration and improved toilet facility in efforts towards reducing infant and child mortality rates in Kenya\u2019s malaria prone areas."
+        }
+      ]
+    },
+    {
+      "claim": "Bariatric surgery induces remission of type 2 diabetes",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 6860,
+      "grounded": true,
+      "seconds": 1.42,
+      "evidence": [
+        {
+          "pmcid": "PMC11682853",
+          "stance": "support",
+          "score": 0.983,
+          "quote": "This surgery not only helps many patients achieve remission from diabetes but also decreases the risk of obesity-related health issues."
+        },
+        {
+          "pmcid": "PMC7510520",
+          "stance": "support",
+          "score": 0.979,
+          "quote": "Based on the review, it appears that bariatric surgery is superior to LMI in inducing remission in T2DM patients, and especially the RYGB modality."
+        },
+        {
+          "pmcid": "PMC4297287",
+          "stance": "support",
+          "score": 0.975,
+          "quote": "Conclusions: Patients with younger age, short diabetes duration, better glucose control, and better \u03b2 cell function were more likely to achieve T2DM remission after bariatric surgery."
+        },
+        {
+          "pmcid": "PMC12412261",
+          "stance": "support",
+          "score": 0.971,
+          "quote": "These findings highlight the potential of metabolic surgery as a transformative strategy for durable diabetes remission in appropriately selected patients, supporting its integration into clinical guidelines alongside pharmacotherapy."
+        },
+        {
+          "pmcid": "PMC10222088",
+          "stance": "support",
+          "score": 0.97,
+          "quote": "OAGB, being the latest bariatric surgery, is gaining popularity among bariatric surgeons worldwide and has comparable results in inducing weight loss and T2DM remission."
+        },
+        {
+          "pmcid": "PMC13038774",
+          "stance": "support",
+          "score": 0.903,
+          "quote": "RYGB was the most effective surgery type for BMI, TG, and DBP for the mid-term follow-up period."
+        },
+        {
+          "pmcid": "PMC8277586",
+          "stance": "support",
+          "score": 0.972,
+          "quote": "Bariatric surgery as an intervention has been shown to provide sustainable weight loss, and also leads to superior short- and long-term metabolic benefits including T2DM remission."
+        },
+        {
+          "pmcid": "PMC12711146",
+          "stance": "support",
+          "score": 0.971,
+          "quote": "Two years after surgery, patients with blood glucose levels below 143 mg/dL on the second day of the very low-calorie diet had a higher likelihood (over 70%) of achieving complete remission type 2 diabetes mellitus in the late postoperative period."
+        }
+      ]
+    },
+    {
+      "claim": "Helicobacter pylori infection increases the risk of gastric cancer",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 39818,
+      "grounded": true,
+      "seconds": 1.6,
+      "evidence": [
+        {
+          "pmcid": "PMC12659555",
+          "stance": "support",
+          "score": 0.905,
+          "quote": "The results revealed that H. pylori infection was positively correlated with the risk of GC [OR (95% CI) = 2.68 (1.85 ~ 3.89); P < 0.0001], and was negatively associated with the risk of obesity [OR (95% CI) = 0.65 (0.43 ~ 0.98); P = 0.0380] and gastroesophageal reflux disease (GERD) [OR (95% CI) = 0.54 (0.43 ~ 0.68); P < 0.0001], and had no significant association with the risk of esophageal cancer (EC) [OR (95% CI) = 0.90 (0.47 ~ 1.73); P = 0.7454]."
+        },
+        {
+          "pmcid": "PMC12277284",
+          "stance": "support",
+          "score": 0.805,
+          "quote": "H. pylori infection resulted in significant alterations in gut and gastric microbiota, with a notable increase in inflammation-associated bacteria, such as Proteobacteria and Streptococcus."
+        },
+        {
+          "pmcid": "PMC13459922",
+          "stance": "support",
+          "score": 0.951,
+          "quote": "In rodent models of gastric cancer, Hp infection accelerates carcinogenesis, and in a metaplasia model, Hp infection alters the metaplastic lineages present and causes increased dysplasia (abnormal cells)."
+        },
+        {
+          "pmcid": "PMC6816031",
+          "stance": "support",
+          "score": 0.948,
+          "quote": "H. pylori\u2010mediated persistent methylation levels are associated with the development of metachronous gastric cancer."
+        },
+        {
+          "pmcid": "PMC12700743",
+          "stance": "support",
+          "score": 0.919,
+          "quote": "Helicobacter pylori (H. pylori) is a Group I carcinogen for GC, with a higher seroprevalence rate indicating a higher GC incidence."
+        },
+        {
+          "pmcid": "PMC11322058",
+          "stance": "support",
+          "score": 0.779,
+          "quote": "Infection with Helicobacter pylori (H. pylori) is an important factor leading to gastric damage, promoting the Correa cascade and accelerating the transition from gastritis to gastric cancer."
+        },
+        {
+          "pmcid": "PMC8195768",
+          "stance": "support",
+          "score": 0.759,
+          "quote": "Chronic infection and inflammation accompanied by secretory dysfunction can result in the development of gastric metaplasia and gastric cancer."
+        }
+      ]
+    },
+    {
+      "claim": "Antiretroviral therapy reduces HIV transmission",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 48861,
+      "grounded": true,
+      "seconds": 1.37,
+      "evidence": [
+        {
+          "pmcid": "PMC13167889",
+          "stance": "support",
+          "score": 0.844,
+          "quote": "The risk of sexual transmission of HIV in serodiscordant couples when the partner living with HIV (PLHIV) uses antiretroviral therapy (ART) and maintains a suppressed viral load (VL) (< 200 copies/mL) is estimated at 0.00 transmissions per 100 person-years (95% CI 0.00\u20130.10)."
+        },
+        {
+          "pmcid": "PMC3782474",
+          "stance": "support",
+          "score": 0.976,
+          "quote": "In the HPTN 052 study, transmission between HIV-discordant couples was reduced by 96% when the HIV-infected partner received suppressive antiretroviral therapy (ART)."
+        }
+      ]
+    },
+    {
+      "claim": "SGLT2 inhibitors reduce hospitalisation for heart failure",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 19483,
+      "grounded": true,
+      "seconds": 1.54,
+      "evidence": [
+        {
+          "pmcid": "PMC12277921",
+          "stance": "support",
+          "score": 0.975,
+          "quote": "SGLT2 inhibitors were associated with significant reductions in cardiovascular death and heart failure-related hospitalizations."
+        },
+        {
+          "pmcid": "PMC12165776",
+          "stance": "support",
+          "score": 0.957,
+          "quote": "In EMPEROR-Preserved (n = 5,792; median follow-up 26.2 months), empagliflozin reduced heart failure hospitalizations from 11.1% to 8.3% and cardiovascular mortality from 16.2% to 13.4% (hazard ratio (HR) 0.75; 95% confidence interval (CI) 0.68-0.84)."
+        },
+        {
+          "pmcid": "PMC12843294",
+          "stance": "support",
+          "score": 0.774,
+          "quote": "In line with contemporary heart failure guidelines, SGLT2i (such as dapagliflozin and empagliflozin) should be considered a foundational treatment option for patients with T2DM and HF, and early initiation in appropriate candidates is encouraged."
+        },
+        {
+          "pmcid": "PMC13656233",
+          "stance": "support",
+          "score": 0.744,
+          "quote": "Discussion: The findings suggest that the therapeutic benefits of empagliflozin are consistent across different ejection fractions, highlighting its role as an essential component of comprehensive heart failure management."
+        },
+        {
+          "pmcid": "PMC13170705",
+          "stance": "support",
+          "score": 0.982,
+          "quote": "SGLT2 inhibitors consistently reduced HF hospitalisation rates in real\u2010world use (pooled HR 0.65, 95% CI 0.59\u20130.72)."
+        },
+        {
+          "pmcid": "PMC8542524",
+          "stance": "support",
+          "score": 0.977,
+          "quote": "EMPA-REG OUTCOME TRIAL, DECLARE-TIMI 58, CANVAS, VERTIS-CV studies have shown that SGLT2 inhibitors namely empagliflozin, dapagliflozin, canagliflozin and ertugliflozin reduce the chances of hospitalisation in patients who have cardiovascular disease or at high risk of cardiovascular disease."
+        },
+        {
+          "pmcid": "PMC12608667",
+          "stance": "support",
+          "score": 0.892,
+          "quote": "The expert consensus decision pathway states that SGLT2 inhibitors can be initiated regardless of left ventricular ejection fraction at any time during hospitalization and places a greater emphasis on implementing the other pillars of therapy for heart failure with reduced ejection fraction after stabilization."
+        }
+      ]
+    },
+    {
+      "claim": "Magnesium sulfate prevents seizures in pre-eclampsia",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 1106,
+      "grounded": true,
+      "seconds": 1.34,
+      "evidence": [
+        {
+          "pmcid": "PMC3570392",
+          "stance": "support",
+          "score": 0.977,
+          "quote": "Magnesium sulfate is the drug of choice for prevention of seizures as part of comprehensive management of the disease."
+        },
+        {
+          "pmcid": "PMC12400386",
+          "stance": "support",
+          "score": 0.922,
+          "quote": "CONCLUSION: MgSO4 can prevent and treat seizures caused by nikethamide in mice."
+        },
+        {
+          "pmcid": "PMC5525206",
+          "stance": "support",
+          "score": 0.754,
+          "quote": "Conclusion: Maintaining Mg for 6 h postpartum is equally effective in preventing eclampsia as receiving Mg for 24 h postpartum in patients with severe pre-eclampsia who receive less than 8 h of Mg treatment before birth."
+        },
+        {
+          "pmcid": "PMC6180921",
+          "stance": "refute",
+          "score": 0.879,
+          "quote": "We repeated the loading dose of 2 g magnesium sulfate, but the seizures persisted."
+        }
+      ]
+    },
+    {
+      "claim": "Asbestos exposure causes mesothelioma",
+      "want": "SUPPORTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 5916,
+      "grounded": true,
+      "seconds": 1.46,
+      "evidence": [
+        {
+          "pmcid": "PMC10512136",
+          "stance": "support",
+          "score": 0.929,
+          "quote": "Oxidative stress and DNA damage can occur in exposure to asbestos."
+        },
+        {
+          "pmcid": "PMC8817084",
+          "stance": "support",
+          "score": 0.916,
+          "quote": "In future studies, further investigations should increase the accuracy and detail of asbestos exposure and provide a consistent measure of exposure to ionizing radiation, considering the risk of malignant mesothelioma."
+        },
+        {
+          "pmcid": "PMC8744912",
+          "stance": "support",
+          "score": 0.984,
+          "quote": "ReNaM has collected 31,572 incident MM cases in the period from 1993 to 2018 and asbestos exposure has been assessed for 24,864 (78.2%) cases."
+        },
+        {
+          "pmcid": "PMC1913594",
+          "stance": "support",
+          "score": 0.983,
+          "quote": "Conclusions: This study provides strong evidence that asbestos pollution from an industrial source greatly increases mesothelioma risk."
+        },
+        {
+          "pmcid": "PMC10323100",
+          "stance": "support",
+          "score": 0.983,
+          "quote": "We observed an increasing, dose\u2010dependent risk of mesothelioma death associated with neighborhood exposure, demonstrating that ORs in the highest quintile category were 21.4 (95% confidence interval [CI] 5.8\u201379.2) for all, 23.7 (95% CI 3.8\u2013147.2) for males, and 26.0 (95% CI 2.8\u2013237.5) for females compared to the lowest quintile, respectively."
+        },
+        {
+          "pmcid": "PMC6396791",
+          "stance": "support",
+          "score": 0.974,
+          "quote": "Mesothelioma has been linked to asbestos exposure, with prior asbestos exposure linked to 33-50% of malignant peritoneal mesotheliomas."
+        },
+        {
+          "pmcid": "PMC5878657",
+          "stance": "support",
+          "score": 0.961,
+          "quote": "Conclusions: The consistent proportion of mesothelioma cases in women in Italy is mainly due to the relevant role of non-occupational asbestos exposures and the historical presence of the female workforce in several industrial settings."
+        },
+        {
+          "pmcid": "PMC9738972",
+          "stance": "refute",
+          "score": 0.711,
+          "quote": "In addition, the age of initial exposure showed a negative linear association with the latency period for mesothelioma and lung cancer."
+        }
+      ]
+    },
+    {
+      "claim": "Heavy alcohol consumption increases the risk of liver cirrhosis",
+      "want": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
+      "papers": 12,
+      "found": 9083,
+      "grounded": true,
+      "seconds": 1.81,
+      "evidence": [
+        {
+          "pmcid": "PMC11894389",
+          "stance": "support",
+          "score": 0.978,
+          "quote": "This is the first meta-analysis to report that alcohol consumption increases the risks of cirrhosis and HCC in a dose-dependent manner in patients with HBV infection."
+        },
+        {
+          "pmcid": "PMC10016085",
+          "stance": "refute",
+          "score": 0.9,
+          "quote": "Different studies have shown that females develop liver diseases at lower levels of alcohol consumption than males."
+        },
+        {
+          "pmcid": "PMC13277244",
+          "stance": "support",
+          "score": 0.851,
+          "quote": "Consequently, the overall balance of evidence suggests that there is no safe level of alcohol consumption for patients with steatotic liver disease, reinforcing the recommendation for total abstinence as the most prudent and effective clinical approach."
+        },
+        {
+          "pmcid": "PMC6938606",
+          "stance": "refute",
+          "score": 0.962,
+          "quote": "We did not detect a significant association between advanced liver fibrosis/cirrhosis and the senescent T-cell phenotypes assessed in this sample of ART-na\u00efve HIV-infected Russians with heavy alcohol consumption."
+        }
+      ]
+    },
+    {
+      "claim": "Aspirin reduces recurrent cardiovascular events",
+      "want": "SUPPORTED",
+      "got": "REFUTED",
+      "note": "",
+      "papers": 12,
+      "found": 27966,
+      "grounded": true,
+      "seconds": 1.5,
+      "evidence": [
+        {
+          "pmcid": "PMC12085591",
+          "stance": "refute",
+          "score": 0.815,
+          "quote": "Aspirin increased the risks of overall and major bleeding but did not elevate blood transfusion requirements or major cardiovascular events."
+        },
+        {
+          "pmcid": "PMC11943274",
+          "stance": "refute",
+          "score": 0.948,
+          "quote": "After adjusting for demographic and clinical variables, aspirin was not identified as a predictor of cardiovascular death (HR 1.17, 95%CI 0.89 to 1.55), major cardiovascular events (HR 1.04, 95%CI 0.89 to 1.22), coronary heart disease (HR 1.16, 95%CI 0.98 to 1.37), nor stroke (HR 1.01, 95%CI 0.77 to 1.31)."
+        },
+        {
+          "pmcid": "PMC6715172",
+          "stance": "refute",
+          "score": 0.734,
+          "quote": "Sub-analysis of the three components of MACE showed that clopidogrel conferred higher risk of recurrent stroke (OR 1.43, 95% CI = 1.06\u20131.92, p 0.02) and acute myocardial infarction (OR 3.72, 95% CI = 1.04\u201313.3, p 0.04), but no different risk of death than that of aspirin."
+        },
+        {
+          "pmcid": "PMC11268230",
+          "stance": "support",
+          "score": 0.986,
+          "quote": "This population-based retrospective cohort study revealed that continuous aspirin use with high MPR reduced the risk of PTA, surgical bypass, cardiovascular events, and all-cause mortality."
+        },
+        {
+          "pmcid": "PMC3658534",
+          "stance": "support",
+          "score": 0.861,
+          "quote": "Low dose aspirin therapy plays a fundamental role in both the primary and secondary prevention of cardiovascular events."
+        }
+      ]
+    },
+    {
+      "claim": "Lopinavir-ritonavir reduces mortality in hospitalised COVID-19 patients",
+      "want": "REFUTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 9430,
+      "grounded": true,
+      "seconds": 2.36,
+      "evidence": [
+        {
+          "pmcid": "PMC11779713",
+          "stance": "support",
+          "score": 0.967,
+          "quote": "This retrospective study demonstrated that early treatment with lopinavir-ritonavir was associated with significantly improved survival and mortality rates compared to darunavir-ritonavir."
+        }
+      ]
+    },
+    {
+      "claim": "Azithromycin reduces mortality in hospitalised COVID-19 patients",
+      "want": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
+      "papers": 12,
+      "found": 14050,
+      "grounded": true,
+      "seconds": 2.39,
+      "evidence": [
+        {
+          "pmcid": "PMC11505156",
+          "stance": "refute",
+          "score": 0.939,
+          "quote": "As the main finding, although Ivermectin, CQ/HCQ, and Azithromycin might have mechanistic effects against SARS-CoV-2 infection, most phase III clinical trials observed no treatment benefit in patients with COVID-19."
+        },
+        {
+          "pmcid": "PMC7563535",
+          "stance": "support",
+          "score": 0.968,
+          "quote": "This study supports the idea that azithromycin should be considered as a treatment for COVID-19, since it was effective in reducing in-hospital mortality."
+        },
+        {
+          "pmcid": "PMC8186006",
+          "stance": "refute",
+          "score": 0.889,
+          "quote": "Conclusions: The combination of azithromycin and hydroxychloroquine did not improve survival or length of hospitalisation in patients with COVID-19."
+        },
+        {
+          "pmcid": "PMC7719367",
+          "stance": "support",
+          "score": 0.861,
+          "quote": "In this study, we found a reduced in\u2010hospital mortality in patients treated with a combination of HCQ and azithromycin after adjustment for comorbidities."
+        }
+      ]
+    },
+    {
+      "claim": "Selenium supplements prevent prostate cancer",
+      "want": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
+      "papers": 12,
+      "found": 6925,
+      "grounded": true,
+      "seconds": 1.64,
+      "evidence": [
+        {
+          "pmcid": "PMC12887907",
+          "stance": "support",
+          "score": 0.897,
+          "quote": "Conclusion: This meta-analysis suggests that selenium may have a protective effect against prostate cancer."
+        },
+        {
+          "pmcid": "PMC10536940",
+          "stance": "refute",
+          "score": 0.86,
+          "quote": "However, randomized controlled studies have shown that selenium supplementation does not prevent prostate cancer (HR: 0.95; 95% CI 0.80\u20131.13)."
+        },
+        {
+          "pmcid": "PMC3705339",
+          "stance": "refute",
+          "score": 0.845,
+          "quote": "This randomized, double-blind, placebo-controlled, 2 \u00d7 2 factorial design clinical trial found that neither selenium nor vitamin E reduced the incidence of prostate cancer after seven years and that vitamin E was associated with a 17% increased risk of prostate cancer compared to placebo."
+        }
+      ]
+    },
+    {
+      "claim": "Thimerosal in vaccines causes autism",
+      "want": "REFUTED",
+      "got": "REFUTED",
+      "note": "",
+      "papers": 12,
+      "found": 331,
+      "grounded": true,
+      "seconds": 1.49,
+      "evidence": [
+        {
+          "pmcid": "PMC4065774",
+          "stance": "refute",
+          "score": 0.962,
+          "quote": "As seen in this review, the studies upon which the CDC relies and over which it exerted some level of control report that there is no increased risk of autism from exposure to organic Hg in vaccines, and some of these studies even reported that exposure to Thimerosal appeared to decrease the risk of autism."
+        }
+      ]
+    },
+    {
+      "claim": "Arthroscopic surgery is better than placebo surgery for knee osteoarthritis",
+      "want": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "",
+      "papers": 12,
+      "found": 1886,
+      "grounded": true,
+      "seconds": 1.35,
+      "evidence": [
+        {
+          "pmcid": "PMC5251270",
+          "stance": "neutral",
+          "score": 0.997,
+          "quote": "Background and purpose \u2014 Recent evidence has questioned the effect of arthroscopic knee surgery for middle-aged and older patients with degenerative meniscal tears with or without concomitant radiographic knee osteoarthritis (OA)."
+        },
+        {
+          "pmcid": "PMC11375851",
+          "stance": "neutral",
+          "score": 0.997,
+          "quote": "Background: Studies comparing the effectiveness of arthroscopic knee surgery and conservative treatment on knee osteoarthritis (OA) came up with inconsistent results."
+        },
+        {
+          "pmcid": "PMC12503430",
+          "stance": "neutral",
+          "score": 0.998,
+          "quote": "Key Points: Question: Among patients with knee osteoarthritis (OA), does the addition of arthroscopic surgery (resection of degenerative knee tissues, including meniscal tears) to nonoperative management affect the long-term incidence of total knee arthroplasty (TKA)?"
+        }
+      ]
+    },
+    {
+      "claim": "B vitamin supplements reduce cardiovascular events",
+      "want": "REFUTED",
+      "got": "REFUTED",
+      "note": "",
+      "papers": 12,
+      "found": 46916,
+      "grounded": true,
+      "seconds": 1.93,
+      "evidence": [
+        {
+          "pmcid": "PMC3548618",
+          "stance": "refute",
+          "score": 0.961,
+          "quote": "Overall, there was no beneficial effect of these supplements in the subgroup meta-analyses by type of prevention, type of vitamins and antioxidants, type of cardiovascular outcomes, study design, methodological quality, duration of treatment, funding source, provider of supplements, type of control, number of participants in each trial, and supplements given singly or in combination with other supplements."
+        },
+        {
+          "pmcid": "PMC3079822",
+          "stance": "refute",
+          "score": 0.952,
+          "quote": "Calcium and vitamin D supplements increased the risk of cardiovascular events in the WHI CaD participants who were not taking personal calcium supplements at the time of randomisation."
+        },
+        {
+          "pmcid": "PMC9587338",
+          "stance": "refute",
+          "score": 0.937,
+          "quote": "Conclusions: Vitamin supplementation does not improve clinical cardiovascular outcomes in general population."
+        },
+        {
+          "pmcid": "PMC11787243",
+          "stance": "refute",
+          "score": 0.933,
+          "quote": "Conclusion: We found no association between vitamin and dietary supplement use and total or CVD mortality, or CVD events."
+        }
+      ]
+    },
+    {
+      "claim": "Sugar causes hyperactivity in children",
+      "want": "REFUTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 6209,
+      "grounded": true,
+      "seconds": 1.57,
+      "evidence": [
+        {
+          "pmcid": "PMC6193136",
+          "stance": "support",
+          "score": 0.948,
+          "quote": "The higher sugar consumption by children with ADHD is possibly a consequence rather than a determinant of the disorder."
+        },
+        {
+          "pmcid": "PMC3133757",
+          "stance": "support",
+          "score": 0.795,
+          "quote": "In conclusion, children who consumed less sugar from fruit snacks or whose vitamin C intake was less than RI was at increased risks for ADHD (P < 0.05)."
+        }
+      ]
+    },
+    {
+      "claim": "Aspirin prevents dementia",
+      "want": "REFUTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 9086,
+      "grounded": true,
+      "seconds": 1.43,
+      "evidence": [
+        {
+          "pmcid": "PMC8184554",
+          "stance": "support",
+          "score": 0.772,
+          "quote": "Given the established efficacy for preventing MACE in people with high vascular risk, clinicians are likely to continue considering aspirin for those with dementia and comorbidities."
+        },
+        {
+          "pmcid": "PMC7008294",
+          "stance": "support",
+          "score": 0.98,
+          "quote": "After matching aspirin users with non-users by propensity scores-matching method, the cumulative incidence of incident dementia was significantly lower in aspirin users of LOD patients (p < 0.001)."
+        },
+        {
+          "pmcid": "PMC13602355",
+          "stance": "support",
+          "score": 0.969,
+          "quote": "For participants in the highest quintile of the platelet\u2010count PGS003548, aspirin allocation was associated with a 3.5\u2010fold reduction in incident dementia versus placebo (hazard ratio [HR]: 0.28, 95% confidence interval [CI]: 0.15 to 0.52)."
+        },
+        {
+          "pmcid": "PMC9242621",
+          "stance": "refute",
+          "score": 0.855,
+          "quote": "Allocation to aspirin for a mean of 7.4 years was not associated with any statistically significant differences in the risk of dementia and the results excluded net proportional benefits of 19% or more."
+        }
+      ]
+    },
+    {
+      "claim": "Multivitamin supplements reduce mortality",
+      "want": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
+      "papers": 12,
+      "found": 6948,
+      "grounded": true,
+      "seconds": 1.37,
+      "evidence": [
+        {
+          "pmcid": "PMC9248919",
+          "stance": "refute",
+          "score": 0.951,
+          "quote": "There were no statistically significant associations of pre- or postdiagnosis multivitamin use with all-cause, colorectal cancer-specific, or noncolorectal cancer mortality."
+        },
+        {
+          "pmcid": "PMC4109789",
+          "stance": "support",
+          "score": 0.786,
+          "quote": "Unlike some single-vitamin supplements, MVM supplements are generally well tolerated and do not appear to increase the risk of mortality, cerebrovascular disease, or heart failure."
+        }
+      ]
+    },
+    {
+      "claim": "Fluoride in drinking water causes cancer",
+      "want": "REFUTED",
+      "got": "SUPPORTED",
+      "note": "",
+      "papers": 12,
+      "found": 8989,
+      "grounded": true,
+      "seconds": 1.98,
+      "evidence": [
+        {
+          "pmcid": "PMC12662105",
+          "stance": "support",
+          "score": 0.961,
+          "quote": "In general, these effects occurred at drinking water fluoride concentrations >1.5 mg/L."
+        },
+        {
+          "pmcid": "PMC12512478",
+          "stance": "support",
+          "score": 0.923,
+          "quote": "Conclusions: This study indicates increased risk of fractures with fluoride exposure > 1.5 mg/L in drinking water, with an enhanced susceptibility in postmenopausal females."
+        },
+        {
+          "pmcid": "PMC12834121",
+          "stance": "support",
+          "score": 0.716,
+          "quote": "Men had higher incidence rates of lung cancer due to arsenic, asbestos, and radioactive material exposure, and increased incidence of cardiovascular disease due to magnesium and calcium in drinking water."
+        },
+        {
+          "pmcid": "PMC5805681",
+          "stance": "support",
+          "score": 0.868,
+          "quote": "The elevated fluoride from drinking water impacts on T3, T4 and TSH hormones."
+        },
+        {
+          "pmcid": "PMC6974988",
+          "stance": "refute",
+          "score": 0.843,
+          "quote": "Within the limitations of the present study, long-term intake of naturally fluoridated drinking water (within the range of 0.02\u20131.4 ppm) does not seem to have any effect on the thyroid function in the children with normal nutritional status and optimal iodine intake."
+        }
+      ]
+    }
+  ]
+}
