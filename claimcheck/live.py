@@ -147,6 +147,9 @@ class LiveResult:
         return {
             **self.verdict.to_dict(),
             "found": self.found,
+            "counts": {
+                k: sum(e.stance == k for e in self.verdict.evidence) for k in ("support", "refute")
+            },
             "papers": self.papers,
             "timings_ms": self.timings_ms,
         }
@@ -203,7 +206,12 @@ class LiveClaimCheck:
                 for s in sentences(p.text):
                     if 6 <= len(s.split()) <= 90 and not is_background(s):
                         pool.append((art, p, s, own, {stem(t) for t in tokens(s)}))
-        want = {stem(t) for t in topic_terms(claim)}
+        terms = [stem(t) for t in topic_terms(claim)]
+        want = set(terms)
+        # What the claim is about comes first ("Antibiotics shorten the common cold"). A paper that
+        # never names it, here or in its title, is about something else that also treats colds.
+        subject = set(terms[:2])
+        titles = {a.pmcid: {stem(t) for t in tokens(a.title)} for a in arts}
         df = Counter(t for *_, toks in pool for t in toks & want)
         idf = {t: math.log(1 + len(pool) / (1 + df[t])) for t in want}
         total = sum(idf.values()) or 1.0
@@ -211,7 +219,7 @@ class LiveClaimCheck:
         scored = []
         for art, p, s, own, toks in pool:
             cover = sum(idf[t] for t in toks & want) / total
-            if cover >= 0.4:
+            if cover >= 0.4 and subject & (toks | titles[art.pmcid]):
                 scored.append((cover, art, p, s, own))
         if sum(r[-1] for r in scored) >= 3:
             scored = [r for r in scored if r[-1]]
