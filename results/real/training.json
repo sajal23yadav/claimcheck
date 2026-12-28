@@ -1,6 +1,12 @@
 {
   "base_model": "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext",
-  "train_pairs": 12191,
+  "train_pairs": 11979,
+  "mix": {
+    "HealthVer": 5921,
+    "SciFact": 1442,
+    "mirrored": 411,
+    "background": 4221
+  },
   "results": {
     "healthver_test": {
       "always_neutral": {
@@ -34,206 +40,206 @@
       },
       "feature_net": {
         "n": 1823,
-        "accuracy": 0.4986,
-        "macro_precision": 0.4873,
-        "macro_recall": 0.488,
-        "macro_f1": 0.4838,
+        "accuracy": 0.3851,
+        "macro_precision": 0.3871,
+        "macro_recall": 0.3932,
+        "macro_f1": 0.3832,
         "f1": {
-          "support": 0.4754,
-          "refute": 0.3919,
-          "neutral": 0.5842
+          "support": 0.3835,
+          "refute": 0.3587,
+          "neutral": 0.4074
         },
         "confusion": [
           [
-            285,
-            181,
-            205
+            237,
+            207,
+            227
           ],
           [
-            108,
-            185,
-            132
+            117,
+            191,
+            117
           ],
           [
-            135,
-            153,
-            439
+            211,
+            242,
+            274
           ]
         ]
       },
       "pubmedbert": {
         "n": 1823,
-        "accuracy": 0.7976,
-        "macro_precision": 0.7921,
-        "macro_recall": 0.7815,
-        "macro_f1": 0.7857,
+        "accuracy": 0.7438,
+        "macro_precision": 0.733,
+        "macro_recall": 0.7211,
+        "macro_f1": 0.7251,
         "f1": {
-          "support": 0.7762,
-          "refute": 0.7189,
-          "neutral": 0.8619
+          "support": 0.7221,
+          "refute": 0.6327,
+          "neutral": 0.8206
         },
         "confusion": [
           [
-            541,
-            70,
-            60
+            486,
+            85,
+            100
           ],
           [
-            99,
-            289,
-            37
+            110,
+            248,
+            67
           ],
           [
-            83,
-            20,
-            624
+            79,
+            26,
+            622
           ]
         ]
       },
       "pubmedbert_int8": {
         "n": 1823,
-        "accuracy": 0.7943,
-        "macro_precision": 0.7918,
-        "macro_recall": 0.7729,
-        "macro_f1": 0.7792,
+        "accuracy": 0.7312,
+        "macro_precision": 0.7219,
+        "macro_recall": 0.7033,
+        "macro_f1": 0.7084,
         "f1": {
-          "support": 0.776,
-          "refute": 0.6995,
-          "neutral": 0.8622
+          "support": 0.7116,
+          "refute": 0.5992,
+          "neutral": 0.8145
         },
         "confusion": [
           [
-            549,
-            62,
-            60
+            491,
+            75,
+            105
           ],
           [
-            112,
-            270,
-            43
+            134,
+            225,
+            66
           ],
           [
-            83,
-            15,
-            629
+            84,
+            26,
+            617
           ]
         ]
       }
     },
     "healthver_test_new_sentences": {
       "always_neutral": {
-        "n": 17,
-        "accuracy": 0.8235,
-        "macro_precision": 0.2745,
+        "n": 46,
+        "accuracy": 0.6087,
+        "macro_precision": 0.2029,
         "macro_recall": 0.3333,
-        "macro_f1": 0.3011,
+        "macro_f1": 0.2523,
         "f1": {
           "support": 0.0,
           "refute": 0.0,
-          "neutral": 0.9032
+          "neutral": 0.7568
         },
         "confusion": [
-          [
-            0,
-            0,
-            1
-          ],
-          [
-            0,
-            0,
-            2
-          ],
           [
             0,
             0,
             14
+          ],
+          [
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            28
           ]
         ]
       },
       "feature_net": {
-        "n": 17,
-        "accuracy": 0.4706,
-        "macro_precision": 0.3333,
-        "macro_recall": 0.3333,
-        "macro_f1": 0.2788,
+        "n": 46,
+        "accuracy": 0.3913,
+        "macro_precision": 0.3552,
+        "macro_recall": 0.3452,
+        "macro_f1": 0.3285,
         "f1": {
-          "support": 0.0,
-          "refute": 0.2,
-          "neutral": 0.6364
+          "support": 0.3571,
+          "refute": 0.1176,
+          "neutral": 0.5106
         },
         "confusion": [
           [
-            0,
-            1,
-            0
-          ],
-          [
-            0,
-            1,
-            1
-          ],
-          [
-            1,
-            6,
-            7
-          ]
-        ]
-      },
-      "pubmedbert": {
-        "n": 17,
-        "accuracy": 0.7059,
-        "macro_precision": 0.553,
-        "macro_recall": 0.7381,
-        "macro_f1": 0.5667,
-        "f1": {
-          "support": 0.4,
-          "refute": 0.5,
-          "neutral": 0.8
-        },
-        "confusion": [
-          [
-            1,
-            0,
-            0
-          ],
-          [
-            0,
-            1,
-            1
-          ],
-          [
+            5,
             3,
-            1,
-            10
-          ]
-        ]
-      },
-      "pubmedbert_int8": {
-        "n": 17,
-        "accuracy": 0.7647,
-        "macro_precision": 0.5833,
-        "macro_recall": 0.7619,
-        "macro_f1": 0.6154,
-        "f1": {
-          "support": 0.5,
-          "refute": 0.5,
-          "neutral": 0.8462
-        },
-        "confusion": [
-          [
-            1,
-            0,
-            0
-          ],
-          [
-            0,
-            1,
-            1
+            6
           ],
           [
             2,
             1,
+            1
+          ],
+          [
+            7,
+            9,
+            12
+          ]
+        ]
+      },
+      "pubmedbert": {
+        "n": 46,
+        "accuracy": 0.5652,
+        "macro_precision": 0.4193,
+        "macro_recall": 0.4048,
+        "macro_f1": 0.3983,
+        "f1": {
+          "support": 0.1905,
+          "refute": 0.2857,
+          "neutral": 0.7188
+        },
+        "confusion": [
+          [
+            2,
+            1,
             11
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            23
+          ]
+        ]
+      },
+      "pubmedbert_int8": {
+        "n": 46,
+        "accuracy": 0.587,
+        "macro_precision": 0.4552,
+        "macro_recall": 0.4286,
+        "macro_f1": 0.4295,
+        "f1": {
+          "support": 0.2727,
+          "refute": 0.2857,
+          "neutral": 0.7302
+        },
+        "confusion": [
+          [
+            3,
+            1,
+            10
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            4,
+            1,
+            23
           ]
         ]
       }
@@ -270,88 +276,206 @@
       },
       "feature_net": {
         "n": 588,
-        "accuracy": 0.5102,
-        "macro_precision": 0.5045,
-        "macro_recall": 0.503,
-        "macro_f1": 0.4959,
+        "accuracy": 0.5034,
+        "macro_precision": 0.4877,
+        "macro_recall": 0.4963,
+        "macro_f1": 0.4886,
         "f1": {
-          "support": 0.5424,
-          "refute": 0.4091,
-          "neutral": 0.5361
+          "support": 0.4596,
+          "refute": 0.4245,
+          "neutral": 0.5817
         },
         "confusion": [
           [
-            131,
-            44,
-            41
-          ],
-          [
-            45,
-            54,
-            23
-          ],
-          [
             91,
-            44,
-            115
+            51,
+            74
+          ],
+          [
+            31,
+            59,
+            32
+          ],
+          [
+            58,
+            46,
+            146
           ]
         ]
       },
       "pubmedbert": {
         "n": 588,
-        "accuracy": 0.8214,
-        "macro_precision": 0.8081,
-        "macro_recall": 0.7908,
-        "macro_f1": 0.7968,
+        "accuracy": 0.7993,
+        "macro_precision": 0.777,
+        "macro_recall": 0.7567,
+        "macro_f1": 0.7633,
         "f1": {
-          "support": 0.8158,
-          "refute": 0.6875,
-          "neutral": 0.8871
+          "support": 0.7972,
+          "refute": 0.6147,
+          "neutral": 0.8779
         },
         "confusion": [
           [
-            186,
-            16,
-            14
+            173,
+            22,
+            21
           ],
           [
-            33,
-            77,
-            12
+            32,
+            67,
+            23
           ],
           [
-            21,
-            9,
-            220
+            13,
+            7,
+            230
           ]
         ]
       },
       "pubmedbert_int8": {
         "n": 588,
-        "accuracy": 0.8095,
-        "macro_precision": 0.8017,
-        "macro_recall": 0.7751,
-        "macro_f1": 0.7828,
+        "accuracy": 0.7908,
+        "macro_precision": 0.7711,
+        "macro_recall": 0.7421,
+        "macro_f1": 0.7497,
         "f1": {
-          "support": 0.806,
-          "refute": 0.6667,
-          "neutral": 0.8758
+          "support": 0.7919,
+          "refute": 0.5865,
+          "neutral": 0.8707
         },
         "confusion": [
           [
-            189,
-            12,
-            15
+            175,
+            18,
+            23
           ],
           [
-            39,
-            72,
+            37,
+            61,
+            24
+          ],
+          [
+            14,
+            7,
+            229
+          ]
+        ]
+      }
+    },
+    "checklist": {
+      "always_neutral": {
+        "n": 30,
+        "accuracy": 0.3667,
+        "macro_precision": 0.1222,
+        "macro_recall": 0.3333,
+        "macro_f1": 0.1789,
+        "f1": {
+          "support": 0.0,
+          "refute": 0.0,
+          "neutral": 0.5366
+        },
+        "confusion": [
+          [
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
             11
+          ]
+        ]
+      },
+      "feature_net": {
+        "n": 30,
+        "accuracy": 0.4333,
+        "macro_precision": 0.4942,
+        "macro_recall": 0.4525,
+        "macro_f1": 0.4047,
+        "f1": {
+          "support": 0.4286,
+          "refute": 0.6316,
+          "neutral": 0.1538
+        },
+        "confusion": [
+          [
+            6,
+            2,
+            1
           ],
           [
-            25,
+            4,
+            6,
+            0
+          ],
+          [
+            9,
+            1,
+            1
+          ]
+        ]
+      },
+      "pubmedbert": {
+        "n": 30,
+        "accuracy": 0.9,
+        "macro_precision": 0.9091,
+        "macro_recall": 0.9091,
+        "macro_f1": 0.8982,
+        "f1": {
+          "support": 0.9,
+          "refute": 0.9524,
+          "neutral": 0.8421
+        },
+        "confusion": [
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
             10,
-            215
+            0
+          ],
+          [
+            2,
+            1,
+            8
+          ]
+        ]
+      },
+      "pubmedbert_int8": {
+        "n": 30,
+        "accuracy": 0.9,
+        "macro_precision": 0.9111,
+        "macro_recall": 0.9091,
+        "macro_f1": 0.8995,
+        "f1": {
+          "support": 0.9474,
+          "refute": 0.9091,
+          "neutral": 0.8421
+        },
+        "confusion": [
+          [
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0
+          ],
+          [
+            1,
+            2,
+            8
           ]
         ]
       }
@@ -360,20 +484,21 @@
   "history": [
     {
       "epoch": 1,
-      "loss": 0.6831373248611066,
-      "dev_macro_f1": 0.7589
+      "loss": 0.5652450696927046,
+      "dev_macro_f1": {
+        "HealthVer dev": 0.6809,
+        "SciFact val": 0.7676
+      }
     },
     {
       "epoch": 2,
-      "loss": 0.28146797709113225,
-      "dev_macro_f1": 0.79
-    },
-    {
-      "epoch": 3,
-      "loss": 0.1362078041809897,
-      "dev_macro_f1": 0.7925
+      "loss": 0.2669038818639334,
+      "dev_macro_f1": {
+        "HealthVer dev": 0.7226,
+        "SciFact val": 0.7939
+      }
     }
   ],
-  "train_minutes": 183.5,
+  "train_minutes": 58.8,
   "model_mb": 110.7
 }
