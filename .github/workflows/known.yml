@@ -1,0 +1,19 @@
+name: known claims
+# A two-minute check after every change to live mode, on claims with settled answers.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["claimcheck/live.py", "claimcheck/text.py"]
+
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q numpy onnxruntime "tokenizers>=0.20,<0.23"
+      - run: mkdir -p live-out && python -m training.evaluate_live --known --out live-out/known.json

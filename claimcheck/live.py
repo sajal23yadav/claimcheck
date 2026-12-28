@@ -3,7 +3,7 @@
     claim -> search PMC (NCBI E-utilities) -> read the full text of the best matches
           -> keep the sentences on topic -> judge each one -> weigh the papers
 
-NCBI allows three requests a second without a key. A claim costs two to four, spaced out here.
+NCBI allows three requests a second without a key. A claim costs three to six, spaced out here.
 """
 
 from __future__ import annotations
@@ -40,6 +40,10 @@ _STOP = set(
     them then there these they this those to use used using was were when which while who will with
     associated association related result results significant significantly level levels""".split()
 )
+# Reviews weigh many studies together, so they are searched for first and count for more.
+REVIEW = re.compile(r"systematic review|meta-?analys|cochrane|umbrella review", re.I)
+_REVIEW_QUERY = '("systematic review"[Title] OR "meta-analysis"[Title] OR "Cochrane Database Syst Rev"[Journal])'
+REVIEW_WEIGHT = 2.0
 _NOTICE = {"retraction", "correction", "expression-of-concern", "addendum"}
 
 
@@ -170,11 +174,16 @@ class LiveClaimCheck:
     def _find(self, claim: str) -> tuple[list[str], int]:
         ids: list[str] = []
         found = 0
+        for q in queries(claim)[:2]:
+            got, _ = self.source.search(f"({q}) AND {_REVIEW_QUERY}", self.max_papers // 2)
+            if got:
+                ids = got
+                break
         for q in queries(claim):
             got, count = self.source.search(q, self.max_papers)
             found = max(found, count)
             ids += [i for i in got if i not in ids]
-            if len(ids) >= self.max_papers // 2:
+            if len(ids) >= self.max_papers:
                 break
         return ids[: self.max_papers], found
 
@@ -185,25 +194,29 @@ class LiveClaimCheck:
             for p in passages(art):
                 if p.section_type == "methods":
                     continue
+                # A paper's own finding is in its abstract and conclusions. Introductions and
+                # discussions retell what other papers said, often ones that turned out wrong.
+                own = p.section_type == "abstract" or "conclu" in p.section.lower()
                 texts[p.passage_id] = p.text
                 for s in sentences(p.text):
                     if 6 <= len(s.split()) <= 90 and not is_background(s):
-                        pool.append((art, p, s, {stem(t) for t in tokens(s)}))
+                        pool.append((art, p, s, own, {stem(t) for t in tokens(s)}))
         want = {stem(t) for t in topic_terms(claim)}
         df = Counter(t for *_, toks in pool for t in toks & want)
         idf = {t: math.log(1 + len(pool) / (1 + df[t])) for t in want}
         total = sum(idf.values()) or 1.0
 
         scored = []
-        for art, p, s, toks in pool:
+        for art, p, s, own, toks in pool:
             cover = sum(idf[t] for t in toks & want) / total
             if cover >= 0.4:
-                bonus = 0.08 if p.section_type in ("abstract", "results") else 0.0
-                scored.append((cover + bonus, art, p, s))
+                scored.append((cover, art, p, s, own))
+        if sum(r[-1] for r in scored) >= 3:
+            scored = [r for r in scored if r[-1]]
         scored.sort(key=lambda r: -r[0])
 
         out, per, seen = [], Counter(), set()
-        for score, art, p, s in scored:
+        for score, art, p, s, _ in scored:
             key = (art.pmcid, s.lower())
             if per[art.pmcid] >= self.per_paper or key in seen:
                 continue  # overlapping passages repeat sentences
@@ -230,8 +243,10 @@ class LiveClaimCheck:
                 if ev.pmcid not in best or ev.score > best[ev.pmcid].score:
                     best[ev.pmcid] = ev
         votes = sorted(best.values(), key=lambda e: -e.score)
-        sup = sum(e.score for e in votes if e.stance == "support")
-        ref = sum(e.score for e in votes if e.stance == "refute")
+        weight = {e.pmcid: REVIEW_WEIGHT if REVIEW.search(e.title) else 1.0 for e in votes}
+        votes.sort(key=lambda e: (-weight[e.pmcid], -e.score))
+        sup = sum(e.score * weight[e.pmcid] for e in votes if e.stance == "support")
+        ref = sum(e.score * weight[e.pmcid] for e in votes if e.stance == "refute")
         name = self.judge.name
         if not votes:
             near = cands[:3]  # the most on-topic sentences; none was clear enough to take a side
@@ -244,7 +259,7 @@ class LiveClaimCheck:
             return Verdict(claim, Label.NOT_ENOUGH_EVIDENCE, 0.0, votes[:8], name, notes=note)
         label = Label.SUPPORTED if balance > 0 else Label.REFUTED
         win = "support" if balance > 0 else "refute"
-        votes.sort(key=lambda e: (e.stance != win, -e.score))
+        votes.sort(key=lambda e: (e.stance != win, -weight[e.pmcid], -e.score))
         confidence = votes[0].score * (1 + abs(balance)) / 2
         return Verdict(claim, label, confidence, votes[:8], backend=name)
 

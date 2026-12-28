@@ -81,6 +81,31 @@ KNOWN = {
 }
 
 
+# Written before the final version was built and scored once, after it was finished.
+FRESH = {
+    "Influenza vaccination reduces hospitalisation from influenza": "SUPPORTED",
+    "Insecticide-treated bed nets reduce child mortality from malaria": "SUPPORTED",
+    "Bariatric surgery induces remission of type 2 diabetes": "SUPPORTED",
+    "Helicobacter pylori infection increases the risk of gastric cancer": "SUPPORTED",
+    "Antiretroviral therapy reduces HIV transmission": "SUPPORTED",
+    "SGLT2 inhibitors reduce hospitalisation for heart failure": "SUPPORTED",
+    "Magnesium sulfate prevents seizures in pre-eclampsia": "SUPPORTED",
+    "Asbestos exposure causes mesothelioma": "SUPPORTED",
+    "Heavy alcohol consumption increases the risk of liver cirrhosis": "SUPPORTED",
+    "Aspirin reduces recurrent cardiovascular events": "SUPPORTED",
+    "Lopinavir-ritonavir reduces mortality in hospitalised COVID-19 patients": "REFUTED",
+    "Azithromycin reduces mortality in hospitalised COVID-19 patients": "REFUTED",
+    "Selenium supplements prevent prostate cancer": "REFUTED",
+    "Thimerosal in vaccines causes autism": "REFUTED",
+    "Arthroscopic surgery is better than placebo surgery for knee osteoarthritis": "REFUTED",
+    "B vitamin supplements reduce cardiovascular events": "REFUTED",
+    "Sugar causes hyperactivity in children": "REFUTED",
+    "Aspirin prevents dementia": "REFUTED",
+    "Multivitamin supplements reduce mortality": "REFUTED",
+    "Fluoride in drinking water causes cancer": "REFUTED",
+}
+
+
 class Recorder(LiveClaimCheck):
     """Keeps every judged sentence, so cut-offs can be compared without searching again."""
 
@@ -173,10 +198,11 @@ def main() -> None:
     ap.add_argument("--split", choices=["train", "dev"], default="dev")
     ap.add_argument("--n", type=int, default=0, help="score only N claims")
     ap.add_argument("--known", action="store_true", help="score 20 claims with settled answers")
+    ap.add_argument("--fresh", action="store_true", help="with --known, the untouched 20")
     ap.add_argument("--sweep", action="store_true", help="compare cut-offs instead of scoring")
     args = ap.parse_args()
     if args.known:
-        claims = list(KNOWN.items())
+        claims = list((FRESH if args.fresh else KNOWN).items())
     else:
         claims = labelled(scifact_raw(args.cache), args.split)
     if args.n:

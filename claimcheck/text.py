@@ -293,9 +293,16 @@ _BACKGROUND = re.compile(
 )
 
 
+_OPINION = re.compile(
+    r"\b(believe[sd]?|belief|perceiv\w+|perception|worr(y|ied)|surveyed|respondents|misinformation"
+    r"|likely to report)\b",
+    re.I,
+)
+
+
 def is_background(sentence: str) -> bool:
     """Says what was studied, used or measured, and reports no result."""
-    if states_an_aim(sentence):
+    if states_an_aim(sentence) or _OPINION.search(sentence):
         return True
     return bool(
         _BACKGROUND.search(sentence)
