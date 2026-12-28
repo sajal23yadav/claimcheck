@@ -271,3 +271,35 @@ def polarity(text: str) -> int:
     elif down > up:
         sign = -1
     return -sign if (sign and has_negation(text)) else sign
+
+
+# ---------------------------------------------------------------- background or finding?
+NO_EFFECT = re.compile(
+    r"\b(not|no|nor|without|ineffective|unaffected|unchanged|fail(s|ed)?|lack(s|ed)?|little)\b",
+    re.I,
+)
+_FINDING = re.compile(
+    r"\b(associat|correlat|effective|efficac|prevent|protect|benefi|caus|inhibit|block|linked|led to"
+    r"|result(s|ed)? in|show(s|ed|n)?\b|demonstrat|found|reveal|indicat|conclu|significan|surviv)",
+    re.I,
+)
+_BACKGROUND = re.compile(
+    r"\b(whether|widely|commonly|increasingly|frequently used|(has|have) been (used|studied|proposed"
+    r"|suggested|tested|investigated)|(is|are) (used|prescribed|being|under|currently)|ongoing|remains?"
+    r"|unknown|unclear|hypothes\w+|little is known|is an?|are among|were (recruited|enrolled|randomi[sz]ed"
+    r"|assigned|measured|recorded|collected|obtained|included|asked|followed|analy[sz]ed|identified)"
+    r"|we (measured|recorded|collected|enrolled|recruited|used|performed|searched|analy[sz]ed))\b",
+    re.I,
+)
+
+
+def is_background(sentence: str) -> bool:
+    """Says what was studied, used or measured, and reports no result."""
+    if states_an_aim(sentence):
+        return True
+    return bool(
+        _BACKGROUND.search(sentence)
+        and not _FINDING.search(sentence)
+        and not NO_EFFECT.search(sentence)
+        and polarity(sentence) == 0
+    )

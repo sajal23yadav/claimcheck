@@ -37,6 +37,8 @@ jobs:
           fi
       - name: Overlap between training and test sets
         run: python -m training.data | tee live-overlap.log
+      - name: Score claims with settled answers
+        run: python -m training.evaluate_live --known --out live-out/known.json | tee live-known.log
       - name: Score held-out pairs
         run: python -m training.score_pairs --out live-out/pairs.json | tee live-pairs.log
       - name: Choose the cut-offs on training claims
@@ -46,7 +48,7 @@ jobs:
       - name: Save the results in the repository
         run: |
           mkdir -p results/real
-          cp live-overlap.log live-pairs.log live-sweep.log live-score.log live-out/pairs.json live-out/sweep.json live-out/live.json results/real/
+          cp live-overlap.log live-pairs.log live-known.log live-sweep.log live-score.log live-out/pairs.json live-out/known.json live-out/sweep.json live-out/live.json results/real/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results/real && git commit -m "Live PubMed Central results" && git pull --rebase -X theirs && git push

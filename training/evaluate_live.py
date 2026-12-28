@@ -56,6 +56,31 @@ def summarise(rows: list[dict]) -> dict:
     return out
 
 
+# Claims where the evidence is overwhelming, half of them false. Written by hand, never trained on.
+KNOWN = {
+    "Smoking increases the risk of lung cancer": "SUPPORTED",
+    "Statins reduce LDL cholesterol": "SUPPORTED",
+    "Metformin lowers blood glucose in type 2 diabetes": "SUPPORTED",
+    "Folic acid supplementation prevents neural tube defects": "SUPPORTED",
+    "Regular exercise lowers blood pressure": "SUPPORTED",
+    "HPV vaccination prevents cervical precancer": "SUPPORTED",
+    "Obesity increases the risk of type 2 diabetes": "SUPPORTED",
+    "Dexamethasone reduces mortality in severe COVID-19": "SUPPORTED",
+    "Hand washing reduces diarrhoea": "SUPPORTED",
+    "Male circumcision reduces HIV acquisition": "SUPPORTED",
+    "Hydroxychloroquine reduces deaths from COVID-19": "REFUTED",
+    "The MMR vaccine causes autism": "REFUTED",
+    "Ivermectin reduces mortality from COVID-19": "REFUTED",
+    "Vitamin C prevents the common cold": "REFUTED",
+    "Antibiotics shorten the common cold": "REFUTED",
+    "Beta carotene supplements prevent lung cancer in smokers": "REFUTED",
+    "Homeopathy is more effective than placebo": "REFUTED",
+    "Mobile phone use causes brain tumours": "REFUTED",
+    "Vitamin E supplements prevent heart attacks": "REFUTED",
+    "Convalescent plasma reduces mortality in COVID-19": "REFUTED",
+}
+
+
 class Recorder(LiveClaimCheck):
     """Keeps every judged sentence, so cut-offs can be compared without searching again."""
 
@@ -125,7 +150,12 @@ def run(cc: LiveClaimCheck, claims: list[tuple[str, str]], name: str) -> list[di
                 "grounded": v.grounded,
                 "seconds": round(time.perf_counter() - t0, 2),
                 "evidence": [
-                    {"pmcid": e.pmcid, "stance": e.stance, "score": round(e.score, 3)}
+                    {
+                        "pmcid": e.pmcid,
+                        "stance": e.stance,
+                        "score": round(e.score, 3),
+                        **({"quote": e.quote} if name == "known" else {}),
+                    }
                     for e in v.evidence
                 ],
             }
@@ -142,9 +172,13 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=Path("artifacts/live.json"))
     ap.add_argument("--split", choices=["train", "dev"], default="dev")
     ap.add_argument("--n", type=int, default=0, help="score only N claims")
+    ap.add_argument("--known", action="store_true", help="score 20 claims with settled answers")
     ap.add_argument("--sweep", action="store_true", help="compare cut-offs instead of scoring")
     args = ap.parse_args()
-    claims = labelled(scifact_raw(args.cache), args.split)
+    if args.known:
+        claims = list(KNOWN.items())
+    else:
+        claims = labelled(scifact_raw(args.cache), args.split)
     if args.n:
         claims = random.Random(1).sample(claims, min(args.n, len(claims)))
     args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -153,10 +187,16 @@ def main() -> None:
         args.out.write_text(json.dumps(result, indent=2))
         return
     cc = LiveClaimCheck(TransformerJudge(args.model))
-    rows = run(cc, claims, args.split)
+    rows = run(cc, claims, "known" if args.known else args.split)
     summary = {"split": args.split, "date": time.strftime("%Y-%m-%d"), **summarise(rows)}
     args.out.write_text(json.dumps({"summary": summary, "rows": rows}, indent=2))
     print(json.dumps(summary, indent=2))
+    if args.known:
+        for r in rows:
+            mark = "ok   " if r["got"] == r["want"] else "none " if "NOT" in r["got"] else "WRONG"
+            print(f"  {mark} {r['got']:<20} {r['claim']}")
+            for e in r["evidence"][:3]:
+                print(f"          {e['stance']:<8}{e['score']:.2f}  {e['quote'][:170]}")
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@ import numpy as np
 
 from .chunking import passages
 from .ingest.jats import parse
-from .text import DOWN_STEMS, HEDGES, NEGATIONS, UP_STEMS, sentences, states_an_aim, stem, tokens
+from .text import DOWN_STEMS, HEDGES, NEGATIONS, UP_STEMS, is_background, sentences, stem, tokens
 from .verify.base import Evidence, Label, Verdict, check_grounding
 
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -187,7 +187,7 @@ class LiveClaimCheck:
                     continue
                 texts[p.passage_id] = p.text
                 for s in sentences(p.text):
-                    if 6 <= len(s.split()) <= 90 and not states_an_aim(s):
+                    if 6 <= len(s.split()) <= 90 and not is_background(s):
                         pool.append((art, p, s, {stem(t) for t in tokens(s)}))
         want = {stem(t) for t in topic_terms(claim)}
         df = Counter(t for *_, toks in pool for t in toks & want)

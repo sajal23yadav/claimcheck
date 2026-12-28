@@ -13,14 +13,13 @@ import io
 import json
 import math
 import random
-import re
 import tarfile
 import urllib.request
 from collections import Counter, defaultdict
 from pathlib import Path
 
 from claimcheck.live import CLASSES, topic_terms
-from claimcheck.text import polarity, states_an_aim, stem, tokens
+from claimcheck.text import NO_EFFECT, is_background, stem, tokens
 
 HEALTHVER = "https://raw.githubusercontent.com/sarrouti/HealthVer/master/data/healthver_{}.csv"
 SCIFACT = "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz"
@@ -87,37 +86,7 @@ def scifact(raw: dict, split: str, seed: int = 0) -> list[Pair]:
 # ---------------------------------------------------------------- lessons from the first model
 # It treated any on-topic sentence as proof ("Metformin is widely prescribed" supported "metformin
 # lowers glucose"). HealthVer's annotators were lenient about such sentences, and a few popular
-# claims appear dozens of times. The three functions below correct for that.
-
-_NO_EFFECT = re.compile(
-    r"\b(not|no|nor|without|ineffective|unaffected|unchanged|fail(s|ed)?|lack(s|ed)?|little)\b",
-    re.I,
-)
-_FINDING = re.compile(
-    r"\b(associat|correlat|effective|efficac|prevent|protect|benefi|caus|inhibit|block|linked|led to"
-    r"|result(s|ed)? in|show(s|ed|n)?\b|demonstrat|found|reveal|indicat|conclu|significan|surviv)",
-    re.I,
-)
-_BACKGROUND = re.compile(
-    r"\b(whether|widely|commonly|increasingly|frequently used|(has|have) been (used|studied|proposed"
-    r"|suggested|tested|investigated)|(is|are) (used|prescribed|being|under|currently)|ongoing|remains?"
-    r"|unknown|unclear|hypothes\w+|little is known|is an?|are among|were (recruited|enrolled|randomi[sz]ed"
-    r"|assigned|measured|recorded|collected|obtained|included|asked|followed|analy[sz]ed|identified)"
-    r"|we (measured|recorded|collected|enrolled|recruited|used|performed|searched|analy[sz]ed))\b",
-    re.I,
-)
-
-
-def is_background(sentence: str) -> bool:
-    """Says what was studied, used or measured, and reports no result."""
-    if states_an_aim(sentence):
-        return True
-    return bool(
-        _BACKGROUND.search(sentence)
-        and not _FINDING.search(sentence)
-        and not _NO_EFFECT.search(sentence)
-        and polarity(sentence) == 0
-    )
+# claims appear dozens of times. The functions below, and `is_background`, correct for that.
 
 
 def cap_per_claim(pairs: list[Pair], n: int, seed: int = 0) -> list[Pair]:
@@ -168,7 +137,7 @@ def mirrored(pairs: list[Pair]) -> list[Pair]:
     for claim, sentence, y in pairs:
         words = claim.split()
         at = [i for i, w in enumerate(words) if w.lower().strip(".,") in _SWAP]
-        if y == 0 and len(at) == 1 and not _NO_EFFECT.search(claim):
+        if y == 0 and len(at) == 1 and not NO_EFFECT.search(claim):
             w = words[at[0]].lower().strip(".,")
             words[at[0]] = words[at[0]].lower().replace(w, _SWAP[w])
             out.append((" ".join(words), sentence, 1))
