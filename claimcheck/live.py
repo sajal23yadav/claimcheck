@@ -175,9 +175,11 @@ class LiveClaimCheck:
         ids: list[str] = []
         found = 0
         for q in queries(claim)[:2]:
-            got, _ = self.source.search(f"({q}) AND {_REVIEW_QUERY}", self.max_papers // 2)
+            got, _ = self.source.search(f"({q}) AND {_REVIEW_QUERY}", 20)
             if got:
-                ids = got
+                # Later reviews replace earlier ones. PMC numbers papers as they arrive, so the
+                # highest numbers among the 20 most relevant are the newest.
+                ids = sorted(got, key=int, reverse=True)[: self.max_papers // 2]
                 break
         for q in queries(claim):
             got, count = self.source.search(q, self.max_papers)
