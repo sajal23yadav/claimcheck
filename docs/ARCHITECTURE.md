@@ -14,19 +14,23 @@ quote check.
 **Search.** NCBI's E-utilities, strict first: every topic word in the title or
 abstract, then anywhere in the paper, then the subject plus any of the rest.
 Direction words ("reduces", "increases") are left out of the query. Searching for
-"zinc lowers glucose" would hide the papers that found it doesn't.
+"zinc lowers glucose" would hide the papers that found it doesn't. Systematic reviews are
+searched for first, and the newest six of the 20 most relevant go to the front.
 
 **Read.** One request returns the full text of the 12 best matches. Retraction
-notices and retracted papers are dropped, and methods sections are skipped. The
-32 sentences covering most of the claim's topic words go on, at most five a paper.
+notices and retracted papers are dropped, and methods sections are skipped.
+Only abstracts and conclusions vote when there are enough of them, because
+introductions retell other papers. Background sentences ("X is widely used") are
+dropped, and so are papers that never name the claim's subject. The 32 sentences covering most of the claim's topic words go on, at most five a paper.
 
 **Judge.** PubMedBERT was pretrained on PubMed abstracts and PubMed Central full
 text. `training/finetune.py` teaches it to label a (claim, sentence) pair as
-support, refute or neutral, on pairs labelled by people. It is exported to int8
+support, refute or neutral, on pairs labelled by people, plus real background
+sentences labelled neutral. It is exported to int8
 ONNX so the site needs neither a GPU nor PyTorch.
 
 **Weigh.** One vote per paper, using its clearest sentence, so a paper that repeats
-its finding in three sections doesn't count three times. If the two sides are
+its finding in three sections doesn't count three times. Reviews count double. If the two sides are
 close, the answer is "no clear answer" with both sides shown.
 
 **Training runs on GitHub Actions**, not on anyone's laptop. The workflow scores
