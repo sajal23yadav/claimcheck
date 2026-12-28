@@ -1,117 +1,117 @@
 {
   "claims": 200,
   "best": {
-    "threshold": 0.6,
-    "margin": 0.0,
-    "answer_rate": 0.0,
-    "correct_when_answered": 0.0,
-    "net": 0.0
+    "threshold": 0.8,
+    "margin": 0.25,
+    "answer_rate": 0.75,
+    "correct_when_answered": 0.92,
+    "net": 0.63
   },
   "table": [
     {
       "threshold": 0.5,
       "margin": 0.0,
-      "answer_rate": 0.885,
-      "correct_when_answered": 0.299,
-      "net": -0.355
+      "answer_rate": 0.77,
+      "correct_when_answered": 0.903,
+      "net": 0.62
     },
     {
       "threshold": 0.5,
       "margin": 0.25,
-      "answer_rate": 0.885,
-      "correct_when_answered": 0.299,
-      "net": -0.355
+      "answer_rate": 0.75,
+      "correct_when_answered": 0.913,
+      "net": 0.62
     },
     {
       "threshold": 0.5,
       "margin": 0.5,
-      "answer_rate": 0.885,
-      "correct_when_answered": 0.299,
-      "net": -0.355
+      "answer_rate": 0.73,
+      "correct_when_answered": 0.918,
+      "net": 0.61
     },
     {
       "threshold": 0.6,
       "margin": 0.0,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.77,
+      "correct_when_answered": 0.903,
+      "net": 0.62
     },
     {
       "threshold": 0.6,
       "margin": 0.25,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.75,
+      "correct_when_answered": 0.913,
+      "net": 0.62
     },
     {
       "threshold": 0.6,
       "margin": 0.5,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.735,
+      "correct_when_answered": 0.918,
+      "net": 0.615
     },
     {
       "threshold": 0.7,
       "margin": 0.0,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.77,
+      "correct_when_answered": 0.903,
+      "net": 0.62
     },
     {
       "threshold": 0.7,
       "margin": 0.25,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.755,
+      "correct_when_answered": 0.914,
+      "net": 0.625
     },
     {
       "threshold": 0.7,
       "margin": 0.5,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.735,
+      "correct_when_answered": 0.918,
+      "net": 0.615
     },
     {
       "threshold": 0.8,
       "margin": 0.0,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.765,
+      "correct_when_answered": 0.908,
+      "net": 0.625
     },
     {
       "threshold": 0.8,
       "margin": 0.25,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.75,
+      "correct_when_answered": 0.92,
+      "net": 0.63
     },
     {
       "threshold": 0.8,
       "margin": 0.5,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.72,
+      "correct_when_answered": 0.931,
+      "net": 0.62
     },
     {
       "threshold": 0.9,
       "margin": 0.0,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.76,
+      "correct_when_answered": 0.914,
+      "net": 0.63
     },
     {
       "threshold": 0.9,
       "margin": 0.25,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.74,
+      "correct_when_answered": 0.926,
+      "net": 0.63
     },
     {
       "threshold": 0.9,
       "margin": 0.5,
-      "answer_rate": 0.0,
-      "correct_when_answered": 0.0,
-      "net": 0.0
+      "answer_rate": 0.715,
+      "correct_when_answered": 0.93,
+      "net": 0.615
     }
   ]
 }

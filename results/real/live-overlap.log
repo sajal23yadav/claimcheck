@@ -1,0 +1,6 @@
+HealthVer test    1823 pairs    230 claims  {'neutral': 727, 'support': 671, 'refute': 425}
+    pairs whose claim is also in a training file: 6 of 1823
+    pairs whose sentence is also in a training file: 1806 of 1823
+SciFact dev        588 pairs    300 claims  {'neutral': 250, 'support': 216, 'refute': 122}
+    pairs whose claim is also in a training file: 4 of 588
+    pairs whose sentence is also in a training file: 251 of 588
