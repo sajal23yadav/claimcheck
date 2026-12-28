@@ -11,14 +11,13 @@ requires-python = ">=3.11"
 dependencies = [
   "numpy>=1.26", "pandas>=2.1", "pyarrow>=14", "scikit-learn>=1.3",
   "torch>=2.1", "fastapi>=0.110", "uvicorn>=0.27", "pydantic>=2.5", "httpx>=0.26",
-  "onnxruntime>=1.20", "tokenizers>=0.20,<0.23",
 ]
 
 [tool.setuptools.packages.find]
 include = ["claimcheck*"]
 
 [tool.setuptools.package-data]
-claimcheck = ["service/*.html"]
+claimcheck = ["service/index.html"]
 
 [project.scripts]
 claimcheck = "claimcheck.cli:main"

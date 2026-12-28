@@ -42,8 +42,7 @@ _ABBREV = {
 }
 _SENT_END = re.compile(r"(?<=[.!?])[\"')\]]*\s+")
 _WS = re.compile(r"\s+")
-# "[12, 14-16]", and the "[,]" or "( ; )" left behind once the reference links are removed.
-_CITATION = re.compile(r"\[\s*\d+(?:\s*[-,–]\s*\d+)*\s*\]|[\[(][\s,;–-]*[\])]")
+_CITATION = re.compile(r"\[\s*\d+(?:\s*[-,–]\s*\d+)*\s*\]")
 _TOKEN = re.compile(r"[a-z0-9][a-z0-9\-']*")
 
 NEGATIONS = {
@@ -121,8 +120,7 @@ def normalise(text: str) -> str:
     """NFKC-normalise, strip bracketed citation markers, collapse whitespace."""
     text = unicodedata.normalize("NFKC", text or "")
     text = _CITATION.sub(" ", text)
-    text = _WS.sub(" ", text)
-    return re.sub(r" ([.,;])(?= |$)", r"\1", text).strip()  # "effect [12] ." -> "effect."
+    return _WS.sub(" ", text).strip()
 
 
 def sentences(text: str) -> list[str]:
@@ -163,7 +161,6 @@ def numbers(text: str) -> list[float]:
 
 _AIM = re.compile(
     r"\b(test|investigat|examin|assess|evaluat|ask|explor|determin|stud(y|i))\w*\s+(whether|if|the effects?)\b"
-    r"|^(\w+:\s*)?to (test|investigate|examine|assess|evaluate|explore|determine|compare|study)\b"
     r"|\b(aim(ed|s)?|sought|objective|purpose)\b[^.]*\bto\b",
     re.I,
 )
@@ -271,42 +268,3 @@ def polarity(text: str) -> int:
     elif down > up:
         sign = -1
     return -sign if (sign and has_negation(text)) else sign
-
-
-# ---------------------------------------------------------------- background or finding?
-NO_EFFECT = re.compile(
-    r"\b(not|no|nor|without|ineffective|unaffected|unchanged|fail(s|ed)?|lack(s|ed)?|little)\b",
-    re.I,
-)
-_FINDING = re.compile(
-    r"\b(associat|correlat|effective|efficac|prevent|protect|benefi|caus|inhibit|block|linked|led to"
-    r"|result(s|ed)? in|show(s|ed|n)?\b|demonstrat|found|reveal|indicat|conclu|significan|surviv)",
-    re.I,
-)
-_BACKGROUND = re.compile(
-    r"\b(whether|widely|commonly|increasingly|frequently used|(has|have) been (used|studied|proposed"
-    r"|suggested|tested|investigated)|(is|are) (used|prescribed|being|under|currently)|ongoing|remains?"
-    r"|unknown|unclear|hypothes\w+|little is known|is an?|are among|were (recruited|enrolled|randomi[sz]ed"
-    r"|assigned|measured|recorded|collected|obtained|included|asked|followed|analy[sz]ed|identified)"
-    r"|we (measured|recorded|collected|enrolled|recruited|used|performed|searched|analy[sz]ed))\b",
-    re.I,
-)
-
-
-_OPINION = re.compile(
-    r"\b(believe[sd]?|belief|perceiv\w+|perception|worr(y|ied)|surveyed|respondents|misinformation"
-    r"|likely to report)\b",
-    re.I,
-)
-
-
-def is_background(sentence: str) -> bool:
-    """Says what was studied, used or measured, and reports no result."""
-    if states_an_aim(sentence) or _OPINION.search(sentence):
-        return True
-    return bool(
-        _BACKGROUND.search(sentence)
-        and not _FINDING.search(sentence)
-        and not NO_EFFECT.search(sentence)
-        and polarity(sentence) == 0
-    )

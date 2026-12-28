@@ -4,8 +4,3 @@ __pycache__/
 *.pyc
 .pytest_cache/
 .venv/
-artifacts/
-/artifacts-*.log
-smoke/
-live-out/
-/live-*.log

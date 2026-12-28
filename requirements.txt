@@ -10,11 +10,6 @@ fastapi>=0.110
 uvicorn>=0.27
 pydantic>=2.5
 
-# PubMedBERT judge (onnx itself is only for training and its tests)
-onnxruntime>=1.20
-onnx>=1.16
-tokenizers>=0.20,<0.23
-
 # LLM backend (optional at runtime; required for --backend llm)
 httpx>=0.26
 
