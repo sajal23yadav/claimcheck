@@ -1,21 +1,21 @@
-  dev 25/188  {'claims': 25, 'answered': 20, 'answer_rate': 0.8, 'correct_when_answered': 0.7, 'correct_overall': 0.56, 'no_papers': 0, 'quotes_verified': 1.0, 'latency_p50_s': 2.15, 'correct_when_answered_supported': 0.8462, 'correct_when_answered_refuted': 0.4286}
-  dev 50/188  {'claims': 50, 'answered': 37, 'answer_rate': 0.74, 'correct_when_answered': 0.7297, 'correct_overall': 0.54, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 2.65, 'correct_when_answered_supported': 0.8636, 'correct_when_answered_refuted': 0.5333}
-  dev 75/188  {'claims': 75, 'answered': 54, 'answer_rate': 0.72, 'correct_when_answered': 0.7593, 'correct_overall': 0.5467, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 2.96, 'correct_when_answered_supported': 0.8571, 'correct_when_answered_refuted': 0.5789}
-  dev 100/188  {'claims': 100, 'answered': 68, 'answer_rate': 0.68, 'correct_when_answered': 0.75, 'correct_overall': 0.51, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 3.26, 'correct_when_answered_supported': 0.8605, 'correct_when_answered_refuted': 0.56}
-  dev 125/188  {'claims': 125, 'answered': 86, 'answer_rate': 0.688, 'correct_when_answered': 0.7442, 'correct_overall': 0.512, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.33, 'correct_when_answered_supported': 0.8704, 'correct_when_answered_refuted': 0.5312}
-  dev 150/188  {'claims': 150, 'answered': 105, 'answer_rate': 0.7, 'correct_when_answered': 0.781, 'correct_overall': 0.5467, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.54, 'correct_when_answered_supported': 0.8955, 'correct_when_answered_refuted': 0.5789}
-  dev 175/188  {'claims': 175, 'answered': 124, 'answer_rate': 0.7086, 'correct_when_answered': 0.7823, 'correct_overall': 0.5543, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 3.5, 'correct_when_answered_supported': 0.8902, 'correct_when_answered_refuted': 0.5714}
+  dev 25/188  {'claims': 25, 'answered': 16, 'answer_rate': 0.64, 'correct_when_answered': 0.75, 'correct_overall': 0.48, 'no_papers': 0, 'quotes_verified': 1.0, 'latency_p50_s': 1.55, 'correct_when_answered_supported': 0.9, 'correct_when_answered_refuted': 0.5}
+  dev 50/188  {'claims': 50, 'answered': 32, 'answer_rate': 0.64, 'correct_when_answered': 0.75, 'correct_overall': 0.48, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 1.58, 'correct_when_answered_supported': 0.8947, 'correct_when_answered_refuted': 0.5385}
+  dev 75/188  {'claims': 75, 'answered': 48, 'answer_rate': 0.64, 'correct_when_answered': 0.8125, 'correct_overall': 0.52, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 1.62, 'correct_when_answered_supported': 0.9032, 'correct_when_answered_refuted': 0.6471}
+  dev 100/188  {'claims': 100, 'answered': 62, 'answer_rate': 0.62, 'correct_when_answered': 0.7903, 'correct_overall': 0.49, 'no_papers': 2, 'quotes_verified': 1.0, 'latency_p50_s': 1.66, 'correct_when_answered_supported': 0.8718, 'correct_when_answered_refuted': 0.6522}
+  dev 125/188  {'claims': 125, 'answered': 79, 'answer_rate': 0.632, 'correct_when_answered': 0.7722, 'correct_overall': 0.488, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 1.7, 'correct_when_answered_supported': 0.88, 'correct_when_answered_refuted': 0.5862}
+  dev 150/188  {'claims': 150, 'answered': 96, 'answer_rate': 0.64, 'correct_when_answered': 0.7812, 'correct_overall': 0.5, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 1.71, 'correct_when_answered_supported': 0.8889, 'correct_when_answered_refuted': 0.5758}
+  dev 175/188  {'claims': 175, 'answered': 114, 'answer_rate': 0.6514, 'correct_when_answered': 0.7895, 'correct_overall': 0.5143, 'no_papers': 3, 'quotes_verified': 1.0, 'latency_p50_s': 1.7, 'correct_when_answered_supported': 0.8974, 'correct_when_answered_refuted': 0.5556}
 {
   "split": "dev",
   "date": "2026-12-28",
   "claims": 188,
-  "answered": 133,
-  "answer_rate": 0.7074,
-  "correct_when_answered": 0.797,
-  "correct_overall": 0.5638,
+  "answered": 125,
+  "answer_rate": 0.6649,
+  "correct_when_answered": 0.784,
+  "correct_overall": 0.5213,
   "no_papers": 3,
   "quotes_verified": 1.0,
-  "latency_p50_s": 3.45,
-  "correct_when_answered_supported": 0.8977,
-  "correct_when_answered_refuted": 0.6
+  "latency_p50_s": 1.71,
+  "correct_when_answered_supported": 0.881,
+  "correct_when_answered_refuted": 0.5854
 }

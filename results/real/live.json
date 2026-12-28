@@ -3,31 +3,41 @@
     "split": "dev",
     "date": "2026-12-28",
     "claims": 188,
-    "answered": 133,
-    "answer_rate": 0.7074,
-    "correct_when_answered": 0.797,
-    "correct_overall": 0.5638,
+    "answered": 125,
+    "answer_rate": 0.6649,
+    "correct_when_answered": 0.784,
+    "correct_overall": 0.5213,
     "no_papers": 3,
     "quotes_verified": 1.0,
-    "latency_p50_s": 3.45,
-    "correct_when_answered_supported": 0.8977,
-    "correct_when_answered_refuted": 0.6
+    "latency_p50_s": 1.71,
+    "correct_when_answered_supported": 0.881,
+    "correct_when_answered_refuted": 0.5854
   },
   "rows": [
     {
       "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 79882,
       "grounded": true,
-      "seconds": 3.17,
+      "seconds": 2.57,
       "evidence": [
         {
           "pmcid": "PMC10942501",
-          "stance": "support",
-          "score": 0.917
+          "stance": "neutral",
+          "score": 0.816
+        },
+        {
+          "pmcid": "PMC4411285",
+          "stance": "neutral",
+          "score": 0.993
+        },
+        {
+          "pmcid": "PMC4411285",
+          "stance": "neutral",
+          "score": 0.91
         }
       ]
     },
@@ -39,7 +49,7 @@
       "papers": 12,
       "found": 3510,
       "grounded": true,
-      "seconds": 2.0,
+      "seconds": 1.19,
       "evidence": []
     },
     {
@@ -50,12 +60,12 @@
       "papers": 12,
       "found": 5483944,
       "grounded": true,
-      "seconds": 6.42,
+      "seconds": 4.29,
       "evidence": [
         {
           "pmcid": "PMC2267813",
           "stance": "support",
-          "score": 0.926
+          "score": 0.907
         }
       ]
     },
@@ -67,27 +77,22 @@
       "papers": 12,
       "found": 126,
       "grounded": true,
-      "seconds": 2.06,
+      "seconds": 1.63,
       "evidence": [
         {
           "pmcid": "PMC3157369",
           "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC3988046",
-          "stance": "support",
-          "score": 0.912
-        },
-        {
-          "pmcid": "PMC3722129",
-          "stance": "support",
-          "score": 0.864
+          "score": 0.925
         },
         {
           "pmcid": "PMC305349",
           "stance": "support",
-          "score": 0.828
+          "score": 0.834
+        },
+        {
+          "pmcid": "PMC3988046",
+          "stance": "support",
+          "score": 0.821
         }
       ]
     },
@@ -99,32 +104,27 @@
       "papers": 12,
       "found": 347,
       "grounded": true,
-      "seconds": 1.84,
+      "seconds": 1.8,
       "evidence": [
-        {
-          "pmcid": "PMC9645528",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC7668262",
           "stance": "support",
-          "score": 0.998
+          "score": 0.983
+        },
+        {
+          "pmcid": "PMC9645528",
+          "stance": "support",
+          "score": 0.98
         },
         {
           "pmcid": "PMC8482068",
           "stance": "support",
-          "score": 0.998
+          "score": 0.978
         },
         {
           "pmcid": "PMC7827160",
           "stance": "support",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC4482082",
-          "stance": "support",
-          "score": 0.802
+          "score": 0.977
         }
       ]
     },
@@ -136,32 +136,17 @@
       "papers": 12,
       "found": 6276,
       "grounded": true,
-      "seconds": 5.15,
+      "seconds": 2.99,
       "evidence": [
-        {
-          "pmcid": "PMC4520766",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC6996854",
           "stance": "support",
-          "score": 0.998
+          "score": 0.984
         },
         {
-          "pmcid": "PMC5308622",
-          "stance": "support",
-          "score": 0.985
-        },
-        {
-          "pmcid": "PMC12776557",
+          "pmcid": "PMC4520766",
           "stance": "support",
           "score": 0.978
-        },
-        {
-          "pmcid": "PMC11601838",
-          "stance": "support",
-          "score": 0.94
         }
       ]
     },
@@ -173,47 +158,47 @@
       "papers": 12,
       "found": 3434,
       "grounded": true,
-      "seconds": 2.09,
+      "seconds": 2.27,
       "evidence": [
-        {
-          "pmcid": "PMC6041567",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC5584688",
           "stance": "support",
-          "score": 0.999
+          "score": 0.985
         },
         {
           "pmcid": "PMC5403634",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2692456",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.982
         },
         {
           "pmcid": "PMC2816658",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5074575",
-          "stance": "support",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC4686173",
-          "stance": "support",
           "score": 0.977
+        },
+        {
+          "pmcid": "PMC6041567",
+          "stance": "support",
+          "score": 0.975
+        },
+        {
+          "pmcid": "PMC2692456",
+          "stance": "support",
+          "score": 0.951
+        },
+        {
+          "pmcid": "PMC7357771",
+          "stance": "support",
+          "score": 0.905
         },
         {
           "pmcid": "PMC6205661",
           "stance": "support",
-          "score": 0.974
+          "score": 0.857
+        },
+        {
+          "pmcid": "PMC4686173",
+          "stance": "support",
+          "score": 0.85
         }
       ]
     },
@@ -225,47 +210,47 @@
       "papers": 12,
       "found": 1264,
       "grounded": true,
-      "seconds": 2.72,
+      "seconds": 1.85,
       "evidence": [
-        {
-          "pmcid": "PMC12533427",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5403634",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC2816658",
           "stance": "support",
-          "score": 0.999
+          "score": 0.986
         },
         {
-          "pmcid": "PMC4070403",
+          "pmcid": "PMC12533427",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3675199",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5438695",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.984
         },
         {
           "pmcid": "PMC4747411",
           "stance": "support",
-          "score": 0.999
+          "score": 0.984
+        },
+        {
+          "pmcid": "PMC5438695",
+          "stance": "support",
+          "score": 0.982
+        },
+        {
+          "pmcid": "PMC3675199",
+          "stance": "support",
+          "score": 0.982
+        },
+        {
+          "pmcid": "PMC4070403",
+          "stance": "support",
+          "score": 0.981
+        },
+        {
+          "pmcid": "PMC5403634",
+          "stance": "support",
+          "score": 0.98
         },
         {
           "pmcid": "PMC7357771",
           "stance": "support",
-          "score": 0.998
+          "score": 0.98
         }
       ]
     },
@@ -277,22 +262,22 @@
       "papers": 12,
       "found": 1274,
       "grounded": true,
-      "seconds": 2.07,
+      "seconds": 1.9,
       "evidence": [
         {
           "pmcid": "PMC6863977",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.985
         },
         {
           "pmcid": "PMC11084091",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.94
         },
         {
           "pmcid": "PMC7364262",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.87
         }
       ]
     },
@@ -304,7 +289,7 @@
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 2.15,
+      "seconds": 1.52,
       "evidence": []
     },
     {
@@ -315,48 +300,43 @@
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 4.11,
+      "seconds": 1.36,
       "evidence": []
     },
     {
       "claim": "Activation of PPM1D suppresses p53 function.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 1507,
       "grounded": true,
-      "seconds": 2.44,
+      "seconds": 1.48,
       "evidence": [
-        {
-          "pmcid": "PMC8582939",
-          "stance": "refute",
-          "score": 0.995
-        },
         {
           "pmcid": "PMC9715646",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.968
+        },
+        {
+          "pmcid": "PMC8582939",
+          "stance": "refute",
+          "score": 0.945
+        },
+        {
+          "pmcid": "PMC2602757",
+          "stance": "support",
+          "score": 0.929
         },
         {
           "pmcid": "PMC5342503",
           "stance": "refute",
-          "score": 0.985
-        },
-        {
-          "pmcid": "PMC2602757",
-          "stance": "refute",
-          "score": 0.949
+          "score": 0.87
         },
         {
           "pmcid": "PMC4073211",
           "stance": "support",
-          "score": 0.871
-        },
-        {
-          "pmcid": "PMC7375723",
-          "stance": "support",
-          "score": 0.851
+          "score": 0.865
         }
       ]
     },
@@ -368,97 +348,102 @@
       "papers": 6,
       "found": 6,
       "grounded": true,
-      "seconds": 1.84,
+      "seconds": 1.0,
       "evidence": []
     },
     {
       "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 32188,
       "grounded": true,
-      "seconds": 2.45,
+      "seconds": 1.33,
       "evidence": [
         {
           "pmcid": "PMC7097578",
-          "stance": "refute",
-          "score": 0.896
+          "stance": "neutral",
+          "score": 0.999
+        },
+        {
+          "pmcid": "PMC7097578",
+          "stance": "neutral",
+          "score": 0.998
+        },
+        {
+          "pmcid": "PMC7097578",
+          "stance": "neutral",
+          "score": 0.665
         }
       ]
     },
     {
       "claim": "Anthrax spores can be disposed of easily after they are dispersed.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 104,
       "grounded": true,
-      "seconds": 2.05,
+      "seconds": 1.46,
       "evidence": [
         {
-          "pmcid": "PMC10142851",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
           "pmcid": "PMC7152118",
-          "stance": "support",
-          "score": 0.982
+          "stance": "neutral",
+          "score": 0.955
         },
         {
           "pmcid": "PMC13230750",
-          "stance": "support",
-          "score": 0.967
+          "stance": "neutral",
+          "score": 0.409
         }
       ]
     },
     {
       "claim": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 11828,
       "grounded": true,
-      "seconds": 1.95,
+      "seconds": 1.55,
       "evidence": [
         {
-          "pmcid": "PMC3950275",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4863611",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
           "pmcid": "PMC8298451",
-          "stance": "support",
-          "score": 0.987
-        },
-        {
-          "pmcid": "PMC4502226",
-          "stance": "support",
-          "score": 0.978
-        },
-        {
-          "pmcid": "PMC3468616",
-          "stance": "support",
-          "score": 0.818
-        },
-        {
-          "pmcid": "PMC6764671",
           "stance": "refute",
-          "score": 0.989
+          "score": 0.941
+        },
+        {
+          "pmcid": "PMC3950275",
+          "stance": "refute",
+          "score": 0.94
         },
         {
           "pmcid": "PMC12806537",
           "stance": "refute",
-          "score": 0.768
+          "score": 0.905
+        },
+        {
+          "pmcid": "PMC4790290",
+          "stance": "refute",
+          "score": 0.826
+        },
+        {
+          "pmcid": "PMC4863611",
+          "stance": "refute",
+          "score": 0.74
+        },
+        {
+          "pmcid": "PMC6764671",
+          "stance": "refute",
+          "score": 0.738
+        },
+        {
+          "pmcid": "PMC3468616",
+          "stance": "refute",
+          "score": 0.707
         }
       ]
     },
@@ -470,22 +455,17 @@
       "papers": 12,
       "found": 1667,
       "grounded": true,
-      "seconds": 1.75,
+      "seconds": 1.1,
       "evidence": [
         {
           "pmcid": "PMC3775764",
           "stance": "support",
-          "score": 0.999
+          "score": 0.983
         },
         {
           "pmcid": "PMC2887494",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8294654",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.98
         }
       ]
     },
@@ -497,22 +477,27 @@
       "papers": 12,
       "found": 37892,
       "grounded": true,
-      "seconds": 1.97,
+      "seconds": 1.86,
       "evidence": [
         {
           "pmcid": "PMC13734443",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.934
         },
         {
           "pmcid": "PMC7812024",
           "stance": "refute",
-          "score": 0.987
+          "score": 0.92
+        },
+        {
+          "pmcid": "PMC2714574",
+          "stance": "refute",
+          "score": 0.906
         },
         {
           "pmcid": "PMC3278101",
           "stance": "refute",
-          "score": 0.946
+          "score": 0.786
         }
       ]
     },
@@ -524,27 +509,22 @@
       "papers": 12,
       "found": 37892,
       "grounded": true,
-      "seconds": 3.61,
+      "seconds": 1.71,
       "evidence": [
         {
           "pmcid": "PMC13734443",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3278101",
-          "stance": "support",
-          "score": 0.996
+          "score": 0.984
         },
         {
           "pmcid": "PMC7812024",
           "stance": "support",
-          "score": 0.993
+          "score": 0.964
         },
         {
           "pmcid": "PMC6596940",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.924
         }
       ]
     },
@@ -556,22 +536,22 @@
       "papers": 12,
       "found": 1039260,
       "grounded": true,
-      "seconds": 9.29,
+      "seconds": 7.07,
       "evidence": [
         {
           "pmcid": "PMC4242838",
           "stance": "support",
-          "score": 0.999
+          "score": 0.985
         },
         {
           "pmcid": "PMC9425182",
           "stance": "support",
-          "score": 0.999
+          "score": 0.984
         },
         {
           "pmcid": "PMC10006204",
           "stance": "support",
-          "score": 0.998
+          "score": 0.976
         }
       ]
     },
@@ -583,12 +563,12 @@
       "papers": 12,
       "found": 9905,
       "grounded": true,
-      "seconds": 2.29,
+      "seconds": 1.41,
       "evidence": [
         {
           "pmcid": "PMC12648902",
           "stance": "neutral",
-          "score": 0.629
+          "score": 0.573
         }
       ]
     },
@@ -600,27 +580,22 @@
       "papers": 12,
       "found": 258,
       "grounded": true,
-      "seconds": 3.82,
+      "seconds": 1.44,
       "evidence": [
-        {
-          "pmcid": "PMC13002701",
-          "stance": "support",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC4738154",
           "stance": "support",
-          "score": 0.989
+          "score": 0.956
+        },
+        {
+          "pmcid": "PMC13002701",
+          "stance": "support",
+          "score": 0.923
         },
         {
           "pmcid": "PMC8329114",
           "stance": "support",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC13554471",
-          "stance": "support",
-          "score": 0.841
+          "score": 0.794
         }
       ]
     },
@@ -632,17 +607,17 @@
       "papers": 12,
       "found": 866,
       "grounded": true,
-      "seconds": 1.9,
+      "seconds": 1.29,
       "evidence": [
         {
           "pmcid": "PMC5815241",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.985
         },
         {
           "pmcid": "PMC7245776",
           "stance": "refute",
-          "score": 0.825
+          "score": 0.893
         }
       ]
     },
@@ -654,17 +629,17 @@
       "papers": 12,
       "found": 400,
       "grounded": true,
-      "seconds": 2.15,
+      "seconds": 1.22,
       "evidence": [
         {
           "pmcid": "PMC4273432",
           "stance": "support",
-          "score": 0.999
+          "score": 0.978
         },
         {
           "pmcid": "PMC7923637",
           "stance": "support",
-          "score": 0.999
+          "score": 0.931
         }
       ]
     },
@@ -676,17 +651,12 @@
       "papers": 12,
       "found": 7275,
       "grounded": true,
-      "seconds": 3.52,
+      "seconds": 1.57,
       "evidence": [
         {
           "pmcid": "PMC5738793",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5689202",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.825
         }
       ]
     },
@@ -698,12 +668,12 @@
       "papers": 12,
       "found": 82810,
       "grounded": true,
-      "seconds": 3.07,
+      "seconds": 1.1,
       "evidence": [
         {
           "pmcid": "PMC3718786",
           "stance": "neutral",
-          "score": 0.98
+          "score": 0.96
         },
         {
           "pmcid": "PMC11157169",
@@ -713,7 +683,7 @@
         {
           "pmcid": "PMC5390414",
           "stance": "neutral",
-          "score": 0.999
+          "score": 0.997
         }
       ]
     },
@@ -725,74 +695,59 @@
       "papers": 12,
       "found": 7923,
       "grounded": true,
-      "seconds": 3.5,
+      "seconds": 1.59,
       "evidence": [
-        {
-          "pmcid": "PMC11996039",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC5644788",
           "stance": "support",
-          "score": 0.999
+          "score": 0.982
         },
         {
           "pmcid": "PMC3625597",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7892317",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.974
         },
         {
           "pmcid": "PMC12622388",
           "stance": "support",
-          "score": 0.998
+          "score": 0.973
         },
         {
           "pmcid": "PMC11326743",
           "stance": "support",
-          "score": 0.998
+          "score": 0.971
         },
         {
-          "pmcid": "PMC3192661",
+          "pmcid": "PMC11996039",
           "stance": "support",
-          "score": 0.995
+          "score": 0.961
         },
         {
-          "pmcid": "PMC13186867",
+          "pmcid": "PMC7892317",
           "stance": "support",
-          "score": 0.991
+          "score": 0.703
         }
       ]
     },
     {
       "claim": "Basophils counteract disease development in patients with systemic lupus erythematosus (SLE).",
       "want": "REFUTED",
-      "got": "REFUTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 263,
       "grounded": true,
-      "seconds": 3.73,
+      "seconds": 1.75,
       "evidence": [
         {
           "pmcid": "PMC12146670",
           "stance": "refute",
-          "score": 0.937
-        },
-        {
-          "pmcid": "PMC8949418",
-          "stance": "refute",
-          "score": 0.85
+          "score": 0.984
         },
         {
           "pmcid": "PMC9866503",
           "stance": "support",
-          "score": 0.975
+          "score": 0.744
         }
       ]
     },
@@ -804,64 +759,69 @@
       "papers": 12,
       "found": 33045,
       "grounded": true,
-      "seconds": 3.06,
+      "seconds": 1.43,
       "evidence": [
         {
           "pmcid": "PMC2695686",
           "stance": "support",
-          "score": 0.999
+          "score": 0.968
         },
         {
           "pmcid": "PMC3978910",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4091939",
-          "stance": "support",
-          "score": 0.994
+          "score": 0.928
         }
       ]
     },
     {
       "claim": "Blocking the interaction between TDP-43 and respiratory complex I proteins ND3 and ND6 leads to increased TDP-43-induced neuronal loss.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 42,
       "grounded": true,
-      "seconds": 1.9,
+      "seconds": 2.08,
       "evidence": [
-        {
-          "pmcid": "PMC5550480",
-          "stance": "support",
-          "score": 0.979
-        },
-        {
-          "pmcid": "PMC9415507",
-          "stance": "support",
-          "score": 0.953
-        },
-        {
-          "pmcid": "PMC10044829",
-          "stance": "support",
-          "score": 0.942
-        },
-        {
-          "pmcid": "PMC7503004",
-          "stance": "support",
-          "score": 0.928
-        },
         {
           "pmcid": "PMC4974139",
           "stance": "refute",
-          "score": 0.904
+          "score": 0.976
+        },
+        {
+          "pmcid": "PMC10044829",
+          "stance": "refute",
+          "score": 0.963
+        },
+        {
+          "pmcid": "PMC5550480",
+          "stance": "refute",
+          "score": 0.946
+        },
+        {
+          "pmcid": "PMC7263147",
+          "stance": "refute",
+          "score": 0.918
         },
         {
           "pmcid": "PMC13472882",
           "stance": "refute",
-          "score": 0.877
+          "score": 0.909
+        },
+        {
+          "pmcid": "PMC7503004",
+          "stance": "refute",
+          "score": 0.804
+        },
+        {
+          "pmcid": "PMC8066287",
+          "stance": "refute",
+          "score": 0.8
+        },
+        {
+          "pmcid": "PMC9415507",
+          "stance": "refute",
+          "score": 0.784
         }
       ]
     },
@@ -873,49 +833,44 @@
       "papers": 12,
       "found": 34954,
       "grounded": true,
-      "seconds": 4.81,
+      "seconds": 2.37,
       "evidence": [
         {
           "pmcid": "PMC13710204",
           "stance": "support",
-          "score": 0.998
+          "score": 0.965
         },
         {
           "pmcid": "PMC11618084",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC12153897",
-          "stance": "support",
-          "score": 0.988
-        },
-        {
-          "pmcid": "PMC7618457",
-          "stance": "support",
-          "score": 0.949
+          "score": 0.965
         }
       ]
     },
     {
       "claim": "Breast cancer development is determined exclusively by genetic factors.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 98951,
       "grounded": true,
-      "seconds": 4.68,
+      "seconds": 2.37,
       "evidence": [
         {
           "pmcid": "PMC10798762",
-          "stance": "refute",
-          "score": 0.889
+          "stance": "neutral",
+          "score": 0.832
+        },
+        {
+          "pmcid": "PMC10798762",
+          "stance": "neutral",
+          "score": 0.974
         },
         {
           "pmcid": "PMC2246168",
-          "stance": "refute",
-          "score": 0.739
+          "stance": "neutral",
+          "score": 0.767
         }
       ]
     },
@@ -927,84 +882,79 @@
       "papers": 12,
       "found": 8118,
       "grounded": true,
-      "seconds": 3.28,
+      "seconds": 1.52,
       "evidence": [
-        {
-          "pmcid": "PMC11474769",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5382131",
-          "stance": "refute",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC4150261",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.965
         },
         {
           "pmcid": "PMC7066089",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.949
         },
         {
-          "pmcid": "PMC12702395",
+          "pmcid": "PMC5382131",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC8292481",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC1994956",
-          "stance": "refute",
-          "score": 0.997
+          "score": 0.926
         },
         {
           "pmcid": "PMC3326561",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.917
+        },
+        {
+          "pmcid": "PMC8292481",
+          "stance": "refute",
+          "score": 0.901
+        },
+        {
+          "pmcid": "PMC11474769",
+          "stance": "refute",
+          "score": 0.856
+        },
+        {
+          "pmcid": "PMC12702395",
+          "stance": "refute",
+          "score": 0.854
+        },
+        {
+          "pmcid": "PMC149355",
+          "stance": "refute",
+          "score": 0.826
         }
       ]
     },
     {
       "claim": "CR is associated with higher methylation age.",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "REFUTED",
+      "note": "",
       "papers": 12,
       "found": 24449,
       "grounded": true,
-      "seconds": 3.24,
+      "seconds": 1.72,
       "evidence": [
+        {
+          "pmcid": "PMC6398531",
+          "stance": "refute",
+          "score": 0.978
+        },
         {
           "pmcid": "PMC5599616",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.975
         },
         {
           "pmcid": "PMC7789248",
           "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC6398531",
-          "stance": "refute",
-          "score": 0.994
+          "score": 0.947
         },
         {
           "pmcid": "PMC10501909",
-          "stance": "support",
-          "score": 0.988
-        },
-        {
-          "pmcid": "PMC11084977",
-          "stance": "support",
-          "score": 0.884
+          "stance": "refute",
+          "score": 0.798
         }
       ]
     },
@@ -1016,59 +966,44 @@
       "papers": 12,
       "found": 4454,
       "grounded": true,
-      "seconds": 3.7,
+      "seconds": 1.89,
       "evidence": [
         {
           "pmcid": "PMC3242257",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.976
         },
         {
           "pmcid": "PMC4042636",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.962
         },
         {
           "pmcid": "PMC13120337",
           "stance": "support",
-          "score": 0.993
+          "score": 0.781
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells promotes T cell survival",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 4454,
       "grounded": true,
-      "seconds": 4.5,
+      "seconds": 1.59,
       "evidence": [
         {
           "pmcid": "PMC3242257",
           "stance": "support",
-          "score": 0.998
+          "score": 0.975
         },
         {
           "pmcid": "PMC4042636",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13554385",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13120337",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC11804308",
-          "stance": "support",
-          "score": 0.841
+          "stance": "refute",
+          "score": 0.793
         }
       ]
     },
@@ -1080,64 +1015,44 @@
       "papers": 12,
       "found": 1502,
       "grounded": true,
-      "seconds": 2.15,
+      "seconds": 1.83,
       "evidence": [
-        {
-          "pmcid": "PMC13120337",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC13170708",
           "stance": "support",
-          "score": 0.998
+          "score": 0.945
         },
         {
           "pmcid": "PMC3242257",
           "stance": "support",
-          "score": 0.997
+          "score": 0.792
         },
         {
           "pmcid": "PMC3179723",
           "stance": "refute",
-          "score": 0.823
+          "score": 0.963
         }
       ]
     },
     {
       "claim": "CX3CR1 on the Th2 cells suppresses airway inflammation.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 1502,
       "grounded": true,
-      "seconds": 3.86,
+      "seconds": 1.78,
       "evidence": [
         {
           "pmcid": "PMC3242257",
-          "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC13120337",
-          "stance": "refute",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC13170708",
-          "stance": "refute",
-          "score": 0.984
-        },
-        {
-          "pmcid": "PMC7478729",
-          "stance": "refute",
-          "score": 0.728
+          "stance": "support",
+          "score": 0.951
         },
         {
           "pmcid": "PMC3179723",
           "stance": "support",
-          "score": 0.996
+          "score": 0.914
         }
       ]
     },
@@ -1149,22 +1064,22 @@
       "papers": 12,
       "found": 745781,
       "grounded": true,
-      "seconds": 5.81,
+      "seconds": 3.05,
       "evidence": [
         {
           "pmcid": "PMC9117562",
           "stance": "neutral",
-          "score": 0.993
+          "score": 0.997
         },
         {
           "pmcid": "PMC6907112",
           "stance": "neutral",
-          "score": 0.957
+          "score": 0.994
         },
         {
           "pmcid": "PMC10244406",
           "stance": "neutral",
-          "score": 0.997
+          "score": 0.998
         }
       ]
     },
@@ -1176,42 +1091,32 @@
       "papers": 12,
       "found": 58,
       "grounded": true,
-      "seconds": 2.54,
+      "seconds": 1.28,
       "evidence": [
-        {
-          "pmcid": "PMC4132582",
-          "stance": "refute",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC3925877",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.933
         },
         {
           "pmcid": "PMC9385715",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.894
         },
         {
-          "pmcid": "PMC13694967",
+          "pmcid": "PMC4132582",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.87
         },
         {
           "pmcid": "PMC13594839",
           "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC13226917",
-          "stance": "refute",
-          "score": 0.992
+          "score": 0.788
         },
         {
           "pmcid": "PMC12214275",
           "stance": "support",
-          "score": 0.982
+          "score": 0.78
         }
       ]
     },
@@ -1223,12 +1128,12 @@
       "papers": 12,
       "found": 18,
       "grounded": true,
-      "seconds": 3.99,
+      "seconds": 1.45,
       "evidence": [
         {
           "pmcid": "PMC4132582",
           "stance": "support",
-          "score": 0.999
+          "score": 0.987
         }
       ]
     },
@@ -1240,12 +1145,12 @@
       "papers": 12,
       "found": 49219,
       "grounded": true,
-      "seconds": 2.54,
+      "seconds": 1.84,
       "evidence": [
         {
           "pmcid": "PMC12974411",
           "stance": "support",
-          "score": 0.998
+          "score": 0.976
         }
       ]
     },
@@ -1257,7 +1162,7 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 0.91,
+      "seconds": 0.82,
       "evidence": []
     },
     {
@@ -1268,7 +1173,7 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 1.98,
+      "seconds": 1.07,
       "evidence": []
     },
     {
@@ -1279,17 +1184,17 @@
       "papers": 12,
       "found": 15699,
       "grounded": true,
-      "seconds": 2.67,
+      "seconds": 2.23,
       "evidence": [
-        {
-          "pmcid": "PMC8781956",
-          "stance": "support",
-          "score": 0.954
-        },
         {
           "pmcid": "PMC13494809",
           "stance": "support",
-          "score": 0.948
+          "score": 0.864
+        },
+        {
+          "pmcid": "PMC8781956",
+          "stance": "support",
+          "score": 0.76
         }
       ]
     },
@@ -1301,37 +1206,32 @@
       "papers": 12,
       "found": 1113,
       "grounded": true,
-      "seconds": 2.63,
+      "seconds": 1.51,
       "evidence": [
         {
-          "pmcid": "PMC4242476",
+          "pmcid": "PMC4884360",
           "stance": "support",
-          "score": 0.998
+          "score": 0.954
         },
         {
           "pmcid": "PMC13131755",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC12087981",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC4156814",
-          "stance": "support",
-          "score": 0.991
+          "score": 0.935
         },
         {
           "pmcid": "PMC4198796",
           "stance": "support",
-          "score": 0.95
+          "score": 0.846
         },
         {
-          "pmcid": "PMC4884360",
-          "stance": "refute",
-          "score": 0.998
+          "pmcid": "PMC4242476",
+          "stance": "support",
+          "score": 0.828
+        },
+        {
+          "pmcid": "PMC12087981",
+          "stance": "support",
+          "score": 0.757
         }
       ]
     },
@@ -1343,17 +1243,17 @@
       "papers": 12,
       "found": 174,
       "grounded": true,
-      "seconds": 1.89,
+      "seconds": 1.11,
       "evidence": [
-        {
-          "pmcid": "PMC3903543",
-          "stance": "neutral",
-          "score": 0.994
-        },
         {
           "pmcid": "PMC4556032",
           "stance": "neutral",
           "score": 0.996
+        },
+        {
+          "pmcid": "PMC3903543",
+          "stance": "neutral",
+          "score": 0.998
         }
       ]
     },
@@ -1365,12 +1265,12 @@
       "papers": 12,
       "found": 1299,
       "grounded": true,
-      "seconds": 3.64,
+      "seconds": 1.66,
       "evidence": [
         {
           "pmcid": "PMC8226583",
           "stance": "neutral",
-          "score": 0.982
+          "score": 0.987
         }
       ]
     },
@@ -1382,49 +1282,44 @@
       "papers": 12,
       "found": 2146,
       "grounded": true,
-      "seconds": 4.03,
+      "seconds": 1.58,
       "evidence": [
-        {
-          "pmcid": "PMC7717960",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC10470585",
           "stance": "support",
-          "score": 0.998
+          "score": 0.983
         },
         {
-          "pmcid": "PMC7563982",
+          "pmcid": "PMC7717960",
           "stance": "support",
-          "score": 0.991
+          "score": 0.975
+        },
+        {
+          "pmcid": "PMC9524271",
+          "stance": "support",
+          "score": 0.753
         }
       ]
     },
     {
       "claim": "Cytochrome c is released from the mitochondrial intermembrane space to cytosol during apoptosis.",
       "want": "SUPPORTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 5520,
       "grounded": true,
-      "seconds": 1.79,
+      "seconds": 1.34,
       "evidence": [
         {
           "pmcid": "PMC2172754",
-          "stance": "neutral",
-          "score": 0.694
+          "stance": "support",
+          "score": 0.792
         },
         {
           "pmcid": "PMC5404111",
-          "stance": "neutral",
-          "score": 0.976
-        },
-        {
-          "pmcid": "PMC5404111",
-          "stance": "neutral",
-          "score": 0.998
+          "stance": "support",
+          "score": 0.787
         }
       ]
     },
@@ -1436,106 +1331,86 @@
       "papers": 8,
       "found": 8,
       "grounded": true,
-      "seconds": 1.78,
+      "seconds": 1.45,
       "evidence": [
         {
           "pmcid": "PMC10221045",
           "stance": "support",
-          "score": 0.997
+          "score": 0.958
         },
         {
           "pmcid": "PMC5635324",
           "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC8114311",
-          "stance": "support",
-          "score": 0.861
+          "score": 0.902
         }
       ]
     },
     {
       "claim": "Deletion of \u03b1v\u03b28 does not result in a spontaneous inflammatory phenotype.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 53425,
       "grounded": true,
-      "seconds": 2.31,
+      "seconds": 1.93,
       "evidence": [
-        {
-          "pmcid": "PMC6824468",
-          "stance": "refute",
-          "score": 0.99
-        },
-        {
-          "pmcid": "PMC3046253",
-          "stance": "refute",
-          "score": 0.964
-        },
-        {
-          "pmcid": "PMC7498954",
-          "stance": "refute",
-          "score": 0.957
-        },
         {
           "pmcid": "PMC4577578",
           "stance": "support",
-          "score": 0.98
+          "score": 0.751
         }
       ]
     },
     {
       "claim": "Dexamethasone decreases risk of postoperative bleeding.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 11086,
       "grounded": true,
-      "seconds": 3.33,
+      "seconds": 1.62,
       "evidence": [
         {
-          "pmcid": "PMC3017064",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC6263352",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13090141",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC7189035",
-          "stance": "support",
-          "score": 0.994
+          "pmcid": "PMC13745926",
+          "stance": "refute",
+          "score": 0.964
         },
         {
           "pmcid": "PMC11221166",
-          "stance": "support",
-          "score": 0.99
+          "stance": "refute",
+          "score": 0.946
         },
         {
-          "pmcid": "PMC11365265",
-          "stance": "support",
-          "score": 0.989
+          "pmcid": "PMC7189035",
+          "stance": "refute",
+          "score": 0.941
         },
         {
-          "pmcid": "PMC13141330",
-          "stance": "support",
-          "score": 0.985
+          "pmcid": "PMC9443685",
+          "stance": "refute",
+          "score": 0.928
         },
         {
-          "pmcid": "PMC11761980",
-          "stance": "support",
-          "score": 0.979
+          "pmcid": "PMC6263352",
+          "stance": "refute",
+          "score": 0.862
+        },
+        {
+          "pmcid": "PMC13090141",
+          "stance": "refute",
+          "score": 0.837
+        },
+        {
+          "pmcid": "PMC5482348",
+          "stance": "refute",
+          "score": 0.835
+        },
+        {
+          "pmcid": "PMC3017064",
+          "stance": "refute",
+          "score": 0.816
         }
       ]
     },
@@ -1547,22 +1422,22 @@
       "papers": 12,
       "found": 10858,
       "grounded": true,
-      "seconds": 3.49,
+      "seconds": 1.47,
       "evidence": [
-        {
-          "pmcid": "PMC3278919",
-          "stance": "neutral",
-          "score": 0.948
-        },
         {
           "pmcid": "PMC8123389",
           "stance": "neutral",
-          "score": 0.999
+          "score": 0.998
         },
         {
-          "pmcid": "PMC11621092",
+          "pmcid": "PMC3278919",
           "stance": "neutral",
-          "score": 0.997
+          "score": 0.998
+        },
+        {
+          "pmcid": "PMC3278919",
+          "stance": "neutral",
+          "score": 0.986
         }
       ]
     },
@@ -1574,22 +1449,12 @@
       "papers": 12,
       "found": 58529,
       "grounded": true,
-      "seconds": 2.35,
+      "seconds": 1.92,
       "evidence": [
         {
           "pmcid": "PMC10248130",
           "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC10721330",
-          "stance": "support",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC7106177",
-          "stance": "support",
-          "score": 0.807
+          "score": 0.955
         }
       ]
     },
@@ -1601,27 +1466,22 @@
       "papers": 12,
       "found": 19,
       "grounded": true,
-      "seconds": 1.77,
+      "seconds": 1.57,
       "evidence": [
         {
           "pmcid": "PMC6169579",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8042276",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.984
         },
         {
           "pmcid": "PMC12824025",
           "stance": "support",
-          "score": 0.999
+          "score": 0.977
         },
         {
           "pmcid": "PMC4316783",
           "stance": "support",
-          "score": 0.84
+          "score": 0.963
         }
       ]
     },
@@ -1633,7 +1493,7 @@
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 7.48,
+      "seconds": 5.08,
       "evidence": []
     },
     {
@@ -1644,22 +1504,17 @@
       "papers": 12,
       "found": 296,
       "grounded": true,
-      "seconds": 2.41,
+      "seconds": 1.39,
       "evidence": [
         {
           "pmcid": "PMC13122680",
           "stance": "support",
-          "score": 0.999
+          "score": 0.975
         },
         {
           "pmcid": "PMC11339296",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6598002",
-          "stance": "support",
-          "score": 0.994
+          "score": 0.967
         }
       ]
     },
@@ -1671,59 +1526,49 @@
       "papers": 12,
       "found": 4347,
       "grounded": true,
-      "seconds": 2.22,
+      "seconds": 1.58,
       "evidence": [
         {
           "pmcid": "PMC3907310",
           "stance": "support",
-          "score": 0.998
+          "score": 0.977
         },
         {
           "pmcid": "PMC10711266",
           "stance": "support",
-          "score": 0.998
+          "score": 0.957
         },
         {
           "pmcid": "PMC12413519",
           "stance": "support",
-          "score": 0.921
+          "score": 0.771
         }
       ]
     },
     {
       "claim": "FoxO3a activation in neuronal death is mediated by reactive oxygen species (ROS).",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 5402,
       "grounded": true,
-      "seconds": 4.73,
+      "seconds": 1.93,
       "evidence": [
         {
-          "pmcid": "PMC11220205",
-          "stance": "support",
-          "score": 0.997
+          "pmcid": "PMC10397383",
+          "stance": "neutral",
+          "score": 0.992
         },
         {
-          "pmcid": "PMC10390897",
-          "stance": "support",
-          "score": 0.97
+          "pmcid": "PMC3734838",
+          "stance": "neutral",
+          "score": 0.991
         },
         {
           "pmcid": "PMC10397383",
-          "stance": "support",
-          "score": 0.943
-        },
-        {
-          "pmcid": "PMC9579202",
-          "stance": "support",
-          "score": 0.817
-        },
-        {
-          "pmcid": "PMC3564431",
-          "stance": "support",
-          "score": 0.703
+          "stance": "neutral",
+          "score": 0.987
         }
       ]
     },
@@ -1735,7 +1580,7 @@
       "papers": 12,
       "found": 74,
       "grounded": true,
-      "seconds": 3.79,
+      "seconds": 1.55,
       "evidence": []
     },
     {
@@ -1746,22 +1591,22 @@
       "papers": 12,
       "found": 384,
       "grounded": true,
-      "seconds": 4.18,
+      "seconds": 2.01,
       "evidence": [
-        {
-          "pmcid": "PMC3413998",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC12847853",
           "stance": "support",
-          "score": 0.998
+          "score": 0.981
         },
         {
           "pmcid": "PMC5125883",
           "stance": "support",
-          "score": 0.998
+          "score": 0.96
+        },
+        {
+          "pmcid": "PMC3413998",
+          "stance": "support",
+          "score": 0.944
         }
       ]
     },
@@ -1773,12 +1618,12 @@
       "papers": 12,
       "found": 3017,
       "grounded": true,
-      "seconds": 2.96,
+      "seconds": 1.48,
       "evidence": [
         {
           "pmcid": "PMC5144987",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.775
         }
       ]
     },
@@ -1790,27 +1635,27 @@
       "papers": 12,
       "found": 1731,
       "grounded": true,
-      "seconds": 3.74,
+      "seconds": 1.66,
       "evidence": [
-        {
-          "pmcid": "PMC7708116",
-          "stance": "support",
-          "score": 0.994
-        },
         {
           "pmcid": "PMC10467373",
           "stance": "support",
-          "score": 0.98
+          "score": 0.948
+        },
+        {
+          "pmcid": "PMC12305914",
+          "stance": "support",
+          "score": 0.903
         },
         {
           "pmcid": "PMC11081147",
           "stance": "support",
-          "score": 0.978
+          "score": 0.81
         },
         {
-          "pmcid": "PMC5962750",
+          "pmcid": "PMC7708116",
           "stance": "support",
-          "score": 0.954
+          "score": 0.803
         }
       ]
     },
@@ -1822,42 +1667,27 @@
       "papers": 12,
       "found": 55290,
       "grounded": true,
-      "seconds": 3.99,
+      "seconds": 1.78,
       "evidence": [
         {
           "pmcid": "PMC10835846",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.944
         },
         {
           "pmcid": "PMC3733593",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.907
         },
         {
           "pmcid": "PMC13160901",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.806
         },
         {
           "pmcid": "PMC12692315",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC11755400",
-          "stance": "refute",
-          "score": 0.993
-        },
-        {
-          "pmcid": "PMC4809881",
-          "stance": "refute",
-          "score": 0.99
-        },
-        {
-          "pmcid": "PMC4558449",
-          "stance": "refute",
-          "score": 0.99
+          "score": 0.76
         }
       ]
     },
@@ -1874,37 +1704,17 @@
         {
           "pmcid": "PMC8724619",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.989
         },
         {
           "pmcid": "PMC9601407",
           "stance": "refute",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC12624507",
-          "stance": "refute",
-          "score": 0.986
-        },
-        {
-          "pmcid": "PMC13893109",
-          "stance": "refute",
-          "score": 0.88
-        },
-        {
-          "pmcid": "PMC13656339",
-          "stance": "refute",
-          "score": 0.753
+          "score": 0.964
         },
         {
           "pmcid": "PMC4187478",
-          "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC13195980",
-          "stance": "support",
-          "score": 0.982
+          "stance": "refute",
+          "score": 0.856
         }
       ]
     },
@@ -1916,12 +1726,12 @@
       "papers": 12,
       "found": 12887,
       "grounded": true,
-      "seconds": 2.87,
+      "seconds": 3.32,
       "evidence": [
         {
-          "pmcid": "PMC7423341",
+          "pmcid": "PMC7127861",
           "stance": "refute",
-          "score": 0.84
+          "score": 0.984
         }
       ]
     },
@@ -1933,17 +1743,17 @@
       "papers": 12,
       "found": 328340,
       "grounded": true,
-      "seconds": 4.31,
+      "seconds": 4.02,
       "evidence": [
         {
           "pmcid": "PMC13344171",
           "stance": "neutral",
-          "score": 0.972
+          "score": 0.989
         },
         {
           "pmcid": "PMC5329082",
           "stance": "neutral",
-          "score": 0.616
+          "score": 0.966
         }
       ]
     },
@@ -1955,7 +1765,7 @@
       "papers": 12,
       "found": 167,
       "grounded": true,
-      "seconds": 3.33,
+      "seconds": 1.43,
       "evidence": []
     },
     {
@@ -1966,17 +1776,12 @@
       "papers": 12,
       "found": 309,
       "grounded": true,
-      "seconds": 3.31,
+      "seconds": 2.09,
       "evidence": [
         {
           "pmcid": "PMC3494083",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4172118",
-          "stance": "support",
-          "score": 0.994
+          "score": 0.91
         }
       ]
     },
@@ -1988,7 +1793,7 @@
       "papers": 12,
       "found": 1163,
       "grounded": true,
-      "seconds": 3.89,
+      "seconds": 3.16,
       "evidence": []
     },
     {
@@ -1999,7 +1804,7 @@
       "papers": 12,
       "found": 1163,
       "grounded": true,
-      "seconds": 5.74,
+      "seconds": 3.06,
       "evidence": []
     },
     {
@@ -2010,22 +1815,22 @@
       "papers": 12,
       "found": 7291,
       "grounded": true,
-      "seconds": 2.43,
+      "seconds": 1.88,
       "evidence": [
         {
           "pmcid": "PMC4154820",
           "stance": "neutral",
-          "score": 0.985
+          "score": 0.998
+        },
+        {
+          "pmcid": "PMC3002943",
+          "stance": "neutral",
+          "score": 0.994
         },
         {
           "pmcid": "PMC3002943",
           "stance": "neutral",
           "score": 0.997
-        },
-        {
-          "pmcid": "PMC3002943",
-          "stance": "neutral",
-          "score": 0.981
         }
       ]
     },
@@ -2037,47 +1842,47 @@
       "papers": 12,
       "found": 7993,
       "grounded": true,
-      "seconds": 3.39,
+      "seconds": 1.6,
       "evidence": [
-        {
-          "pmcid": "PMC10298520",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC5503864",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC9359896",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7188964",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.976
         },
         {
           "pmcid": "PMC12245777",
           "stance": "support",
-          "score": 0.999
+          "score": 0.974
         },
         {
-          "pmcid": "PMC8779381",
+          "pmcid": "PMC9359896",
           "stance": "support",
-          "score": 0.999
+          "score": 0.974
         },
         {
           "pmcid": "PMC7043983",
           "stance": "support",
-          "score": 0.999
+          "score": 0.97
         },
         {
           "pmcid": "PMC5680551",
           "stance": "support",
-          "score": 0.998
+          "score": 0.955
+        },
+        {
+          "pmcid": "PMC8098766",
+          "stance": "support",
+          "score": 0.954
+        },
+        {
+          "pmcid": "PMC8842524",
+          "stance": "support",
+          "score": 0.942
+        },
+        {
+          "pmcid": "PMC8779381",
+          "stance": "support",
+          "score": 0.916
         }
       ]
     },
@@ -2089,42 +1894,17 @@
       "papers": 12,
       "found": 5384,
       "grounded": true,
-      "seconds": 2.32,
+      "seconds": 1.99,
       "evidence": [
-        {
-          "pmcid": "PMC8686318",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC3505835",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6842332",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5501726",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5557773",
-          "stance": "support",
-          "score": 0.997
+          "score": 0.984
         },
         {
           "pmcid": "PMC4332303",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7099088",
-          "stance": "support",
-          "score": 0.993
+          "score": 0.98
         }
       ]
     },
@@ -2136,17 +1916,17 @@
       "papers": 12,
       "found": 48,
       "grounded": true,
-      "seconds": 3.66,
+      "seconds": 1.7,
       "evidence": [
-        {
-          "pmcid": "PMC9732717",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC6404279",
           "stance": "support",
-          "score": 0.998
+          "score": 0.973
+        },
+        {
+          "pmcid": "PMC9732717",
+          "stance": "support",
+          "score": 0.955
         }
       ]
     },
@@ -2158,54 +1938,54 @@
       "papers": 12,
       "found": 236376,
       "grounded": true,
-      "seconds": 4.53,
+      "seconds": 2.27,
       "evidence": [
-        {
-          "pmcid": "PMC7920248",
-          "stance": "support",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC6277633",
           "stance": "support",
-          "score": 0.994
+          "score": 0.971
+        },
+        {
+          "pmcid": "PMC7920248",
+          "stance": "support",
+          "score": 0.969
         },
         {
           "pmcid": "PMC13310763",
           "stance": "support",
-          "score": 0.993
+          "score": 0.947
         },
         {
-          "pmcid": "PMC8526531",
+          "pmcid": "PMC9708805",
           "stance": "support",
-          "score": 0.942
+          "score": 0.789
         },
         {
           "pmcid": "PMC8488068",
           "stance": "support",
-          "score": 0.831
+          "score": 0.784
         },
         {
           "pmcid": "PMC5626403",
           "stance": "refute",
-          "score": 0.928
+          "score": 0.811
         }
       ]
     },
     {
       "claim": "In mouse models, the loss of CSF1R facilitates MOZ-TIF2-induced leuekmogenesis.",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 1953705,
       "grounded": true,
-      "seconds": 8.03,
+      "seconds": 4.09,
       "evidence": [
         {
           "pmcid": "PMC4443728",
-          "stance": "neutral",
-          "score": 0.657
+          "stance": "refute",
+          "score": 0.881
         }
       ]
     },
@@ -2217,12 +1997,12 @@
       "papers": 12,
       "found": 742,
       "grounded": true,
-      "seconds": 5.63,
+      "seconds": 1.78,
       "evidence": [
         {
           "pmcid": "PMC5774035",
           "stance": "neutral",
-          "score": 0.999
+          "score": 0.998
         },
         {
           "pmcid": "PMC12696895",
@@ -2239,12 +2019,12 @@
       "papers": 12,
       "found": 34,
       "grounded": true,
-      "seconds": 4.14,
+      "seconds": 1.55,
       "evidence": [
         {
           "pmcid": "PMC2267164",
           "stance": "neutral",
-          "score": 0.998
+          "score": 0.972
         },
         {
           "pmcid": "PMC9463685",
@@ -2254,61 +2034,76 @@
         {
           "pmcid": "PMC4937280",
           "stance": "neutral",
-          "score": 0.986
+          "score": 0.995
         }
       ]
     },
     {
       "claim": "Incidence rates of cervical cancer have decreased.",
       "want": "SUPPORTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "REFUTED",
+      "note": "",
       "papers": 12,
       "found": 197776,
       "grounded": true,
-      "seconds": 2.55,
+      "seconds": 2.07,
       "evidence": [
-        {
-          "pmcid": "PMC12258797",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9744015",
-          "stance": "support",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC9013161",
           "stance": "refute",
-          "score": 0.985
+          "score": 0.976
         },
         {
-          "pmcid": "PMC6304410",
+          "pmcid": "PMC12258797",
           "stance": "refute",
-          "score": 0.948
+          "score": 0.973
         },
         {
           "pmcid": "PMC9889234",
           "stance": "refute",
-          "score": 0.823
+          "score": 0.955
+        },
+        {
+          "pmcid": "PMC6032795",
+          "stance": "refute",
+          "score": 0.928
+        },
+        {
+          "pmcid": "PMC6304410",
+          "stance": "refute",
+          "score": 0.925
+        },
+        {
+          "pmcid": "PMC9744015",
+          "stance": "refute",
+          "score": 0.91
         }
       ]
     },
     {
       "claim": "Incidence rates of cervical cancer have increased due to nationwide screening programs based primarily on cytology to detect uterine cervical cancer.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 39,
       "grounded": true,
-      "seconds": 1.83,
+      "seconds": 1.29,
       "evidence": [
         {
+          "pmcid": "PMC11506665",
+          "stance": "neutral",
+          "score": 0.636
+        },
+        {
+          "pmcid": "PMC10393619",
+          "stance": "neutral",
+          "score": 0.98
+        },
+        {
           "pmcid": "PMC11705416",
-          "stance": "support",
-          "score": 0.788
+          "stance": "neutral",
+          "score": 0.969
         }
       ]
     },
@@ -2320,12 +2115,12 @@
       "papers": 12,
       "found": 55,
       "grounded": true,
-      "seconds": 7.27,
+      "seconds": 1.62,
       "evidence": [
         {
           "pmcid": "PMC13235239",
           "stance": "support",
-          "score": 0.995
+          "score": 0.921
         }
       ]
     },
@@ -2337,12 +2132,17 @@
       "papers": 12,
       "found": 18643,
       "grounded": true,
-      "seconds": 5.68,
+      "seconds": 1.66,
       "evidence": [
         {
           "pmcid": "PMC5421866",
           "stance": "refute",
-          "score": 0.99
+          "score": 0.975
+        },
+        {
+          "pmcid": "PMC6738077",
+          "stance": "refute",
+          "score": 0.881
         }
       ]
     },
@@ -2354,7 +2154,7 @@
       "papers": 12,
       "found": 77400,
       "grounded": true,
-      "seconds": 6.38,
+      "seconds": 6.46,
       "evidence": []
     },
     {
@@ -2365,47 +2165,42 @@
       "papers": 12,
       "found": 58205,
       "grounded": true,
-      "seconds": 6.45,
+      "seconds": 4.53,
       "evidence": [
-        {
-          "pmcid": "PMC10651570",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC6485299",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC12575691",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8906373",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.979
         },
         {
           "pmcid": "PMC4750912",
           "stance": "support",
-          "score": 0.998
+          "score": 0.977
+        },
+        {
+          "pmcid": "PMC10651570",
+          "stance": "support",
+          "score": 0.973
         },
         {
           "pmcid": "PMC9713737",
           "stance": "support",
-          "score": 0.998
+          "score": 0.973
         },
         {
-          "pmcid": "PMC12490117",
+          "pmcid": "PMC8906373",
           "stance": "support",
-          "score": 0.998
+          "score": 0.936
         },
         {
           "pmcid": "PMC8796488",
           "stance": "support",
-          "score": 0.998
+          "score": 0.908
+        },
+        {
+          "pmcid": "PMC12490117",
+          "stance": "support",
+          "score": 0.834
         }
       ]
     },
@@ -2417,37 +2212,17 @@
       "papers": 12,
       "found": 127381,
       "grounded": true,
-      "seconds": 3.57,
+      "seconds": 4.39,
       "evidence": [
         {
           "pmcid": "PMC10621218",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9661797",
-          "stance": "refute",
-          "score": 0.996
+          "score": 0.902
         },
         {
           "pmcid": "PMC10707224",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC11306431",
-          "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC12935843",
-          "stance": "refute",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC8778155",
-          "stance": "refute",
-          "score": 0.883
+          "score": 0.862
         }
       ]
     },
@@ -2459,43 +2234,28 @@
       "papers": 1,
       "found": 1,
       "grounded": true,
-      "seconds": 2.76,
+      "seconds": 2.17,
       "evidence": []
     },
     {
       "claim": "Leuko-reduced blood reduces infectious complications in red blood cell transfusion.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 36,
       "grounded": true,
-      "seconds": 9.22,
+      "seconds": 1.85,
       "evidence": [
         {
           "pmcid": "PMC12578070",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3415156",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC7968429",
-          "stance": "support",
-          "score": 0.994
+          "score": 0.883
         },
         {
           "pmcid": "PMC9965353",
-          "stance": "support",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC3757769",
-          "stance": "support",
-          "score": 0.985
+          "stance": "refute",
+          "score": 0.712
         }
       ]
     },
@@ -2507,32 +2267,22 @@
       "papers": 12,
       "found": 3834,
       "grounded": true,
-      "seconds": 4.62,
+      "seconds": 1.5,
       "evidence": [
-        {
-          "pmcid": "PMC5387343",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC6886505",
-          "stance": "support",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC3597673",
           "stance": "support",
-          "score": 0.996
+          "score": 0.898
+        },
+        {
+          "pmcid": "PMC5387343",
+          "stance": "support",
+          "score": 0.764
         },
         {
           "pmcid": "PMC12520501",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC2768978",
-          "stance": "support",
-          "score": 0.992
+          "stance": "refute",
+          "score": 0.811
         }
       ]
     },
@@ -2544,7 +2294,7 @@
       "papers": 12,
       "found": 5138,
       "grounded": true,
-      "seconds": 5.05,
+      "seconds": 2.06,
       "evidence": []
     },
     {
@@ -2555,17 +2305,17 @@
       "papers": 9,
       "found": 9,
       "grounded": true,
-      "seconds": 2.47,
+      "seconds": 1.27,
       "evidence": [
         {
           "pmcid": "PMC3776808",
           "stance": "neutral",
-          "score": 0.995
+          "score": 0.994
         },
         {
           "pmcid": "PMC9180515",
           "stance": "neutral",
-          "score": 0.933
+          "score": 0.996
         }
       ]
     },
@@ -2577,12 +2327,12 @@
       "papers": 12,
       "found": 555,
       "grounded": true,
-      "seconds": 2.13,
+      "seconds": 1.24,
       "evidence": [
         {
           "pmcid": "PMC4447383",
           "stance": "refute",
-          "score": 0.913
+          "score": 0.959
         }
       ]
     },
@@ -2594,7 +2344,7 @@
       "papers": 12,
       "found": 66206,
       "grounded": true,
-      "seconds": 4.71,
+      "seconds": 2.1,
       "evidence": []
     },
     {
@@ -2605,27 +2355,22 @@
       "papers": 12,
       "found": 2022,
       "grounded": true,
-      "seconds": 2.76,
+      "seconds": 1.55,
       "evidence": [
-        {
-          "pmcid": "PMC10353053",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4201681",
-          "stance": "refute",
-          "score": 0.996
-        },
         {
           "pmcid": "PMC5360974",
           "stance": "refute",
-          "score": 0.986
+          "score": 0.883
+        },
+        {
+          "pmcid": "PMC10353053",
+          "stance": "refute",
+          "score": 0.758
         },
         {
           "pmcid": "PMC8899493",
           "stance": "support",
-          "score": 0.991
+          "score": 0.809
         }
       ]
     },
@@ -2637,27 +2382,22 @@
       "papers": 12,
       "found": 2022,
       "grounded": true,
-      "seconds": 4.22,
+      "seconds": 1.51,
       "evidence": [
-        {
-          "pmcid": "PMC4201681",
-          "stance": "support",
-          "score": 0.993
-        },
         {
           "pmcid": "PMC10353053",
           "stance": "support",
-          "score": 0.991
+          "score": 0.97
         },
         {
           "pmcid": "PMC5360974",
           "stance": "support",
-          "score": 0.837
+          "score": 0.937
         },
         {
           "pmcid": "PMC8899493",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.859
         }
       ]
     },
@@ -2669,12 +2409,12 @@
       "papers": 12,
       "found": 2737,
       "grounded": true,
-      "seconds": 1.83,
+      "seconds": 1.28,
       "evidence": [
         {
           "pmcid": "PMC8652584",
           "stance": "support",
-          "score": 0.999
+          "score": 0.977
         }
       ]
     },
@@ -2686,17 +2426,12 @@
       "papers": 12,
       "found": 4413,
       "grounded": true,
-      "seconds": 5.66,
+      "seconds": 1.56,
       "evidence": [
         {
           "pmcid": "PMC6221878",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC8179349",
-          "stance": "support",
-          "score": 0.873
+          "score": 0.906
         }
       ]
     },
@@ -2708,7 +2443,7 @@
       "papers": 12,
       "found": 791801,
       "grounded": true,
-      "seconds": 6.87,
+      "seconds": 3.73,
       "evidence": [
         {
           "pmcid": "PMC4247767",
@@ -2725,39 +2460,49 @@
       "papers": 12,
       "found": 6579,
       "grounded": true,
-      "seconds": 2.49,
+      "seconds": 2.14,
       "evidence": [
         {
           "pmcid": "PMC6153125",
           "stance": "neutral",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC8992529",
-          "stance": "neutral",
-          "score": 0.999
+          "score": 0.997
         },
         {
           "pmcid": "PMC13683298",
           "stance": "neutral",
-          "score": 0.641
+          "score": 0.99
+        },
+        {
+          "pmcid": "PMC8992529",
+          "stance": "neutral",
+          "score": 0.99
         }
       ]
     },
     {
       "claim": "Mice that lack Interferon-\u03b3 or its receptor exhibit high resistance to experimental autoimmune myocarditis.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 39050,
       "grounded": true,
-      "seconds": 4.23,
+      "seconds": 1.56,
       "evidence": [
         {
+          "pmcid": "PMC4928347",
+          "stance": "neutral",
+          "score": 0.997
+        },
+        {
+          "pmcid": "PMC4586507",
+          "stance": "neutral",
+          "score": 0.998
+        },
+        {
           "pmcid": "PMC10272814",
-          "stance": "support",
-          "score": 0.708
+          "stance": "neutral",
+          "score": 0.99
         }
       ]
     },
@@ -2769,47 +2514,47 @@
       "papers": 12,
       "found": 3604,
       "grounded": true,
-      "seconds": 3.2,
+      "seconds": 1.71,
       "evidence": [
         {
           "pmcid": "PMC5865854",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5011279",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.986
         },
         {
           "pmcid": "PMC3547917",
           "stance": "support",
-          "score": 0.998
+          "score": 0.984
         },
         {
-          "pmcid": "PMC6696086",
+          "pmcid": "PMC5011279",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10366325",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.981
         },
         {
           "pmcid": "PMC7475390",
           "stance": "support",
-          "score": 0.996
+          "score": 0.979
         },
         {
-          "pmcid": "PMC3082007",
+          "pmcid": "PMC10366325",
           "stance": "support",
-          "score": 0.995
+          "score": 0.969
+        },
+        {
+          "pmcid": "PMC6696086",
+          "stance": "support",
+          "score": 0.964
         },
         {
           "pmcid": "PMC4195499",
           "stance": "support",
-          "score": 0.977
+          "score": 0.876
+        },
+        {
+          "pmcid": "PMC9696313",
+          "stance": "support",
+          "score": 0.703
         }
       ]
     },
@@ -2821,42 +2566,37 @@
       "papers": 12,
       "found": 364,
       "grounded": true,
-      "seconds": 5.61,
+      "seconds": 1.45,
       "evidence": [
-        {
-          "pmcid": "PMC6220124",
-          "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC3973242",
-          "stance": "refute",
-          "score": 0.992
-        },
         {
           "pmcid": "PMC6713633",
           "stance": "refute",
-          "score": 0.99
+          "score": 0.826
         },
         {
-          "pmcid": "PMC2276513",
+          "pmcid": "PMC6220124",
           "stance": "refute",
-          "score": 0.987
-        },
-        {
-          "pmcid": "PMC4121991",
-          "stance": "refute",
-          "score": 0.984
-        },
-        {
-          "pmcid": "PMC8303303",
-          "stance": "refute",
-          "score": 0.979
+          "score": 0.797
         },
         {
           "pmcid": "PMC8145065",
           "stance": "refute",
-          "score": 0.974
+          "score": 0.783
+        },
+        {
+          "pmcid": "PMC3973242",
+          "stance": "refute",
+          "score": 0.742
+        },
+        {
+          "pmcid": "PMC2276513",
+          "stance": "refute",
+          "score": 0.721
+        },
+        {
+          "pmcid": "PMC4121991",
+          "stance": "refute",
+          "score": 0.719
         }
       ]
     },
@@ -2868,37 +2608,27 @@
       "papers": 12,
       "found": 9564,
       "grounded": true,
-      "seconds": 2.21,
+      "seconds": 1.61,
       "evidence": [
-        {
-          "pmcid": "PMC13508309",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC8319910",
           "stance": "support",
-          "score": 0.998
+          "score": 0.986
         },
         {
-          "pmcid": "PMC6598338",
+          "pmcid": "PMC13508309",
           "stance": "support",
-          "score": 0.998
+          "score": 0.985
         },
         {
           "pmcid": "PMC9618049",
           "stance": "support",
-          "score": 0.998
+          "score": 0.98
         },
         {
-          "pmcid": "PMC4226692",
+          "pmcid": "PMC6598338",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC9809335",
-          "stance": "support",
-          "score": 0.976
+          "score": 0.974
         }
       ]
     },
@@ -2910,22 +2640,22 @@
       "papers": 12,
       "found": 2315,
       "grounded": true,
-      "seconds": 4.09,
+      "seconds": 1.53,
       "evidence": [
         {
           "pmcid": "PMC2836565",
           "stance": "neutral",
-          "score": 0.96
+          "score": 0.993
         },
         {
           "pmcid": "PMC10331603",
           "stance": "neutral",
-          "score": 0.998
+          "score": 0.997
         },
         {
-          "pmcid": "PMC13493898",
+          "pmcid": "PMC5489436",
           "stance": "neutral",
-          "score": 0.997
+          "score": 0.998
         }
       ]
     },
@@ -2937,22 +2667,12 @@
       "papers": 12,
       "found": 19,
       "grounded": true,
-      "seconds": 11.38,
+      "seconds": 2.09,
       "evidence": [
         {
           "pmcid": "PMC3231976",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11945504",
-          "stance": "support",
-          "score": 0.989
-        },
-        {
-          "pmcid": "PMC5537785",
-          "stance": "refute",
-          "score": 0.943
+          "score": 0.71
         }
       ]
     },
@@ -2964,42 +2684,42 @@
       "papers": 12,
       "found": 65,
       "grounded": true,
-      "seconds": 2.2,
+      "seconds": 1.98,
       "evidence": [
-        {
-          "pmcid": "PMC3283647",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC2494928",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11194027",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.986
         },
         {
           "pmcid": "PMC2100139",
           "stance": "support",
-          "score": 0.998
+          "score": 0.985
         },
         {
-          "pmcid": "PMC3493567",
+          "pmcid": "PMC3283647",
           "stance": "support",
-          "score": 0.998
+          "score": 0.982
         },
         {
           "pmcid": "PMC2100143",
           "stance": "support",
-          "score": 0.998
+          "score": 0.981
+        },
+        {
+          "pmcid": "PMC3493567",
+          "stance": "support",
+          "score": 0.98
         },
         {
           "pmcid": "PMC4797301",
           "stance": "support",
-          "score": 0.997
+          "score": 0.968
+        },
+        {
+          "pmcid": "PMC11194027",
+          "stance": "support",
+          "score": 0.935
         }
       ]
     },
@@ -3011,12 +2731,12 @@
       "papers": 6,
       "found": 6,
       "grounded": true,
-      "seconds": 2.66,
+      "seconds": 1.11,
       "evidence": [
         {
           "pmcid": "PMC5411426",
           "stance": "support",
-          "score": 0.998
+          "score": 0.987
         }
       ]
     },
@@ -3028,37 +2748,32 @@
       "papers": 12,
       "found": 195,
       "grounded": true,
-      "seconds": 6.67,
+      "seconds": 1.81,
       "evidence": [
         {
           "pmcid": "PMC9527013",
           "stance": "support",
-          "score": 0.999
+          "score": 0.987
         },
         {
           "pmcid": "PMC4696807",
           "stance": "support",
-          "score": 0.999
+          "score": 0.986
         },
         {
           "pmcid": "PMC6489909",
           "stance": "support",
-          "score": 0.999
+          "score": 0.984
         },
         {
           "pmcid": "PMC12504440",
           "stance": "support",
-          "score": 0.999
+          "score": 0.983
         },
         {
           "pmcid": "PMC11904304",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3819264",
-          "stance": "support",
-          "score": 0.997
+          "score": 0.972
         }
       ]
     },
@@ -3070,17 +2785,12 @@
       "papers": 12,
       "found": 12690,
       "grounded": true,
-      "seconds": 1.94,
+      "seconds": 2.03,
       "evidence": [
         {
           "pmcid": "PMC11997499",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC3233271",
-          "stance": "support",
-          "score": 0.996
+          "score": 0.888
         }
       ]
     },
@@ -3092,47 +2802,47 @@
       "papers": 12,
       "found": 39,
       "grounded": true,
-      "seconds": 6.68,
+      "seconds": 1.87,
       "evidence": [
         {
-          "pmcid": "PMC4981595",
+          "pmcid": "PMC7407020",
           "stance": "support",
-          "score": 0.998
+          "score": 0.985
         },
         {
           "pmcid": "PMC3364632",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7407020",
-          "stance": "support",
-          "score": 0.996
+          "score": 0.982
         },
         {
           "pmcid": "PMC12782669",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC12155492",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.982
         },
         {
           "pmcid": "PMC3978765",
           "stance": "support",
-          "score": 0.983
+          "score": 0.982
         },
         {
-          "pmcid": "PMC4739550",
+          "pmcid": "PMC4981595",
           "stance": "support",
-          "score": 0.964
+          "score": 0.98
         },
         {
           "pmcid": "PMC6831184",
           "stance": "support",
-          "score": 0.944
+          "score": 0.978
+        },
+        {
+          "pmcid": "PMC12155492",
+          "stance": "support",
+          "score": 0.975
+        },
+        {
+          "pmcid": "PMC12675906",
+          "stance": "support",
+          "score": 0.97
         }
       ]
     },
@@ -3144,22 +2854,22 @@
       "papers": 12,
       "found": 3948101,
       "grounded": true,
-      "seconds": 8.3,
+      "seconds": 4.06,
       "evidence": [
         {
           "pmcid": "PMC11742723",
           "stance": "neutral",
-          "score": 0.665
+          "score": 0.629
         },
         {
           "pmcid": "PMC10525664",
           "stance": "neutral",
-          "score": 0.998
+          "score": 0.995
         },
         {
           "pmcid": "PMC11742723",
           "stance": "neutral",
-          "score": 0.901
+          "score": 0.992
         }
       ]
     },
@@ -3171,7 +2881,7 @@
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 1.21,
+      "seconds": 0.83,
       "evidence": []
     },
     {
@@ -3182,64 +2892,49 @@
       "papers": 12,
       "found": 1116,
       "grounded": true,
-      "seconds": 4.56,
+      "seconds": 2.63,
       "evidence": [
         {
           "pmcid": "PMC10903076",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC9307210",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.97
         },
         {
           "pmcid": "PMC10767400",
           "stance": "support",
-          "score": 0.998
+          "score": 0.836
         },
         {
-          "pmcid": "PMC11649769",
+          "pmcid": "PMC9307210",
           "stance": "support",
-          "score": 0.998
+          "score": 0.778
         },
         {
           "pmcid": "PMC7838630",
           "stance": "support",
-          "score": 0.998
+          "score": 0.764
         },
         {
-          "pmcid": "PMC5813226",
+          "pmcid": "PMC11649769",
           "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC5043276",
-          "stance": "support",
-          "score": 0.99
-        },
-        {
-          "pmcid": "PMC13483722",
-          "stance": "support",
-          "score": 0.986
+          "score": 0.709
         }
       ]
     },
     {
       "claim": "Obesity is determined solely by environmental factors.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 173400,
       "grounded": true,
-      "seconds": 6.65,
+      "seconds": 1.66,
       "evidence": [
         {
           "pmcid": "PMC11500758",
-          "stance": "refute",
-          "score": 0.976
+          "stance": "support",
+          "score": 0.8
         }
       ]
     },
@@ -3251,7 +2946,7 @@
       "papers": 12,
       "found": 137502,
       "grounded": true,
-      "seconds": 3.72,
+      "seconds": 2.04,
       "evidence": []
     },
     {
@@ -3262,12 +2957,12 @@
       "papers": 12,
       "found": 34620,
       "grounded": true,
-      "seconds": 8.01,
+      "seconds": 4.28,
       "evidence": [
         {
           "pmcid": "PMC11926189",
           "stance": "neutral",
-          "score": 0.951
+          "score": 0.906
         }
       ]
     },
@@ -3279,7 +2974,7 @@
       "papers": 12,
       "found": 18681,
       "grounded": true,
-      "seconds": 4.64,
+      "seconds": 2.09,
       "evidence": []
     },
     {
@@ -3290,17 +2985,17 @@
       "papers": 11,
       "found": 19028,
       "grounded": true,
-      "seconds": 7.72,
+      "seconds": 2.75,
       "evidence": [
-        {
-          "pmcid": "PMC11785918",
-          "stance": "refute",
-          "score": 0.991
-        },
         {
           "pmcid": "PMC4447383",
           "stance": "refute",
-          "score": 0.962
+          "score": 0.915
+        },
+        {
+          "pmcid": "PMC11785918",
+          "stance": "refute",
+          "score": 0.817
         }
       ]
     },
@@ -3312,17 +3007,17 @@
       "papers": 12,
       "found": 151,
       "grounded": true,
-      "seconds": 1.75,
+      "seconds": 1.53,
       "evidence": [
         {
           "pmcid": "PMC3556784",
           "stance": "support",
-          "score": 0.999
+          "score": 0.988
         },
         {
           "pmcid": "PMC5216379",
           "stance": "support",
-          "score": 0.996
+          "score": 0.957
         }
       ]
     },
@@ -3334,7 +3029,7 @@
       "papers": 0,
       "found": 0,
       "grounded": true,
-      "seconds": 1.48,
+      "seconds": 1.24,
       "evidence": []
     },
     {
@@ -3345,42 +3040,27 @@
       "papers": 12,
       "found": 171918,
       "grounded": true,
-      "seconds": 5.3,
+      "seconds": 2.94,
       "evidence": [
-        {
-          "pmcid": "PMC10670180",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC7333382",
           "stance": "support",
-          "score": 0.998
+          "score": 0.982
+        },
+        {
+          "pmcid": "PMC10670180",
+          "stance": "support",
+          "score": 0.971
         },
         {
           "pmcid": "PMC5923842",
           "stance": "support",
-          "score": 0.997
+          "score": 0.964
         },
         {
           "pmcid": "PMC7325149",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12121059",
-          "stance": "support",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC8418733",
-          "stance": "support",
-          "score": 0.745
-        },
-        {
-          "pmcid": "PMC12373490",
-          "stance": "refute",
-          "score": 0.856
+          "score": 0.93
         }
       ]
     },
@@ -3392,17 +3072,12 @@
       "papers": 12,
       "found": 4697,
       "grounded": true,
-      "seconds": 5.12,
+      "seconds": 1.99,
       "evidence": [
-        {
-          "pmcid": "PMC3261749",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC8296539",
           "stance": "support",
-          "score": 0.995
+          "score": 0.912
         }
       ]
     },
@@ -3414,47 +3089,42 @@
       "papers": 12,
       "found": 258,
       "grounded": true,
-      "seconds": 2.1,
+      "seconds": 1.72,
       "evidence": [
-        {
-          "pmcid": "PMC11116624",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC10560791",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13226151",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC3182051",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.978
         },
         {
           "pmcid": "PMC3644376",
           "stance": "support",
-          "score": 0.98
+          "score": 0.976
+        },
+        {
+          "pmcid": "PMC11116624",
+          "stance": "support",
+          "score": 0.973
         },
         {
           "pmcid": "PMC13551473",
           "stance": "support",
-          "score": 0.977
+          "score": 0.969
         },
         {
           "pmcid": "PMC13835546",
           "stance": "support",
-          "score": 0.955
+          "score": 0.906
+        },
+        {
+          "pmcid": "PMC13226151",
+          "stance": "support",
+          "score": 0.857
         },
         {
           "pmcid": "PMC5179535",
           "stance": "support",
-          "score": 0.929
+          "score": 0.794
         }
       ]
     },
@@ -3466,12 +3136,12 @@
       "papers": 12,
       "found": 2547,
       "grounded": true,
-      "seconds": 2.12,
+      "seconds": 1.21,
       "evidence": [
         {
           "pmcid": "PMC5333633",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.941
         }
       ]
     },
@@ -3483,49 +3153,29 @@
       "papers": 8,
       "found": 8,
       "grounded": true,
-      "seconds": 1.72,
+      "seconds": 1.02,
       "evidence": [
-        {
-          "pmcid": "PMC2682451",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC3824783",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC1360667",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC3199886",
-          "stance": "support",
-          "score": 0.973
+          "score": 0.956
         }
       ]
     },
     {
       "claim": "Pretreatment with the Arp2/3 inhibitor CK-666 affects lamelliopodia formation.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 419373,
       "grounded": true,
-      "seconds": 5.47,
+      "seconds": 2.09,
       "evidence": [
         {
           "pmcid": "PMC6591008",
-          "stance": "support",
-          "score": 0.957
-        },
-        {
-          "pmcid": "PMC5868805",
-          "stance": "support",
-          "score": 0.888
+          "stance": "refute",
+          "score": 0.848
         }
       ]
     },
@@ -3537,47 +3187,47 @@
       "papers": 12,
       "found": 5415,
       "grounded": true,
-      "seconds": 6.03,
+      "seconds": 2.32,
       "evidence": [
-        {
-          "pmcid": "PMC3191726",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6907114",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8849094",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC8074415",
           "stance": "support",
-          "score": 0.999
+          "score": 0.981
         },
         {
-          "pmcid": "PMC11661515",
+          "pmcid": "PMC3191726",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3516684",
-          "stance": "support",
-          "score": 0.999
+          "score": 0.981
         },
         {
           "pmcid": "PMC12804866",
           "stance": "support",
-          "score": 0.999
+          "score": 0.98
+        },
+        {
+          "pmcid": "PMC11661515",
+          "stance": "support",
+          "score": 0.978
         },
         {
           "pmcid": "PMC4368762",
           "stance": "support",
-          "score": 0.998
+          "score": 0.978
+        },
+        {
+          "pmcid": "PMC8849094",
+          "stance": "support",
+          "score": 0.973
+        },
+        {
+          "pmcid": "PMC6907114",
+          "stance": "support",
+          "score": 0.958
+        },
+        {
+          "pmcid": "PMC3516684",
+          "stance": "support",
+          "score": 0.954
         }
       ]
     },
@@ -3589,17 +3239,17 @@
       "papers": 12,
       "found": 1305,
       "grounded": true,
-      "seconds": 7.96,
+      "seconds": 1.48,
       "evidence": [
-        {
-          "pmcid": "PMC4878096",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC4408908",
           "stance": "support",
-          "score": 0.999
+          "score": 0.98
+        },
+        {
+          "pmcid": "PMC4878096",
+          "stance": "support",
+          "score": 0.967
         }
       ]
     },
@@ -3611,47 +3261,47 @@
       "papers": 12,
       "found": 272,
       "grounded": true,
-      "seconds": 3.36,
+      "seconds": 1.75,
       "evidence": [
-        {
-          "pmcid": "PMC6084318",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC7058547",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC10605164",
           "stance": "support",
-          "score": 0.999
+          "score": 0.986
         },
         {
           "pmcid": "PMC5817727",
           "stance": "support",
-          "score": 0.998
+          "score": 0.98
+        },
+        {
+          "pmcid": "PMC7058547",
+          "stance": "support",
+          "score": 0.979
         },
         {
           "pmcid": "PMC7579691",
           "stance": "support",
-          "score": 0.998
+          "score": 0.975
+        },
+        {
+          "pmcid": "PMC6084318",
+          "stance": "support",
+          "score": 0.974
         },
         {
           "pmcid": "PMC11264600",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC3206313",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.968
         },
         {
           "pmcid": "PMC5432239",
           "stance": "support",
-          "score": 0.991
+          "score": 0.932
+        },
+        {
+          "pmcid": "PMC3206313",
+          "stance": "support",
+          "score": 0.932
         }
       ]
     },
@@ -3663,22 +3313,17 @@
       "papers": 12,
       "found": 254,
       "grounded": true,
-      "seconds": 4.18,
+      "seconds": 1.61,
       "evidence": [
         {
           "pmcid": "PMC9920732",
           "stance": "refute",
-          "score": 0.994
+          "score": 0.891
         },
         {
           "pmcid": "PMC13270859",
           "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC8953082",
-          "stance": "refute",
-          "score": 0.843
+          "score": 0.875
         }
       ]
     },
@@ -3690,32 +3335,22 @@
       "papers": 12,
       "found": 95,
       "grounded": true,
-      "seconds": 3.22,
+      "seconds": 1.94,
       "evidence": [
         {
           "pmcid": "PMC11083233",
           "stance": "support",
-          "score": 0.998
+          "score": 0.929
         },
         {
           "pmcid": "PMC2948305",
           "stance": "support",
-          "score": 0.998
+          "score": 0.836
         },
         {
           "pmcid": "PMC6289932",
           "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC6969001",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC10542302",
-          "stance": "support",
-          "score": 0.951
+          "score": 0.775
         }
       ]
     },
@@ -3727,7 +3362,7 @@
       "papers": 12,
       "found": 33,
       "grounded": true,
-      "seconds": 3.77,
+      "seconds": 1.46,
       "evidence": []
     },
     {
@@ -3738,7 +3373,7 @@
       "papers": 12,
       "found": 378,
       "grounded": true,
-      "seconds": 6.64,
+      "seconds": 1.54,
       "evidence": []
     },
     {
@@ -3749,7 +3384,7 @@
       "papers": 12,
       "found": 378,
       "grounded": true,
-      "seconds": 7.63,
+      "seconds": 1.54,
       "evidence": []
     },
     {
@@ -3758,14 +3393,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 1266816,
+      "found": 1266001,
       "grounded": true,
-      "seconds": 6.38,
+      "seconds": 4.34,
       "evidence": [
         {
           "pmcid": "PMC10920299",
           "stance": "support",
-          "score": 0.998
+          "score": 0.86
         }
       ]
     },
@@ -3775,60 +3410,44 @@
       "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 4683813,
+      "found": 4680623,
       "grounded": true,
-      "seconds": 14.17,
+      "seconds": 6.88,
       "evidence": [
         {
           "pmcid": "PMC5022010",
           "stance": "neutral",
-          "score": 0.925
+          "score": 0.993
         }
       ]
     },
     {
       "claim": "Replacement of histone H2A with H2A.Z slows gene activation in yeasts by stabilizing +1 nucleosomes.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 520,
       "grounded": true,
-      "seconds": 4.02,
+      "seconds": 1.54,
       "evidence": [
-        {
-          "pmcid": "PMC4508883",
-          "stance": "refute",
-          "score": 0.987
-        },
-        {
-          "pmcid": "PMC4995100",
-          "stance": "refute",
-          "score": 0.948
-        },
         {
           "pmcid": "PMC5411710",
           "stance": "support",
-          "score": 0.996
+          "score": 0.944
         }
       ]
     },
     {
       "claim": "Ribosomopathies have a low degree of cell and tissue specific pathology.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 232,
+      "found": 231,
       "grounded": true,
-      "seconds": 2.14,
-      "evidence": [
-        {
-          "pmcid": "PMC4666468",
-          "stance": "refute",
-          "score": 0.979
-        }
-      ]
+      "seconds": 1.43,
+      "evidence": []
     },
     {
       "claim": "S-nitrosylated GAPDH physiologically transnitrosylates histone deacetylases.",
@@ -3838,22 +3457,22 @@
       "papers": 12,
       "found": 12,
       "grounded": true,
-      "seconds": 2.06,
+      "seconds": 1.46,
       "evidence": [
         {
           "pmcid": "PMC3058138",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2972384",
-          "stance": "support",
-          "score": 0.997
+          "score": 0.972
         },
         {
           "pmcid": "PMC3707438",
           "stance": "support",
-          "score": 0.997
+          "score": 0.972
+        },
+        {
+          "pmcid": "PMC2972384",
+          "stance": "support",
+          "score": 0.966
         }
       ]
     },
@@ -3865,29 +3484,39 @@
       "papers": 12,
       "found": 144,
       "grounded": true,
-      "seconds": 6.43,
+      "seconds": 1.5,
       "evidence": [
         {
           "pmcid": "PMC3976909",
           "stance": "support",
-          "score": 0.998
+          "score": 0.972
         }
       ]
     },
     {
       "claim": "Silencing of Bcl2 is important for the maintenance and progression of tumors.",
       "want": "REFUTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 10016,
+      "found": 10013,
       "grounded": true,
-      "seconds": 5.57,
+      "seconds": 2.26,
       "evidence": [
         {
           "pmcid": "PMC8451900",
-          "stance": "support",
-          "score": 0.831
+          "stance": "neutral",
+          "score": 0.942
+        },
+        {
+          "pmcid": "PMC6122270",
+          "stance": "neutral",
+          "score": 0.995
+        },
+        {
+          "pmcid": "PMC11926181",
+          "stance": "neutral",
+          "score": 0.977
         }
       ]
     },
@@ -3897,14 +3526,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 2258,
+      "found": 2254,
       "grounded": true,
-      "seconds": 3.38,
+      "seconds": 1.98,
       "evidence": [
         {
           "pmcid": "PMC4357442",
           "stance": "support",
-          "score": 0.998
+          "score": 0.958
         }
       ]
     },
@@ -3914,24 +3543,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 7273,
+      "found": 7271,
       "grounded": true,
-      "seconds": 3.64,
+      "seconds": 1.82,
       "evidence": [
-        {
-          "pmcid": "PMC5547037",
-          "stance": "support",
-          "score": 0.984
-        },
         {
           "pmcid": "PMC12530032",
           "stance": "support",
-          "score": 0.965
-        },
-        {
-          "pmcid": "PMC11964058",
-          "stance": "support",
-          "score": 0.751
+          "score": 0.709
         }
       ]
     },
@@ -3943,7 +3562,7 @@
       "papers": 12,
       "found": 1914,
       "grounded": true,
-      "seconds": 2.33,
+      "seconds": 1.16,
       "evidence": []
     },
     {
@@ -3952,29 +3571,14 @@
       "got": "REFUTED",
       "note": "",
       "papers": 12,
-      "found": 27355,
+      "found": 27342,
       "grounded": true,
-      "seconds": 5.02,
+      "seconds": 1.77,
       "evidence": [
         {
           "pmcid": "PMC11703468",
           "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12242102",
-          "stance": "refute",
-          "score": 0.943
-        },
-        {
-          "pmcid": "PMC11940346",
-          "stance": "refute",
-          "score": 0.776
-        },
-        {
-          "pmcid": "PMC12260603",
-          "stance": "support",
-          "score": 0.923
+          "score": 0.926
         }
       ]
     },
@@ -3984,14 +3588,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 35849,
+      "found": 35830,
       "grounded": true,
-      "seconds": 4.63,
+      "seconds": 2.19,
       "evidence": [
         {
           "pmcid": "PMC5765399",
           "stance": "support",
-          "score": 0.757
+          "score": 0.935
         }
       ]
     },
@@ -4003,12 +3607,12 @@
       "papers": 7,
       "found": 7,
       "grounded": true,
-      "seconds": 15.39,
+      "seconds": 5.15,
       "evidence": [
         {
           "pmcid": "PMC5989423",
           "stance": "neutral",
-          "score": 0.592
+          "score": 0.988
         }
       ]
     },
@@ -4020,64 +3624,54 @@
       "papers": 12,
       "found": 643,
       "grounded": true,
-      "seconds": 4.26,
+      "seconds": 1.32,
       "evidence": [
         {
           "pmcid": "PMC3830804",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC2693923",
-          "stance": "support",
-          "score": 0.987
+          "score": 0.989
         },
         {
           "pmcid": "PMC3372939",
           "stance": "support",
-          "score": 0.98
+          "score": 0.898
+        },
+        {
+          "pmcid": "PMC2693923",
+          "stance": "support",
+          "score": 0.761
         }
       ]
     },
     {
       "claim": "TNFAIP3 is a tumor suppressor in glioblastoma.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 1127,
+      "found": 1126,
       "grounded": true,
-      "seconds": 4.87,
+      "seconds": 1.9,
       "evidence": [
         {
+          "pmcid": "PMC11912915",
+          "stance": "support",
+          "score": 0.947
+        },
+        {
           "pmcid": "PMC2826371",
-          "stance": "refute",
-          "score": 0.996
+          "stance": "support",
+          "score": 0.885
+        },
+        {
+          "pmcid": "PMC12747788",
+          "stance": "support",
+          "score": 0.814
         },
         {
           "pmcid": "PMC9306597",
           "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC12747788",
-          "stance": "refute",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC4611719",
-          "stance": "refute",
-          "score": 0.956
-        },
-        {
-          "pmcid": "PMC5485221",
-          "stance": "refute",
-          "score": 0.89
-        },
-        {
-          "pmcid": "PMC11912915",
-          "stance": "support",
-          "score": 0.992
+          "score": 0.849
         }
       ]
     },
@@ -4087,87 +3681,72 @@
       "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 1890005,
+      "found": 1888606,
       "grounded": true,
-      "seconds": 10.56,
+      "seconds": 9.37,
       "evidence": []
     },
     {
       "claim": "Taxation of sugar-sweetened beverages had no effect on the incidence rate of type II diabetes in India.",
       "want": "REFUTED",
-      "got": "REFUTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
       "found": 107,
       "grounded": true,
-      "seconds": 2.63,
+      "seconds": 1.57,
       "evidence": [
         {
+          "pmcid": "PMC11835746",
+          "stance": "neutral",
+          "score": 0.997
+        },
+        {
           "pmcid": "PMC4853528",
-          "stance": "refute",
-          "score": 0.994
+          "stance": "neutral",
+          "score": 0.48
         },
         {
           "pmcid": "PMC4510779",
-          "stance": "refute",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC9053456",
-          "stance": "refute",
-          "score": 0.982
+          "stance": "neutral",
+          "score": 0.48
         }
       ]
     },
     {
       "claim": "Teaching hospitals do not provide better care than non-teaching hospitals.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 9,
-      "found": 2637,
+      "found": 2633,
       "grounded": true,
-      "seconds": 1.83,
+      "seconds": 1.69,
       "evidence": [
-        {
-          "pmcid": "PMC3849646",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10292031",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11227120",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4985844",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12416677",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC12917237",
-          "stance": "refute",
-          "score": 0.991
-        },
-        {
-          "pmcid": "PMC10519666",
-          "stance": "refute",
-          "score": 0.985
-        },
         {
           "pmcid": "PMC5371749",
           "stance": "support",
-          "score": 0.982
+          "score": 0.888
+        },
+        {
+          "pmcid": "PMC3849646",
+          "stance": "support",
+          "score": 0.823
+        },
+        {
+          "pmcid": "PMC4985844",
+          "stance": "support",
+          "score": 0.817
+        },
+        {
+          "pmcid": "PMC10292031",
+          "stance": "support",
+          "score": 0.756
+        },
+        {
+          "pmcid": "PMC11227120",
+          "stance": "support",
+          "score": 0.705
         }
       ]
     },
@@ -4179,7 +3758,7 @@
       "papers": 12,
       "found": 41,
       "grounded": true,
-      "seconds": 5.12,
+      "seconds": 1.29,
       "evidence": []
     },
     {
@@ -4190,22 +3769,22 @@
       "papers": 12,
       "found": 52,
       "grounded": true,
-      "seconds": 4.17,
+      "seconds": 1.51,
       "evidence": [
         {
           "pmcid": "PMC3739723",
           "stance": "support",
-          "score": 0.998
+          "score": 0.974
         },
         {
           "pmcid": "PMC2879517",
           "stance": "support",
-          "score": 0.998
+          "score": 0.96
         },
         {
           "pmcid": "PMC3834827",
           "stance": "support",
-          "score": 0.983
+          "score": 0.936
         }
       ]
     },
@@ -4217,64 +3796,74 @@
       "papers": 12,
       "found": 2190,
       "grounded": true,
-      "seconds": 1.79,
+      "seconds": 2.09,
       "evidence": [
-        {
-          "pmcid": "PMC13506345",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC7293308",
           "stance": "support",
-          "score": 0.998
+          "score": 0.982
         },
         {
-          "pmcid": "PMC8209947",
+          "pmcid": "PMC13338660",
           "stance": "support",
-          "score": 0.998
+          "score": 0.981
+        },
+        {
+          "pmcid": "PMC13506345",
+          "stance": "support",
+          "score": 0.981
         },
         {
           "pmcid": "PMC5379974",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7086882",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC7409145",
-          "stance": "support",
-          "score": 0.997
+          "score": 0.98
         },
         {
           "pmcid": "PMC11486742",
           "stance": "support",
-          "score": 0.997
+          "score": 0.968
         },
         {
           "pmcid": "PMC3515599",
           "stance": "support",
-          "score": 0.997
+          "score": 0.968
+        },
+        {
+          "pmcid": "PMC7409145",
+          "stance": "support",
+          "score": 0.966
+        },
+        {
+          "pmcid": "PMC7086882",
+          "stance": "support",
+          "score": 0.957
         }
       ]
     },
     {
       "claim": "The US health care system can save up to $750 million if 7% of patients waiting for kidney transplants participate in the optimized national kidney paired donation program.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 4500,
+      "found": 4496,
       "grounded": true,
-      "seconds": 2.57,
+      "seconds": 1.46,
       "evidence": [
         {
           "pmcid": "PMC4408314",
-          "stance": "support",
-          "score": 0.895
+          "stance": "neutral",
+          "score": 0.873
+        },
+        {
+          "pmcid": "PMC4408314",
+          "stance": "neutral",
+          "score": 0.996
+        },
+        {
+          "pmcid": "PMC7501520",
+          "stance": "neutral",
+          "score": 0.99
         }
       ]
     },
@@ -4284,24 +3873,19 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 25412,
+      "found": 25407,
       "grounded": true,
-      "seconds": 3.25,
+      "seconds": 2.34,
       "evidence": [
-        {
-          "pmcid": "PMC12803072",
-          "stance": "support",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC8990296",
           "stance": "support",
-          "score": 0.998
+          "score": 0.984
         },
         {
-          "pmcid": "PMC7081327",
+          "pmcid": "PMC12803072",
           "stance": "support",
-          "score": 0.725
+          "score": 0.982
         }
       ]
     },
@@ -4311,49 +3895,39 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 7139,
+      "found": 7135,
       "grounded": true,
-      "seconds": 2.64,
+      "seconds": 2.51,
       "evidence": [
-        {
-          "pmcid": "PMC3631743",
-          "stance": "support",
-          "score": 0.999
-        },
         {
           "pmcid": "PMC4303275",
           "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC10861745",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC10589937",
-          "stance": "support",
-          "score": 0.997
+          "score": 0.977
         },
         {
           "pmcid": "PMC10585178",
           "stance": "support",
-          "score": 0.996
+          "score": 0.97
+        },
+        {
+          "pmcid": "PMC3631743",
+          "stance": "support",
+          "score": 0.966
+        },
+        {
+          "pmcid": "PMC10589937",
+          "stance": "support",
+          "score": 0.949
         },
         {
           "pmcid": "PMC6479067",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC9006845",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.901
         },
         {
           "pmcid": "PMC4753379",
-          "stance": "support",
-          "score": 0.961
+          "stance": "refute",
+          "score": 0.755
         }
       ]
     },
@@ -4365,17 +3939,22 @@
       "papers": 12,
       "found": 48,
       "grounded": true,
-      "seconds": 2.71,
+      "seconds": 1.6,
       "evidence": [
         {
           "pmcid": "PMC4739698",
           "stance": "support",
-          "score": 0.997
+          "score": 0.982
         },
         {
           "pmcid": "PMC3369137",
           "stance": "support",
-          "score": 0.728
+          "score": 0.943
+        },
+        {
+          "pmcid": "PMC12704712",
+          "stance": "support",
+          "score": 0.886
         }
       ]
     },
@@ -4385,9 +3964,9 @@
       "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 1920877,
+      "found": 1919689,
       "grounded": true,
-      "seconds": 5.95,
+      "seconds": 3.75,
       "evidence": []
     },
     {
@@ -4398,27 +3977,22 @@
       "papers": 12,
       "found": 20,
       "grounded": true,
-      "seconds": 1.65,
+      "seconds": 1.5,
       "evidence": [
         {
           "pmcid": "PMC4072675",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC6587859",
-          "stance": "support",
-          "score": 0.995
+          "score": 0.986
         },
         {
           "pmcid": "PMC6483948",
           "stance": "support",
-          "score": 0.991
+          "score": 0.933
         },
         {
-          "pmcid": "PMC4575091",
+          "pmcid": "PMC6587859",
           "stance": "support",
-          "score": 0.785
+          "score": 0.929
         }
       ]
     },
@@ -4430,22 +4004,17 @@
       "papers": 12,
       "found": 65,
       "grounded": true,
-      "seconds": 3.97,
+      "seconds": 2.1,
       "evidence": [
         {
           "pmcid": "PMC3790457",
           "stance": "support",
-          "score": 0.999
+          "score": 0.941
         },
         {
-          "pmcid": "PMC5091631",
+          "pmcid": "PMC6971394",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC6687658",
-          "stance": "refute",
-          "score": 0.924
+          "score": 0.887
         }
       ]
     },
@@ -4455,14 +4024,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 3960,
+      "found": 3958,
       "grounded": true,
-      "seconds": 1.61,
+      "seconds": 1.24,
       "evidence": [
         {
           "pmcid": "PMC4356145",
           "stance": "support",
-          "score": 0.991
+          "score": 0.888
         }
       ]
     },
@@ -4472,57 +4041,47 @@
       "got": "NOT_ENOUGH_EVIDENCE",
       "note": "",
       "papers": 12,
-      "found": 10240,
+      "found": 10230,
       "grounded": true,
-      "seconds": 2.51,
+      "seconds": 1.41,
       "evidence": []
     },
     {
       "claim": "The repair of Cas9-induced double strand breaks in human DNA is error-prone.",
       "want": "SUPPORTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
       "found": 1303,
       "grounded": true,
-      "seconds": 5.52,
+      "seconds": 2.61,
       "evidence": [
         {
-          "pmcid": "PMC6137971",
-          "stance": "neutral",
-          "score": 0.66
-        },
-        {
-          "pmcid": "PMC5664317",
-          "stance": "neutral",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5664317",
-          "stance": "neutral",
-          "score": 0.997
+          "pmcid": "PMC5728401",
+          "stance": "support",
+          "score": 0.845
         }
       ]
     },
     {
       "claim": "The risk of breast cancer among parous women increases with placental weight of pregnancies, and this association is strongest for premenopausal breast cancer.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
-      "note": "",
+      "got": "NOT_ENOUGH_EVIDENCE",
+      "note": "The papers disagree, so there is no clear answer.",
       "papers": 12,
       "found": 16,
       "grounded": true,
-      "seconds": 1.77,
+      "seconds": 1.37,
       "evidence": [
         {
           "pmcid": "PMC2880435",
           "stance": "support",
-          "score": 0.999
+          "score": 0.971
         },
         {
           "pmcid": "PMC2917030",
-          "stance": "support",
-          "score": 0.998
+          "stance": "refute",
+          "score": 0.95
         }
       ]
     },
@@ -4532,29 +4091,14 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 3361,
+      "found": 3359,
       "grounded": true,
-      "seconds": 2.92,
+      "seconds": 1.44,
       "evidence": [
-        {
-          "pmcid": "PMC13260690",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC1553442",
-          "stance": "support",
-          "score": 0.992
-        },
         {
           "pmcid": "PMC9230562",
           "stance": "support",
-          "score": 0.985
-        },
-        {
-          "pmcid": "PMC3726684",
-          "stance": "support",
-          "score": 0.959
+          "score": 0.875
         }
       ]
     },
@@ -4564,14 +4108,19 @@
       "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 606,
+      "found": 605,
       "grounded": true,
-      "seconds": 4.57,
+      "seconds": 1.31,
       "evidence": [
         {
           "pmcid": "PMC4606985",
           "stance": "support",
-          "score": 0.997
+          "score": 0.966
+        },
+        {
+          "pmcid": "PMC8055575",
+          "stance": "support",
+          "score": 0.704
         }
       ]
     },
@@ -4583,42 +4132,37 @@
       "papers": 12,
       "found": 94,
       "grounded": true,
-      "seconds": 3.97,
+      "seconds": 1.77,
       "evidence": [
         {
           "pmcid": "PMC3767134",
           "stance": "support",
-          "score": 0.999
+          "score": 0.989
         },
         {
           "pmcid": "PMC5221583",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC5509784",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8098747",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.987
         },
         {
           "pmcid": "PMC3998799",
           "stance": "support",
-          "score": 0.997
+          "score": 0.971
         },
         {
           "pmcid": "PMC7311174",
           "stance": "support",
-          "score": 0.997
+          "score": 0.97
+        },
+        {
+          "pmcid": "PMC5509784",
+          "stance": "support",
+          "score": 0.966
         },
         {
           "pmcid": "PMC3258171",
           "stance": "support",
-          "score": 0.991
+          "score": 0.734
         }
       ]
     },
@@ -4630,96 +4174,76 @@
       "papers": 12,
       "found": 982,
       "grounded": true,
-      "seconds": 3.8,
+      "seconds": 1.91,
       "evidence": [
         {
           "pmcid": "PMC8728615",
           "stance": "support",
-          "score": 0.996
+          "score": 0.94
         }
       ]
     },
     {
       "claim": "There is an inverse relationship between hip fractures and statin use.",
       "want": "SUPPORTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "REFUTED",
+      "note": "",
       "papers": 12,
       "found": 902,
       "grounded": true,
-      "seconds": 4.81,
+      "seconds": 1.54,
       "evidence": [
-        {
-          "pmcid": "PMC6386076",
-          "stance": "refute",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC8199133",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.987
         },
         {
-          "pmcid": "PMC8835770",
-          "stance": "support",
-          "score": 0.992
+          "pmcid": "PMC6386076",
+          "stance": "refute",
+          "score": 0.982
         },
         {
-          "pmcid": "PMC4591168",
-          "stance": "support",
-          "score": 0.989
+          "pmcid": "PMC11680841",
+          "stance": "refute",
+          "score": 0.968
         }
       ]
     },
     {
       "claim": "Thigh-length graduated compression stockings (GCS) did not reduce deep vein thrombosis in patients admitted to hospital who are immobile because of acute stroke.",
       "want": "SUPPORTED",
-      "got": "REFUTED",
+      "got": "SUPPORTED",
       "note": "",
       "papers": 12,
-      "found": 702,
+      "found": 701,
       "grounded": true,
-      "seconds": 3.41,
+      "seconds": 2.39,
       "evidence": [
         {
-          "pmcid": "PMC8381553",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC9367155",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11884326",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2692021",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC7338863",
-          "stance": "refute",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC13285706",
-          "stance": "refute",
-          "score": 0.995
-        },
-        {
           "pmcid": "PMC9088108",
-          "stance": "refute",
-          "score": 0.993
+          "stance": "support",
+          "score": 0.817
+        },
+        {
+          "pmcid": "PMC3954238",
+          "stance": "support",
+          "score": 0.784
         },
         {
           "pmcid": "PMC7219517",
           "stance": "support",
-          "score": 0.998
+          "score": 0.782
+        },
+        {
+          "pmcid": "PMC9367155",
+          "stance": "support",
+          "score": 0.71
+        },
+        {
+          "pmcid": "PMC11884326",
+          "stance": "refute",
+          "score": 0.701
         }
       ]
     },
@@ -4731,47 +4255,47 @@
       "papers": 12,
       "found": 27,
       "grounded": true,
-      "seconds": 3.56,
+      "seconds": 2.07,
       "evidence": [
+        {
+          "pmcid": "PMC6391419",
+          "stance": "refute",
+          "score": 0.936
+        },
         {
           "pmcid": "PMC10876480",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC8255131",
-          "stance": "refute",
-          "score": 0.998
+          "score": 0.901
         },
         {
           "pmcid": "PMC8430961",
           "stance": "refute",
-          "score": 0.996
+          "score": 0.9
+        },
+        {
+          "pmcid": "PMC8255131",
+          "stance": "refute",
+          "score": 0.852
         },
         {
           "pmcid": "PMC6851859",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC6391419",
-          "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC8000428",
-          "stance": "refute",
-          "score": 0.992
+          "score": 0.831
         },
         {
           "pmcid": "PMC11484890",
           "stance": "refute",
-          "score": 0.986
+          "score": 0.819
+        },
+        {
+          "pmcid": "PMC8000428",
+          "stance": "refute",
+          "score": 0.769
         },
         {
           "pmcid": "PMC6681065",
           "stance": "refute",
-          "score": 0.887
+          "score": 0.713
         }
       ]
     },
@@ -4783,12 +4307,12 @@
       "papers": 12,
       "found": 36,
       "grounded": true,
-      "seconds": 2.94,
+      "seconds": 1.76,
       "evidence": [
         {
           "pmcid": "PMC11621337",
           "stance": "support",
-          "score": 0.993
+          "score": 0.832
         }
       ]
     },
@@ -4800,42 +4324,12 @@
       "papers": 12,
       "found": 504,
       "grounded": true,
-      "seconds": 2.03,
+      "seconds": 1.6,
       "evidence": [
         {
           "pmcid": "PMC10855641",
           "stance": "refute",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC13072390",
-          "stance": "refute",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC9954545",
-          "stance": "refute",
-          "score": 0.934
-        },
-        {
-          "pmcid": "PMC10033800",
-          "stance": "refute",
-          "score": 0.904
-        },
-        {
-          "pmcid": "PMC2853578",
-          "stance": "refute",
-          "score": 0.872
-        },
-        {
-          "pmcid": "PMC4160849",
-          "stance": "refute",
-          "score": 0.861
-        },
-        {
-          "pmcid": "PMC10377788",
-          "stance": "support",
-          "score": 0.804
+          "score": 0.808
         }
       ]
     },
@@ -4847,59 +4341,49 @@
       "papers": 12,
       "found": 464,
       "grounded": true,
-      "seconds": 2.06,
+      "seconds": 1.52,
       "evidence": [
         {
           "pmcid": "PMC11886888",
           "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC7412601",
-          "stance": "support",
-          "score": 0.983
-        },
-        {
-          "pmcid": "PMC5111540",
-          "stance": "support",
-          "score": 0.944
+          "score": 0.975
         }
       ]
     },
     {
       "claim": "UCB T cells reduce TCR diversity after transplantation.",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "REFUTED",
+      "note": "",
       "papers": 12,
       "found": 531,
       "grounded": true,
-      "seconds": 4.41,
+      "seconds": 1.96,
       "evidence": [
         {
           "pmcid": "PMC7412601",
           "stance": "refute",
-          "score": 0.997
+          "score": 0.977
         },
         {
           "pmcid": "PMC6730489",
           "stance": "refute",
-          "score": 0.987
-        },
-        {
-          "pmcid": "PMC10534014",
-          "stance": "support",
-          "score": 0.925
+          "score": 0.972
         },
         {
           "pmcid": "PMC11886888",
           "stance": "refute",
-          "score": 0.896
+          "score": 0.971
         },
         {
-          "pmcid": "PMC5112259",
-          "stance": "support",
-          "score": 0.864
+          "pmcid": "PMC10534014",
+          "stance": "refute",
+          "score": 0.935
+        },
+        {
+          "pmcid": "PMC3266259",
+          "stance": "refute",
+          "score": 0.867
         }
       ]
     },
@@ -4911,27 +4395,17 @@
       "papers": 12,
       "found": 101,
       "grounded": true,
-      "seconds": 4.57,
+      "seconds": 1.97,
       "evidence": [
-        {
-          "pmcid": "PMC10482348",
-          "stance": "support",
-          "score": 0.997
-        },
         {
           "pmcid": "PMC11833686",
           "stance": "support",
-          "score": 0.997
+          "score": 0.98
         },
         {
-          "pmcid": "PMC6265450",
+          "pmcid": "PMC10482348",
           "stance": "support",
-          "score": 0.994
-        },
-        {
-          "pmcid": "PMC3488225",
-          "stance": "support",
-          "score": 0.952
+          "score": 0.975
         }
       ]
     },
@@ -4943,32 +4417,32 @@
       "papers": 12,
       "found": 1439,
       "grounded": true,
-      "seconds": 1.69,
+      "seconds": 1.44,
       "evidence": [
-        {
-          "pmcid": "PMC5292855",
-          "stance": "refute",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC8522234",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.989
         },
         {
-          "pmcid": "PMC12566756",
+          "pmcid": "PMC5292855",
           "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC13889997",
-          "stance": "refute",
-          "score": 0.998
+          "score": 0.987
         },
         {
           "pmcid": "PMC8289656",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.985
+        },
+        {
+          "pmcid": "PMC13889997",
+          "stance": "refute",
+          "score": 0.985
+        },
+        {
+          "pmcid": "PMC12566756",
+          "stance": "refute",
+          "score": 0.985
         }
       ]
     },
@@ -4980,69 +4454,69 @@
       "papers": 12,
       "found": 43,
       "grounded": true,
-      "seconds": 3.92,
+      "seconds": 2.5,
       "evidence": [
         {
           "pmcid": "PMC11373435",
           "stance": "support",
-          "score": 0.998
+          "score": 0.975
         },
         {
           "pmcid": "PMC11134184",
           "stance": "support",
-          "score": 0.724
+          "score": 0.907
         }
       ]
     },
     {
       "claim": "Varenicline monotherapy is more effective after 12 weeks of treatment compared to combination nicotine replacement therapies with varenicline or bupropion.",
       "want": "REFUTED",
-      "got": "NOT_ENOUGH_EVIDENCE",
-      "note": "The papers disagree, so there is no clear answer.",
+      "got": "SUPPORTED",
+      "note": "",
       "papers": 12,
       "found": 275,
       "grounded": true,
-      "seconds": 3.41,
+      "seconds": 1.97,
       "evidence": [
-        {
-          "pmcid": "PMC8246946",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4198796",
-          "stance": "refute",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC5896474",
-          "stance": "refute",
-          "score": 0.998
-        },
         {
           "pmcid": "PMC8897753",
           "stance": "support",
-          "score": 0.998
+          "score": 0.976
         },
         {
           "pmcid": "PMC11211956",
           "stance": "support",
-          "score": 0.975
-        },
-        {
-          "pmcid": "PMC7539569",
-          "stance": "support",
-          "score": 0.951
-        },
-        {
-          "pmcid": "PMC12087981",
-          "stance": "refute",
-          "score": 0.904
+          "score": 0.97
         },
         {
           "pmcid": "PMC13727020",
           "stance": "support",
-          "score": 0.848
+          "score": 0.965
+        },
+        {
+          "pmcid": "PMC7539569",
+          "stance": "support",
+          "score": 0.946
+        },
+        {
+          "pmcid": "PMC11059041",
+          "stance": "support",
+          "score": 0.93
+        },
+        {
+          "pmcid": "PMC12087981",
+          "stance": "support",
+          "score": 0.895
+        },
+        {
+          "pmcid": "PMC4198796",
+          "stance": "refute",
+          "score": 0.965
+        },
+        {
+          "pmcid": "PMC5896474",
+          "stance": "refute",
+          "score": 0.939
         }
       ]
     },
@@ -5054,47 +4528,47 @@
       "papers": 12,
       "found": 52023,
       "grounded": true,
-      "seconds": 2.16,
+      "seconds": 2.01,
       "evidence": [
         {
           "pmcid": "PMC10226976",
           "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC8213249",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC11590038",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC4405493",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC11349904",
-          "stance": "support",
-          "score": 0.998
+          "score": 0.982
         },
         {
           "pmcid": "PMC7213008",
           "stance": "support",
-          "score": 0.997
+          "score": 0.978
+        },
+        {
+          "pmcid": "PMC8213249",
+          "stance": "support",
+          "score": 0.959
         },
         {
           "pmcid": "PMC12124564",
           "stance": "support",
-          "score": 0.997
+          "score": 0.957
+        },
+        {
+          "pmcid": "PMC11590038",
+          "stance": "support",
+          "score": 0.942
+        },
+        {
+          "pmcid": "PMC11349904",
+          "stance": "support",
+          "score": 0.771
+        },
+        {
+          "pmcid": "PMC4405493",
+          "stance": "refute",
+          "score": 0.976
         },
         {
           "pmcid": "PMC5117241",
           "stance": "refute",
-          "score": 0.995
+          "score": 0.842
         }
       ]
     },
@@ -5106,84 +4580,59 @@
       "papers": 12,
       "found": 4019,
       "grounded": true,
-      "seconds": 4.84,
+      "seconds": 1.57,
       "evidence": [
+        {
+          "pmcid": "PMC6024806",
+          "stance": "refute",
+          "score": 0.807
+        },
         {
           "pmcid": "PMC5695448",
           "stance": "refute",
-          "score": 0.995
-        },
-        {
-          "pmcid": "PMC8270442",
-          "stance": "refute",
-          "score": 0.903
-        },
-        {
-          "pmcid": "PMC13644940",
-          "stance": "refute",
-          "score": 0.793
-        },
-        {
-          "pmcid": "PMC4921487",
-          "stance": "refute",
-          "score": 0.772
+          "score": 0.796
         },
         {
           "pmcid": "PMC6816329",
-          "stance": "support",
-          "score": 0.985
-        },
-        {
-          "pmcid": "PMC6024806",
-          "stance": "support",
-          "score": 0.732
+          "stance": "refute",
+          "score": 0.729
         }
       ]
     },
     {
       "claim": "Women with a higher birth weight are more likely to develop breast cancer later in life.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 15367,
       "grounded": true,
-      "seconds": 2.08,
+      "seconds": 1.68,
       "evidence": [
-        {
-          "pmcid": "PMC6497616",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC3398929",
-          "stance": "support",
-          "score": 0.999
-        },
-        {
-          "pmcid": "PMC2409836",
-          "stance": "support",
-          "score": 0.997
-        },
-        {
-          "pmcid": "PMC2851691",
-          "stance": "support",
-          "score": 0.996
-        },
-        {
-          "pmcid": "PMC10857724",
-          "stance": "support",
-          "score": 0.996
-        },
         {
           "pmcid": "PMC2695686",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.977
+        },
+        {
+          "pmcid": "PMC6497616",
+          "stance": "refute",
+          "score": 0.956
         },
         {
           "pmcid": "PMC2360202",
           "stance": "refute",
-          "score": 0.998
+          "score": 0.945
+        },
+        {
+          "pmcid": "PMC3398929",
+          "stance": "support",
+          "score": 0.944
+        },
+        {
+          "pmcid": "PMC2409836",
+          "stance": "support",
+          "score": 0.772
         }
       ]
     },
@@ -5195,33 +4644,23 @@
       "papers": 12,
       "found": 16,
       "grounded": true,
-      "seconds": 2.97,
+      "seconds": 1.84,
       "evidence": []
     },
     {
       "claim": "cSMAC formation enhances weak ligand signalling.",
       "want": "SUPPORTED",
-      "got": "SUPPORTED",
+      "got": "REFUTED",
       "note": "",
       "papers": 12,
       "found": 119,
       "grounded": true,
-      "seconds": 2.87,
+      "seconds": 1.46,
       "evidence": [
         {
           "pmcid": "PMC6821493",
-          "stance": "support",
-          "score": 0.998
-        },
-        {
-          "pmcid": "PMC2118480",
-          "stance": "support",
-          "score": 0.992
-        },
-        {
-          "pmcid": "PMC5560663",
-          "stance": "support",
-          "score": 0.771
+          "stance": "refute",
+          "score": 0.947
         }
       ]
     },
@@ -5233,7 +4672,7 @@
       "papers": 12,
       "found": 22623,
       "grounded": true,
-      "seconds": 16.28,
+      "seconds": 3.19,
       "evidence": []
     }
   ]

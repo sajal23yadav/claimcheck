@@ -6,19 +6,19 @@
   sweep 150/200
   sweep 175/200
   sweep 200/200
-  threshold 0.5  margin 0.0  answer_rate 0.77  correct_when_answered 0.903  net 0.62
-  threshold 0.5  margin 0.25  answer_rate 0.75  correct_when_answered 0.913  net 0.62
-  threshold 0.5  margin 0.5  answer_rate 0.73  correct_when_answered 0.918  net 0.61
-  threshold 0.6  margin 0.0  answer_rate 0.77  correct_when_answered 0.903  net 0.62
-  threshold 0.6  margin 0.25  answer_rate 0.75  correct_when_answered 0.913  net 0.62
-  threshold 0.6  margin 0.5  answer_rate 0.735  correct_when_answered 0.918  net 0.615
-  threshold 0.7  margin 0.0  answer_rate 0.77  correct_when_answered 0.903  net 0.62
-  threshold 0.7  margin 0.25  answer_rate 0.755  correct_when_answered 0.914  net 0.625
-  threshold 0.7  margin 0.5  answer_rate 0.735  correct_when_answered 0.918  net 0.615
-  threshold 0.8  margin 0.0  answer_rate 0.765  correct_when_answered 0.908  net 0.625
-  threshold 0.8  margin 0.25  answer_rate 0.75  correct_when_answered 0.92  net 0.63
-  threshold 0.8  margin 0.5  answer_rate 0.72  correct_when_answered 0.931  net 0.62
-  threshold 0.9  margin 0.0  answer_rate 0.76  correct_when_answered 0.914  net 0.63
-  threshold 0.9  margin 0.25  answer_rate 0.74  correct_when_answered 0.926  net 0.63
-  threshold 0.9  margin 0.5  answer_rate 0.715  correct_when_answered 0.93  net 0.615
-  best on the training claims: {'threshold': 0.8, 'margin': 0.25, 'answer_rate': 0.75, 'correct_when_answered': 0.92, 'net': 0.63}
+  threshold 0.5  margin 0.0  answer_rate 0.74  correct_when_answered 0.851  net 0.52
+  threshold 0.5  margin 0.25  answer_rate 0.705  correct_when_answered 0.879  net 0.535
+  threshold 0.5  margin 0.5  answer_rate 0.67  correct_when_answered 0.888  net 0.52
+  threshold 0.6  margin 0.0  answer_rate 0.72  correct_when_answered 0.84  net 0.49
+  threshold 0.6  margin 0.25  answer_rate 0.685  correct_when_answered 0.876  net 0.515
+  threshold 0.6  margin 0.5  answer_rate 0.645  correct_when_answered 0.891  net 0.505
+  threshold 0.7  margin 0.0  answer_rate 0.705  correct_when_answered 0.851  net 0.495
+  threshold 0.7  margin 0.25  answer_rate 0.675  correct_when_answered 0.874  net 0.505
+  threshold 0.7  margin 0.5  answer_rate 0.65  correct_when_answered 0.885  net 0.5
+  threshold 0.8  margin 0.0  answer_rate 0.66  correct_when_answered 0.864  net 0.48
+  threshold 0.8  margin 0.25  answer_rate 0.645  correct_when_answered 0.876  net 0.485
+  threshold 0.8  margin 0.5  answer_rate 0.62  correct_when_answered 0.887  net 0.48
+  threshold 0.9  margin 0.0  answer_rate 0.6  correct_when_answered 0.85  net 0.42
+  threshold 0.9  margin 0.25  answer_rate 0.58  correct_when_answered 0.871  net 0.43
+  threshold 0.9  margin 0.5  answer_rate 0.56  correct_when_answered 0.875  net 0.42
+  best on the training claims: {'threshold': 0.5, 'margin': 0.25, 'answer_rate': 0.705, 'correct_when_answered': 0.879, 'net': 0.535}
